@@ -1,18 +1,20 @@
 ---
 name: sfx-kit
 description: >-
-  A bundled library of 320 original, CC0 sound effects (WAV, 48 kHz/24-bit) with data to choose, time-sync and mix
-  each one: whooshes, pops, impacts, cinematic hits, risers, UI clicks, keyboard typing, notifications, logo stings,
-  count-ups, glitches, foley and more. Use this skill whenever the user wants to add sound effects, SFX, sound design,
+  A bundled library of 349 CC0 sound effects (WAV, 48 kHz/24-bit) with data to choose, time-sync and mix
+  each one: whooshes, pops, impacts, cinematic hits, explosions, risers, UI clicks, keyboard typing, notifications,
+  buzzers, sirens, logo stings, celebrations, comedy/meme stings, dark/eerie suspense, count-ups, glitches, foley and
+  more. Use this skill whenever the user wants to add sound effects, SFX, sound design,
   audio cues or "some sounds" to a video, animation, motion graphic, explainer, app demo, Remotion/After Effects/
   Premiere/DaVinci/CapCut project, slideshow, game or UI, or asks which sound fits a moment (a logo reveal, a card
-  sliding in, a number counting up, a success tick), even if they don't say "SFX Kit" or name a file. Also use it
-  to place sounds on a timeline, fit them to a move's length, duck them under a voiceover, or render a mix with ffmpeg.
+  sliding in, a number counting up, a success tick, a joke punchline, a horror sting), even if they don't say "SFX Kit"
+  or name a file. Also use it to place sounds on a timeline, fit them to a move's length, duck them under a voiceover,
+  or render a mix with ffmpeg.
 ---
 
 # SFX Kit
 
-320 synthesised sound effects that ship inside this skill folder, each with the data an agent needs to pick it, put
+349 CC0 sound effects that ship inside this skill folder, each with the data an agent needs to pick it, put
 it at the right instant and set its level. Free for any use (CC0), no credit required.
 
 Everything below is relative to this skill's folder (the directory containing this `SKILL.md`); resolve it to an

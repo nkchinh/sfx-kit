@@ -6,7 +6,7 @@ use the sounds, how many and how loud, is up to you.
 
 ## What you have
 
-- `sounds/<category>/<id>.wav`: 320 sounds in 28 categories. WAV, 48 kHz, 24-bit; mono, or stereo
+- `sounds/<category>/<id>.wav`: 349 sounds in 30 categories. WAV, 48 kHz, 24-bit; mono, or stereo
   that's centred (never panned).
 - [`sounds.json`](sounds.json): every sound's data (described at the end). Load it to search and place sounds in code.
 - [`catalogue.md`](catalogue.md): one line per sound, by category. Short enough to read whole.
@@ -27,7 +27,7 @@ siblings in the catalogue (other intensities, lengths and variants), and each so
 | A quick flick, or a line or arrow drawing in | `swish-medium`, `zip-in-medium` | `zip-out-medium` for something leaving |
 | A finger swiping in an app demo | `swipe-fast-soft`, `swipe-medium-firm` | |
 | Something lands or settles | `impact-light-firm`, `impact-medium-soft` | heavier weights for bigger things |
-| A big title or logo slams in | `cinematic-drum-big`, `impact-deep-hard` | `boom-hit-medium` and the other booms |
+| A big title or logo slams in | `cinematic-drum-big`, `impact-deep-hard` | `boom-hit-medium` and the other booms; `cinematic-explosion` for a blast |
 | A reveal after a build | `riser-2s-soft`, ending on `shimmer-medium-bright` or `boom-hit-medium` | the riser's sync point is its end |
 | Something collapses or is pulled away | `reverse-whoosh-short-soft` | |
 | A scene change | `whoosh-slow-medium`, or `reverse-whoosh-medium-soft` into the cut | |
@@ -43,16 +43,18 @@ siblings in the catalogue (other intensities, lengths and variants), and each so
 | Typing on a phone | `click-tap-soft` on each character | `phone-keypad` for dialling a number |
 | Handwriting, drawing, a tick | `writing-pen-write`, `writing-marker-draw`, `writing-pen-tick` | `writing-highlighter` to highlight |
 | Done, correct, success | `notification-success-soft`, `notification-success-chime` | eight more successes |
-| Wrong, an error | `notification-error-soft`, `notification-failure-knock` | eight more failures |
+| Wrong, an error | `notification-error-soft`, `notification-failure-knock` | `notification-buzzer` for a harsh quiz buzzer; `notification-siren` for an emergency siren |
 | A message arrives or is sent | `notification-message-in-soft`, `notification-message-out-soft` | |
 | A phone buzzes or rings | `phone-vibrate-table`, `phone-ring-modern` | |
 | A number counts up or down | `data-countup-medium`, `data-decrease-medium`, then `data-number-land` | three lengths of each |
 | A chart or a bar appears | `data-chart-reveal`, `data-bar-grow` | `transform-grow` for a bar that grows for longer |
 | Progress or loading | `data-progress-short`, `digital-process-subtle` | |
-| Money, prices, payments | `money-register`, `money-coin-drop`, `money-card-tap` | |
-| Time, deadlines | `time-clock`, `time-clock-fast`, `time-countdown` | |
-| A highlight, something special | `shimmer-short-soft`, `tone-ding-mid` | |
-| Celebrating a win | `celebration-popper`, `celebration-applause-small` | `celebration-fireworks` for the biggest |
+| Money, prices, payments | `money-register`, `money-coin-drop`, `money-card-tap` | `money-receipt-printer`, `money-bill-counter`, `money-retro-coin`, `money-slot-payout` |
+| Time, deadlines, alarms | `time-clock`, `time-clock-fast`, `time-countdown` | `time-alarm-digital`, `time-alarm-gentle`, `time-wake-up-chime` |
+| A highlight, something special | `shimmer-short-soft`, `tone-ding-mid` | `tone-kalimba` for a warm pluck; `tone-beep` for a clean electronic beep |
+| Celebrating a win | `celebration-popper`, `celebration-applause-small`, `celebration-yay` | `celebration-drum-roll` before a reveal; `celebration-level-up`, `celebration-air-horn`, `celebration-fireworks` |
+| Comedy, jokes, meme fails | `comedy-ba-dum-tss`, `comedy-whomp-whomp`, `comedy-sad-trombone` | `comedy-slap`, `comedy-whistle-up`, `comedy-censor-beep`, `comedy-monkey` |
+| Dark, eerie, horror or sci-fi | `dark-horror-sting`, `dark-pulse`, `dark-eerie-synth` | `dark-ghost-wind`, `dark-creepy-music-box`, `dark-alien-signal` |
 | Technology at work: data, AI | `digital-scan-clear`, `digital-process-clear`, `digital-hacker` | |
 | Errors, hacks, security | `digital-glitch-clear`, `digital-static`, `digital-denied`, `digital-breach` | `digital-decrypt` for access granted |
 | A device switching on or off | `digital-power-up`, `digital-power-down` | |
@@ -196,4 +198,5 @@ overlaps the voiceover:
 | `tuning` | For a tuned sound: `C major pentatonic`, `C major` or, for the 808-style basses, `C` |
 | `pairs_with` | Categories it layers well with, and how |
 | `character` | A word or two on its tone |
+| `source` | Optional origin and attribution (`origin`, `original_file`, `author`, `url`, `license`) for sounds merged from external CC0 sources |
 | `sha256` | The file's checksum |

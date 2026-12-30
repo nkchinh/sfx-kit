@@ -2,7 +2,7 @@
 
 Also on Hugging Face: [huggingface.co/datasets/wyzowl/sfx-kit](https://huggingface.co/datasets/wyzowl/sfx-kit).
 
-320 original sound effects for videos, animations and interfaces, made to be as easy for AI tools to use as for
+349 CC0 sound effects for videos, animations and interfaces, made to be as easy for AI tools to use as for
 people. Every sound comes with the data needed to choose it, place it in time and mix it: what it is, when to use it
 and when not to, its length, its sync point and its level.
 
@@ -19,7 +19,7 @@ Free for any use, commercial or not: [CC0](LICENSE), no credit required.
 | [Risers and fallers](skills/sfx-kit/catalogue.md#risers-and-fallers) | 12 | Building anticipation before a reveal, and things descending or leaving |
 | [Bounce, spin and zoom](skills/sfx-kit/catalogue.md#bounce-spin-zoom) | 5 | Bouncing, springing, spinning and zooming |
 | [Impacts](skills/sfx-kit/catalogue.md#impacts) | 12 | Objects landing, colliding and hitting |
-| [Cinematic hits](skills/sfx-kit/catalogue.md#cinematic-hits) | 8 | Big, bass-heavy hits for title slams, trailer beats and dramatic moments |
+| [Cinematic hits](skills/sfx-kit/catalogue.md#cinematic-hits) | 9 | Big, bass-heavy hits and explosions for title slams, trailer beats and dramatic moments |
 | [Booms and bass](skills/sfx-kit/catalogue.md#booms-and-bass) | 15 | Deep booms and drops, sub drops, 808s and rumbles, for big reveals, title cards and scene changes |
 | [Pops](skills/sfx-kit/catalogue.md#pops) | 9 | Elements appearing, scaling and popping into view |
 | [Appear and vanish](skills/sfx-kit/catalogue.md#appear-and-vanish) | 6 | Things vanishing in a puff, dissolving, materialising, flipping over and bursting |
@@ -31,17 +31,19 @@ Free for any use, commercial or not: [CC0](LICENSE), no credit required.
 | [Mechanical](skills/sfx-kit/catalogue.md#mechanical) | 12 | Locks, latches, switches, shutters and other mechanisms |
 | [Foley](skills/sfx-kit/catalogue.md#foley) | 12 | Paper, card, fabric, plastic, glass and wood being handled |
 | [Everyday props](skills/sfx-kit/catalogue.md#everyday-props) | 10 | Pages, books, scissors, tape, boxes, zips, bells and water |
-| [Notifications](skills/sfx-kit/catalogue.md#notifications) | 28 | Success and failure, errors, alerts, messages and attention |
-| [Tones](skills/sfx-kit/catalogue.md#tones) | 8 | Single notes: a ding for highlights, and steps that rise as text or list items appear |
+| [Notifications](skills/sfx-kit/catalogue.md#notifications) | 30 | Success and failure, errors, alerts, buzzers, sirens, messages and attention |
+| [Tones](skills/sfx-kit/catalogue.md#tones) | 10 | Single notes and tones: dings, beeps, kalimba plucks, and steps that rise as text or list items appear |
 | [Shimmers](skills/sfx-kit/catalogue.md#shimmers) | 9 | Highlights, sparkles and positive reveals |
 | [Logo stings](skills/sfx-kit/catalogue.md#logo-stings) | 14 | Short signatures for logo reveals, end cards and title moments |
-| [Celebration](skills/sfx-kit/catalogue.md#celebration) | 5 | Applause, party poppers, confetti and fireworks |
-| [Time](skills/sfx-kit/catalogue.md#time) | 6 | Clocks ticking, alarms, timers, stopwatches and countdowns |
-| [Money](skills/sfx-kit/catalogue.md#money) | 7 | Coins, a till, paying by card and counting notes |
+| [Celebration](skills/sfx-kit/catalogue.md#celebration) | 9 | Applause, cheers, drum rolls, air horns, level-ups, party poppers, confetti and fireworks |
+| [Time](skills/sfx-kit/catalogue.md#time) | 9 | Clocks ticking, alarms, timers, stopwatches and countdowns |
+| [Money](skills/sfx-kit/catalogue.md#money) | 11 | Coins, a till, paying by card, counting notes, receipt printers and payouts |
 | [Digital](skills/sfx-kit/catalogue.md#digital) | 20 | Scanning, processing, glitches, static and data security |
 | [Data](skills/sfx-kit/catalogue.md#data) | 12 | Count-ups, progress, bars, charts and numbers landing |
+| [Comedy and memes](skills/sfx-kit/catalogue.md#comedy-and-memes) | 7 | Joke stings, cartoon reactions, censor bleeps, slaps and meme fail sounds |
+| [Dark and eerie](skills/sfx-kit/catalogue.md#dark-and-eerie) | 6 | Suspense, horror stings, dark pulses, eerie synths, ghost wind and sci-fi signals |
 
-Every sound is a WAV file (48 kHz, 24-bit), 67 MB in all.
+Every sound is a WAV file (48 kHz, 24-bit), 75 MB in all.
 
 ## Install as an agent skill
 
@@ -56,7 +58,7 @@ npx skills add nkchinh/sfx-kit -a claude-code   # for one agent only
 npx skills add nkchinh/sfx-kit --list           # see what's in the repo without installing
 ```
 
-The skill is about 67 MB, as it carries all 320 WAVs. Then just ask, for example: *"add sound effects to
+The skill is about 75 MB, as it carries all 349 WAVs. Then just ask, for example: *"add sound effects to
 `promo.mp4`: the logo lands at 0.8 s, three bullet points pop in at 2, 2.5 and 3 s, voiceover from 1 to 6 s"*.
 Rendering a finished mix needs `ffmpeg` and `python3`; choosing and placing sounds needs neither.
 
@@ -104,10 +106,47 @@ file's path, and `plan` turns a list of moments into start times, rates and gain
 
 ## How they're made
 
-Every sound is synthesised by code: struck materials, air, friction, bubbles and tuned instruments, modelled on how
-real things make sound, and clean electronic tones for the sounds that are digital by nature. No recordings, samples
-or other sound libraries went into any of them. The sounds, and the code that makes them, were created with Claude,
-Anthropic's AI model, directed by Wyzowl, and every one was listened to and approved before release.
+The original 320 sounds are synthesised by code: struck materials, air, friction, bubbles and tuned instruments,
+modelled on how real things make sound, and clean electronic tones for the sounds that are digital by nature. They
+were created with Claude, Anthropic's AI model, directed by Wyzowl, and listened to and approved before release.
+
+An additional 29 CC0 sound effects (covering comedy/memes, dark/eerie atmospheres, explosions, sirens, buzzers,
+digital/gentle alarms, drum rolls, air horns, level-ups, group cheers and retail/arcade money cues) are merged from
+[apexnorthca/free-sale-sounds](https://github.com/apexnorthca/free-sale-sounds) ([slapalert.com/sounds](https://slapalert.com/sounds)),
+resampled and loudness-matched to the same 48 kHz / 24-bit WAV standard. Each merged sound also records its `source`
+in [`sounds.json`](skills/sfx-kit/sounds.json):
+
+| Sound ID | Original file | Source & author | Licence |
+| --- | --- | --- | --- |
+| `money-bill-counter` | `money.wav` | "Money Counter.wav" by [aidansamuel](https://freesound.org/people/aidansamuel/sounds/540135/) (via free-sale-sounds) | CC0 1.0 |
+| `money-receipt-printer` | `receipt-printer.wav` | "Thermal Receipt Print & Cut" by [twisterad3](https://freesound.org/people/twisterad3/sounds/413838/) (via free-sale-sounds) | CC0 1.0 |
+| `money-retro-coin` | `retro-coin.wav` | [Slap Alert](https://slapalert.com/sounds/retro-coin) | CC0 1.0 |
+| `money-slot-payout` | `slot-payout.wav` | "slot machine payout.wav" by [jack126guy](https://freesound.org/people/jack126guy/sounds/361346/) (via free-sale-sounds) | CC0 1.0 |
+| `celebration-air-horn` | `air-horn.wav` | "air horn close and loud.WAV" by [goose278](https://freesound.org/people/goose278/sounds/174819/) (via free-sale-sounds) | CC0 1.0 |
+| `celebration-drum-roll` | `drum-roll.wav` | [Slap Alert](https://slapalert.com/sounds/drum-roll) | CC0 1.0 |
+| `celebration-level-up` | `level-up.wav` | [Slap Alert](https://slapalert.com/sounds/level-up) | CC0 1.0 |
+| `celebration-yay` | `yay.wav` | "Group_Yay_Cheer.wav" by [Stevedrums](https://freesound.org/people/Stevedrums/sounds/393402/) (via free-sale-sounds) | CC0 1.0 |
+| `time-alarm-digital` | `alarm-clock.wav` | [Slap Alert](https://slapalert.com/sounds/alarm-clock) | CC0 1.0 |
+| `time-alarm-gentle` | `gentle-alarm.wav` | [Slap Alert](https://slapalert.com/sounds/gentle-alarm) | CC0 1.0 |
+| `time-wake-up-chime` | `wake-up-chime.wav` | [Slap Alert](https://slapalert.com/sounds/wake-up-chime) | CC0 1.0 |
+| `notification-buzzer` | `buzzer.wav` | [Slap Alert](https://slapalert.com/sounds/buzzer) | CC0 1.0 |
+| `notification-siren` | `siren.wav` | [Slap Alert](https://slapalert.com/sounds/siren) | CC0 1.0 |
+| `cinematic-explosion` | `explosion.wav` | [Slap Alert](https://slapalert.com/sounds/explosion) | CC0 1.0 |
+| `tone-beep` | `beep.wav` | [Slap Alert](https://slapalert.com/sounds/beep) | CC0 1.0 |
+| `tone-kalimba` | `kalimba-pluck.wav` | [Slap Alert](https://slapalert.com/sounds/kalimba-pluck) | CC0 1.0 |
+| `comedy-ba-dum-tss` | `ba-dum-tss.wav` | [Slap Alert](https://slapalert.com/sounds/ba-dum-tss) | CC0 1.0 |
+| `comedy-censor-beep` | `censor-beep.wav` | [Slap Alert](https://slapalert.com/sounds/censor-beep) | CC0 1.0 |
+| `comedy-monkey` | `monkey.wav` | "undefined" by [AntumDeluge](https://freesound.org/people/AntumDeluge/sounds/417823/) (via free-sale-sounds) | CC0 1.0 |
+| `comedy-sad-trombone` | `sad-trombone.wav` | "wah wah sad trombone.wav" by [kirbydx](https://freesound.org/people/kirbydx/sounds/175409/) (via free-sale-sounds) | CC0 1.0 |
+| `comedy-slap` | `slap.wav` | [Slap Alert](https://slapalert.com/sounds/slap) | CC0 1.0 |
+| `comedy-whistle-up` | `whistle-up.wav` | [Slap Alert](https://slapalert.com/sounds/whistle-up) | CC0 1.0 |
+| `comedy-whomp-whomp` | `whomp-whomp.wav` | [Slap Alert](https://slapalert.com/sounds/whomp-whomp) | CC0 1.0 |
+| `dark-alien-signal` | `alien-signal.wav` | [Slap Alert](https://slapalert.com/sounds/alien-signal) | CC0 1.0 |
+| `dark-creepy-music-box` | `creepy-music-box.wav` | [Slap Alert](https://slapalert.com/sounds/creepy-music-box) | CC0 1.0 |
+| `dark-eerie-synth` | `eerie-synth.wav` | [Slap Alert](https://slapalert.com/sounds/eerie-synth) | CC0 1.0 |
+| `dark-ghost-wind` | `ghost-wind.wav` | [Slap Alert](https://slapalert.com/sounds/ghost-wind) | CC0 1.0 |
+| `dark-horror-sting` | `horror-sting.wav` | [Slap Alert](https://slapalert.com/sounds/horror-sting) | CC0 1.0 |
+| `dark-pulse` | `dark-pulse.wav` | [Slap Alert](https://slapalert.com/sounds/dark-pulse) | CC0 1.0 |
 
 ## Licence
 
@@ -115,4 +154,4 @@ Anthropic's AI model, directed by Wyzowl, and every one was listened to and appr
 them, and share them, with no need to ask or credit. If you'd like to give credit, though, it's welcome: "SFX Kit by
 Wyzowl".
 
-Version 1.0.0.
+Version 1.1.0.

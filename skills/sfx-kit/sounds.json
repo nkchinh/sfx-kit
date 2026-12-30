@@ -1,8 +1,8 @@
 {
   "$schema": "./sounds.schema.json",
   "name": "SFX Kit",
-  "version": "1.0.0",
-  "description": "320 original sound effects for videos, animations and interfaces, with the data an AI tool needs to choose, place and mix each one.",
+  "version": "1.1.0",
+  "description": "349 CC0 sound effects for videos, animations and interfaces, with the data an AI tool needs to choose, place and mix each one.",
   "homepage": "https://github.com/wyzowl/sfx-kit",
   "license": "CC0-1.0",
   "credit": "Not required. If you'd like to: \"SFX Kit by Wyzowl\" (https://github.com/wyzowl/sfx-kit).",
@@ -178,13 +178,14 @@
       "title": "Cinematic hits",
       "description": "Big, bass-heavy hits for title slams, trailer beats and dramatic moments",
       "folder": "sounds/cinematic-hits",
-      "count": 8,
+      "count": 9,
       "dimensions": {
         "kind": [
           "drum",
           "slam",
           "metal",
-          "thunder"
+          "thunder",
+          "explosion"
         ],
         "intensity": [
           "big",
@@ -485,9 +486,9 @@
     {
       "id": "notifications",
       "title": "Notifications",
-      "description": "Success and failure, errors, alerts, messages and attention",
+      "description": "Success and failure, errors, alerts, buzzers, sirens, messages and attention",
       "folder": "sounds/notifications",
-      "count": 28,
+      "count": 30,
       "dimensions": {
         "kind": [
           "success",
@@ -495,7 +496,8 @@
           "alert",
           "message-in",
           "message-out",
-          "attention"
+          "attention",
+          "siren"
         ],
         "intensity": [
           "soft",
@@ -520,25 +522,30 @@
           "minor",
           "wobble",
           "deflate",
-          "low"
+          "low",
+          "buzzer"
         ]
       },
       "labels": {
         "message-in": "Message in",
         "message-out": "Message out",
-        "ding-ding": "Ding-ding"
+        "ding-ding": "Ding-ding",
+        "siren": "Siren",
+        "buzzer": "Buzzer"
       }
     },
     {
       "id": "tones",
       "title": "Tones",
-      "description": "Single notes: a ding for highlights, and steps that rise as text or list items appear",
+      "description": "Single notes and tones: dings, beeps, kalimba plucks, and steps that rise as text or list items appear",
       "folder": "sounds/tones",
-      "count": 8,
+      "count": 10,
       "dimensions": {
         "kind": [
           "ding",
-          "step"
+          "step",
+          "beep",
+          "kalimba"
         ],
         "pitch": [
           "low",
@@ -558,7 +565,9 @@
         "step": "Step",
         "low": "Low",
         "mid": "Middle",
-        "high": "High"
+        "high": "High",
+        "beep": "Beep",
+        "kalimba": "Kalimba pluck"
       }
     },
     {
@@ -605,22 +614,30 @@
     {
       "id": "celebration",
       "title": "Celebration",
-      "description": "Applause, party poppers, confetti and fireworks",
+      "description": "Applause, cheers, drum rolls, air horns, level-ups, party poppers, confetti and fireworks",
       "folder": "sounds/celebration",
-      "count": 5,
+      "count": 9,
       "dimensions": {
         "item": [
           "applause-small",
           "applause-big",
           "popper",
           "confetti",
-          "fireworks"
+          "fireworks",
+          "yay",
+          "drum-roll",
+          "level-up",
+          "air-horn"
         ]
       },
       "labels": {
         "applause-small": "Applause, a few people",
         "applause-big": "Applause, a crowd",
-        "popper": "Party popper"
+        "popper": "Party popper",
+        "yay": "Group cheer",
+        "drum-roll": "Drum roll",
+        "level-up": "Level up",
+        "air-horn": "Air horn"
       }
     },
     {
@@ -628,7 +645,7 @@
       "title": "Time",
       "description": "Clocks ticking, alarms, timers, stopwatches and countdowns",
       "folder": "sounds/time",
-      "count": 6,
+      "count": 9,
       "dimensions": {
         "item": [
           "clock",
@@ -636,7 +653,10 @@
           "alarm",
           "timer",
           "stopwatch",
-          "countdown"
+          "countdown",
+          "alarm-digital",
+          "alarm-gentle",
+          "wake-up-chime"
         ]
       },
       "labels": {
@@ -644,15 +664,18 @@
         "clock-fast": "Fast ticking",
         "alarm": "Alarm clock",
         "timer": "Timer done",
-        "countdown": "3-2-1 countdown"
+        "countdown": "3-2-1 countdown",
+        "alarm-digital": "Digital alarm",
+        "alarm-gentle": "Gentle alarm",
+        "wake-up-chime": "Wake-up chime"
       }
     },
     {
       "id": "money",
       "title": "Money",
-      "description": "Coins, a till, paying by card and counting notes",
+      "description": "Coins, a till, paying by card, counting notes, receipt printers and payouts",
       "folder": "sounds/money",
-      "count": 7,
+      "count": 11,
       "dimensions": {
         "item": [
           "coin-drop",
@@ -661,7 +684,11 @@
           "coin-stack",
           "register",
           "card-tap",
-          "notes"
+          "notes",
+          "bill-counter",
+          "receipt-printer",
+          "retro-coin",
+          "slot-payout"
         ]
       },
       "labels": {
@@ -671,7 +698,11 @@
         "coin-stack": "Coins stacking",
         "register": "Cash register",
         "card-tap": "Card tap",
-        "notes": "Counting notes"
+        "notes": "Counting notes",
+        "bill-counter": "Bill counter",
+        "receipt-printer": "Receipt printer",
+        "retro-coin": "Retro game coin",
+        "slot-payout": "Slot machine payout"
       }
     },
     {
@@ -748,6 +779,58 @@
         "bar": "Bar grows",
         "chart": "Chart reveal",
         "land": "Number lands"
+      }
+    },
+    {
+      "id": "comedy-and-memes",
+      "title": "Comedy and memes",
+      "description": "Joke stings, cartoon reactions, censor bleeps, slaps and meme fail sounds",
+      "folder": "sounds/comedy-and-memes",
+      "count": 7,
+      "dimensions": {
+        "item": [
+          "ba-dum-tss",
+          "sad-trombone",
+          "whomp-whomp",
+          "censor-beep",
+          "slap",
+          "monkey",
+          "whistle-up"
+        ]
+      },
+      "labels": {
+        "ba-dum-tss": "Ba dum tss",
+        "sad-trombone": "Sad trombone",
+        "whomp-whomp": "Whomp whomp",
+        "censor-beep": "Censor beep",
+        "slap": "Slap",
+        "monkey": "Monkey",
+        "whistle-up": "Slide whistle up"
+      }
+    },
+    {
+      "id": "dark-and-eerie",
+      "title": "Dark and eerie",
+      "description": "Suspense, horror stings, dark pulses, eerie synths, ghost wind and sci-fi signals",
+      "folder": "sounds/dark-and-eerie",
+      "count": 6,
+      "dimensions": {
+        "item": [
+          "eerie-synth",
+          "alien-signal",
+          "dark-pulse",
+          "ghost-wind",
+          "horror-sting",
+          "creepy-music-box"
+        ]
+      },
+      "labels": {
+        "eerie-synth": "Eerie synth",
+        "alien-signal": "Alien signal",
+        "dark-pulse": "Dark pulse",
+        "ghost-wind": "Ghost wind",
+        "horror-sting": "Horror sting",
+        "creepy-music-box": "Creepy music box"
       }
     }
   ],
@@ -5170,6 +5253,85 @@
       ],
       "character": "massive, drum and boom",
       "sha256": "1898a2ae71e05345375fbbccea2a206369ce3d83f9921cc17f1e4e7623707ec6"
+    },
+    {
+      "id": "cinematic-explosion",
+      "name": "Explosion, big",
+      "category": "cinematic-hits",
+      "file": "sounds/cinematic-hits/cinematic-explosion.wav",
+      "variant": {
+        "kind": "explosion",
+        "intensity": "big"
+      },
+      "description": "A big explosion: a sharp blast, a roaring wave of noise that rumbles away, and debris scattering after it.",
+      "use_for": [
+        "Explosions, blasts and dramatic destruction moments",
+        "Mind-blown meme edits and over-the-top impact reveals",
+        "Action transitions, trailer beats and catastrophic failures"
+      ],
+      "avoid_for": [
+        "Subtle UI or corporate scenes (use impact-medium-soft or boom-hit-soft)",
+        "On top of speech: full-spectrum blast and rumble bury a voice"
+      ],
+      "tags": [
+        "cinematic",
+        "explosion",
+        "blast",
+        "boom",
+        "bang",
+        "debris",
+        "action",
+        "dramatic",
+        "impact",
+        "mind blown",
+        "meme"
+      ],
+      "duration": 3.2,
+      "channels": 1,
+      "sync": {
+        "at": 0.008,
+        "meets": "instant",
+        "how": "Put the sync point (the blast at 0.008 s) on the exact frame of detonation."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.008,
+        "body_end": 1.032,
+        "audible_end": 2.62
+      },
+      "level": {
+        "lufs": -18.5,
+        "true_peak_dbtp": -13.5,
+        "tier": "big"
+      },
+      "under_voiceover_db": -8,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.15
+        ],
+        "notes": "Slow down slightly for a larger, heavier blast, or speed up for a tighter punch."
+      },
+      "pairs_with": [
+        {
+          "category": "risers-and-fallers",
+          "how": "A built-up detonation: end riser-1s-strong or riser-2s-strong right on the explosion's sync point."
+        },
+        {
+          "category": "booms-and-bass",
+          "how": "Extra sub weight: layer bass-sub-drop-short on the same frame at −4 dB."
+        }
+      ],
+      "character": "explosive, rumbling",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "explosion.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/explosion",
+        "license": "CC0-1.0"
+      },
+      "sha256": "7e5531c4fc465a3b95342f6182e924737fbeabffedf75b182be52279d4097760"
     },
     {
       "id": "cinematic-metal-big",
@@ -15534,6 +15696,95 @@
       "sha256": "f4d75e08bdcfa6dc9f939cee8a973e2b9a7c96c6ef33d07ffebd20854dbde44a"
     },
     {
+      "id": "notification-buzzer",
+      "name": "Game show buzzer",
+      "category": "notifications",
+      "file": "sounds/notifications/notification-buzzer.wav",
+      "variant": {
+        "outcome": "failure",
+        "style": "buzzer"
+      },
+      "description": "A harsh, low electronic buzzer sounding three times.",
+      "use_for": [
+        "Wrong answers in quizzes, trivia and game-show formats",
+        "Hard rejection, failed check or time expired",
+        "Comedic 'nope' or blatant mistake callouts"
+      ],
+      "avoid_for": [
+        "Gentle UI validation errors (use notification-error-soft or notification-failure-knock)",
+        "On top of speech: the harsh buzz masks a voice"
+      ],
+      "tags": [
+        "notification",
+        "buzzer",
+        "wrong",
+        "error",
+        "failure",
+        "quiz",
+        "game show",
+        "incorrect",
+        "rejected",
+        "alert",
+        "harsh"
+      ],
+      "duration": 2.6,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Sync point on the frame the wrong answer or error appears; repeats at 0.86 and 1.71 s."
+      },
+      "parts": [
+        {
+          "what": "first buzz",
+          "at": 0.0
+        },
+        {
+          "what": "second buzz",
+          "at": 0.86
+        },
+        {
+          "what": "third buzz",
+          "at": 1.71
+        }
+      ],
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.347,
+        "body_end": 2.267,
+        "audible_end": 2.269
+      },
+      "level": {
+        "lufs": -21.0,
+        "true_peak_dbtp": -19.7,
+        "tier": "failure"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          0.95,
+          1.05
+        ],
+        "notes": "Cut cleanly before 0.86 s (with a 20 ms fade out) for a single buzzer hit."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "A red X appearing: pop-medium-in right on the first buzz."
+        }
+      ],
+      "character": "harsh, low buzz",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "buzzer.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/buzzer",
+        "license": "CC0-1.0"
+      },
+      "sha256": "e2aaac1ba1ad24a358a82da039e0baa00218970f08dea42381d9fd0541dec7fa"
+    },
+    {
       "id": "notification-error-clear",
       "name": "Error, clear",
       "category": "notifications",
@@ -16466,6 +16717,85 @@
       "sha256": "4de58e3c164ea68be291eebb9584427932ad589a327c6b261a2433b782edbf27"
     },
     {
+      "id": "notification-siren",
+      "name": "Wailing siren",
+      "category": "notifications",
+      "file": "sounds/notifications/notification-siren.wav",
+      "variant": {
+        "kind": "siren",
+        "intensity": "clear"
+      },
+      "description": "A wailing emergency siren: one urgent tone sweeping up and back down, twice.",
+      "use_for": [
+        "Emergencies, red alerts and breaking-news warnings",
+        "Security incidents, police/alarm motifs and critical outages",
+        "Comedic overreaction to a minor mistake"
+      ],
+      "avoid_for": [
+        "Subtle app alerts or routine warnings (use notification-alert-clear)",
+        "On top of speech: the sweeping tone dominates the vocal range"
+      ],
+      "tags": [
+        "notification",
+        "siren",
+        "alarm",
+        "emergency",
+        "warning",
+        "alert",
+        "police",
+        "urgent",
+        "red alert",
+        "danger"
+      ],
+      "duration": 4.0,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start it when the red alert or emergency moment begins."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.052,
+        "body_end": 4.0,
+        "audible_end": 4.0
+      },
+      "span_seconds": 4.0,
+      "fits_seconds": [
+        3.64,
+        4.44
+      ],
+      "level": {
+        "lufs": -20.5,
+        "true_peak_dbtp": -20.4,
+        "tier": "clear"
+      },
+      "under_voiceover_db": -6,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.1
+        ],
+        "notes": "Cut at 2.0 s (with a 30 ms fade out) for a single siren sweep, or loop for longer alerts."
+      },
+      "pairs_with": [
+        {
+          "category": "digital",
+          "how": "A cyber emergency: follow digital-breach with the siren as the warning screen takes over."
+        }
+      ],
+      "character": "urgent wailing sweep",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "siren.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/siren",
+        "license": "CC0-1.0"
+      },
+      "sha256": "05b8b29942e9a445d381b591d2e02aa8c02d6a1d17f3c282db59b8872b0db1b5"
+    },
+    {
       "id": "notification-success-bubble",
       "name": "Success, bubble",
       "category": "notifications",
@@ -17116,6 +17446,77 @@
       "sha256": "0700101e75de508ffc58d7f9e3ee007da63bd86535c3594e5d02ae1bc71550ca"
     },
     {
+      "id": "tone-beep",
+      "name": "Electronic beep",
+      "category": "tones",
+      "file": "sounds/tones/tone-beep.wav",
+      "variant": {
+        "kind": "beep"
+      },
+      "description": "One clean, short electronic beep.",
+      "use_for": [
+        "Scanners, barcode checks, microwaves and simple devices",
+        "Clean technical confirmations, status cues and timer steps",
+        "Minimalist beep cues in demos and explainers"
+      ],
+      "avoid_for": [
+        "Warm, organic or playful brands (use tone-ding-mid or tone-kalimba)"
+      ],
+      "tags": [
+        "tone",
+        "beep",
+        "electronic",
+        "scanner",
+        "device",
+        "signal",
+        "ping",
+        "cue",
+        "digital"
+      ],
+      "duration": 0.293,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Sync point on the frame the beep triggers."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.042,
+        "body_end": 0.291,
+        "audible_end": 0.292
+      },
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -23.0,
+        "tier": "ding"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.15
+        ],
+        "notes": "Small rate changes raise or lower the beep pitch cleanly."
+      },
+      "pairs_with": [
+        {
+          "category": "interface",
+          "how": "A keypad or device action: click-button-medium first, then the beep immediately after."
+        }
+      ],
+      "character": "clean electronic tone",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "beep.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/beep",
+        "license": "CC0-1.0"
+      },
+      "sha256": "4506ab15fd7dc47ac24aadde21e1a51787720d51eef719faf7cad57f49eb16f4"
+    },
+    {
       "id": "tone-ding-high",
       "name": "Ding, high",
       "category": "tones",
@@ -17306,6 +17707,78 @@
       ],
       "character": "bright bell, C6",
       "sha256": "ee072e95a2634c39a0b54efb06a41e0cc337d4a502719d9b45e85474f6b32837"
+    },
+    {
+      "id": "tone-kalimba",
+      "name": "Kalimba pluck",
+      "category": "tones",
+      "file": "sounds/tones/tone-kalimba.wav",
+      "variant": {
+        "kind": "kalimba"
+      },
+      "description": "One warm plucked metal tine note that rings out gently, like a thumb piano.",
+      "use_for": [
+        "Soft highlights, thoughtful points and friendly callouts",
+        "Calm explainers, human stories and lifestyle videos",
+        "Subtle punctuation for text or cards appearing"
+      ],
+      "avoid_for": [
+        "Errors, warnings or harsh industrial tech"
+      ],
+      "tags": [
+        "tone",
+        "kalimba",
+        "pluck",
+        "thumb piano",
+        "note",
+        "warm",
+        "organic",
+        "musical",
+        "highlight",
+        "soft"
+      ],
+      "duration": 0.95,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Sync point on the frame the highlight or element appears."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.008,
+        "body_end": 0.521,
+        "audible_end": 0.949
+      },
+      "level": {
+        "lufs": -23.5,
+        "true_peak_dbtp": -18.9,
+        "tier": "ding"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          1,
+          1
+        ],
+        "notes": "Don't change the rate: it detunes the note."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "A gentle element reveal: layer pop-small-in at −6 dB on the same frame."
+        }
+      ],
+      "character": "warm plucked metal",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "kalimba-pluck.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/kalimba-pluck",
+        "license": "CC0-1.0"
+      },
+      "sha256": "e7e40a2e0848ea05a90642d2f1adbaa11cd1a2792ba3f675015637761ec74ba7"
     },
     {
       "id": "tone-step-1",
@@ -19244,6 +19717,89 @@
       "sha256": "329c1a297186d212fd51fbe8730cd8075b9355e9f72011ea30f5b175962cb951"
     },
     {
+      "id": "celebration-air-horn",
+      "name": "Air horn",
+      "category": "celebration",
+      "file": "sounds/celebration/celebration-air-horn.wav",
+      "variant": {
+        "item": "air-horn"
+      },
+      "description": "Two loud, brash blasts of a truck air horn, recorded up close.",
+      "use_for": [
+        "Hype moments, big announcements and sports highlights",
+        "Meme edits, comedic celebrations and party energy",
+        "Winning a match, hitting a huge milestone"
+      ],
+      "avoid_for": [
+        "Calm, corporate or understated videos",
+        "On top of speech: it's loud and cuts right through a voice"
+      ],
+      "tags": [
+        "celebration",
+        "air horn",
+        "horn",
+        "hype",
+        "meme",
+        "sports",
+        "party",
+        "loud",
+        "announcement",
+        "win"
+      ],
+      "duration": 1.231,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Sync point on the frame the first blast hits; the second blast follows at 0.55 s."
+      },
+      "parts": [
+        {
+          "what": "first blast",
+          "at": 0.0
+        },
+        {
+          "what": "second blast",
+          "at": 0.55
+        }
+      ],
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.66,
+        "body_end": 1.065,
+        "audible_end": 1.166
+      },
+      "level": {
+        "lufs": -19.5,
+        "true_peak_dbtp": -17.6,
+        "tier": "air-horn"
+      },
+      "under_voiceover_db": -6,
+      "adapt": {
+        "rate": [
+          0.95,
+          1.05
+        ],
+        "notes": "Cut just before 0.55 s (with a 20 ms fade out) for a single blast."
+      },
+      "pairs_with": [
+        {
+          "category": "celebration",
+          "how": "Maximum hype: pair with celebration-confetti or celebration-applause-big."
+        }
+      ],
+      "character": "loud, brash brass",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "air-horn.wav (\"air horn close and loud.WAV\")",
+        "author": "goose278 (Freesound)",
+        "url": "https://freesound.org/people/goose278/sounds/174819/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "ec2bcbb196c007ab83e2d9c7a7e264cf9c1c5c2806c9555c31ef851f9db07e23"
+    },
+    {
       "id": "celebration-applause-big",
       "name": "Applause, a crowd",
       "category": "celebration",
@@ -19455,6 +20011,98 @@
       "sha256": "7339030f9af6e7f14ca474c033dbbd3bb1d09623548694395f74b78b6eaa3b19"
     },
     {
+      "id": "celebration-drum-roll",
+      "name": "Drum roll",
+      "category": "celebration",
+      "file": "sounds/celebration/celebration-drum-roll.wav",
+      "variant": {
+        "item": "drum-roll"
+      },
+      "description": "A snare drum roll that builds in tension, ending in one hard hit with a crash cymbal.",
+      "use_for": [
+        "Building suspense before announcing a winner, prize or big reveal",
+        "Countdown-style unveilings and award moments",
+        "Dramatic or playful reveals of a final number or result"
+      ],
+      "avoid_for": [
+        "Quick UI reveals under two seconds (use riser-1s-soft)",
+        "On top of speech: the crash cymbal masks a voice"
+      ],
+      "tags": [
+        "celebration",
+        "drum roll",
+        "snare",
+        "cymbal",
+        "reveal",
+        "suspense",
+        "anticipation",
+        "announcement",
+        "winner",
+        "award"
+      ],
+      "duration": 4.0,
+      "channels": 1,
+      "sync": {
+        "at": 2.685,
+        "meets": "arrival",
+        "how": "Put the sync point (the cymbal crash at 2.685 s) on the exact frame of the reveal."
+      },
+      "parts": [
+        {
+          "what": "drum roll starts",
+          "at": 0.02
+        },
+        {
+          "what": "cymbal crash",
+          "at": 2.685
+        }
+      ],
+      "timing": {
+        "audible_start": 0.01,
+        "onset": 0.014,
+        "peak": 2.685,
+        "body_end": 3.076,
+        "audible_end": 3.956
+      },
+      "span_seconds": 2.665,
+      "fits_seconds": [
+        2.22,
+        3.14
+      ],
+      "level": {
+        "lufs": -20.5,
+        "true_peak_dbtp": -11.3,
+        "tier": "drum-roll"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "To shorten the roll without changing pitch, trim from the start with a 30 ms fade in."
+      },
+      "pairs_with": [
+        {
+          "category": "celebration",
+          "how": "Winner announced: follow the crash immediately with celebration-yay or celebration-applause-big."
+        },
+        {
+          "category": "shimmers",
+          "how": "A glittering reveal: add shimmer-medium-bright right on the crash."
+        }
+      ],
+      "character": "building snare and crash",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "drum-roll.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/drum-roll",
+        "license": "CC0-1.0"
+      },
+      "sha256": "a44e10a71f9171002e66e97f1b7eca7afea78575ae8c354767be23728ab7cba8"
+    },
+    {
       "id": "celebration-fireworks",
       "name": "Firework",
       "category": "celebration",
@@ -19530,6 +20178,90 @@
       "sha256": "c1b40f6c1cf0b9277376863c185f8db48280929afac5c89a1f3668000b75bf6a"
     },
     {
+      "id": "celebration-level-up",
+      "name": "Level up",
+      "category": "celebration",
+      "file": "sounds/celebration/celebration-level-up.wav",
+      "variant": {
+        "item": "level-up"
+      },
+      "description": "A bright rising run of bell notes that lands and rings out on a triumphant top note.",
+      "use_for": [
+        "Levelling up, unlocking a badge, rank or achievement",
+        "Upgrading a plan, skill or status in a product demo",
+        "Milestone reached in games, apps and tutorials"
+      ],
+      "avoid_for": [
+        "Subtle background confirmations (use notification-success-soft)",
+        "On top of speech: bright ringing bells compete with a voice"
+      ],
+      "tags": [
+        "celebration",
+        "level up",
+        "achievement",
+        "upgrade",
+        "unlock",
+        "badge",
+        "game",
+        "milestone",
+        "bells",
+        "win",
+        "success"
+      ],
+      "duration": 1.1,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Sync point on the frame the level-up begins; the held top note lands at 0.275 s."
+      },
+      "parts": [
+        {
+          "what": "rising run",
+          "at": 0.0
+        },
+        {
+          "what": "final held note",
+          "at": 0.275
+        }
+      ],
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.28,
+        "body_end": 0.813,
+        "audible_end": 1.1
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -15.5,
+        "tier": "level-up"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          1,
+          1
+        ],
+        "notes": "Don't change the rate: it detunes the bell notes."
+      },
+      "pairs_with": [
+        {
+          "category": "shimmers",
+          "how": "A glowing upgrade badge: layer shimmer-short-sparkle at 0.275 s at −4 dB."
+        }
+      ],
+      "character": "bright, ascending bells",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "level-up.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/level-up",
+        "license": "CC0-1.0"
+      },
+      "sha256": "062b77ce0664c013c24a82123526e861ce4e7d88f63717d28c5ab5ac3c3662fa"
+    },
+    {
       "id": "celebration-popper",
       "name": "Party popper",
       "category": "celebration",
@@ -19595,6 +20327,79 @@
       "sha256": "029c305b45aa3c74a63bacea2330053d609e8697844799c1afd45efb1b547df3"
     },
     {
+      "id": "celebration-yay",
+      "name": "Group cheer (yay)",
+      "category": "celebration",
+      "file": "sounds/celebration/celebration-yay.wav",
+      "variant": {
+        "item": "yay"
+      },
+      "description": "A small group of people cheering an enthusiastic 'yay!'.",
+      "use_for": [
+        "Playful wins, team celebrations and happy surprises",
+        "Birthdays, kids' content, social videos and friendly milestones",
+        "Reacting to good news or a completed goal"
+      ],
+      "avoid_for": [
+        "Formal or serious corporate pieces",
+        "On top of speech: human voices clash directly with a voiceover"
+      ],
+      "tags": [
+        "celebration",
+        "yay",
+        "cheer",
+        "crowd",
+        "group",
+        "happy",
+        "win",
+        "voice",
+        "party",
+        "playful"
+      ],
+      "duration": 1.39,
+      "channels": 1,
+      "sync": {
+        "at": 0.241,
+        "meets": "instant",
+        "how": "Put the sync point (where the cheer starts at 0.241 s) on the frame the good news lands."
+      },
+      "timing": {
+        "audible_start": 0.185,
+        "onset": 0.241,
+        "peak": 0.337,
+        "body_end": 1.238,
+        "audible_end": 1.312
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -20.3,
+        "tier": "yay"
+      },
+      "under_voiceover_db": -6,
+      "adapt": {
+        "rate": [
+          0.95,
+          1.05
+        ],
+        "notes": "Keep near rate 1 so the voices sound natural."
+      },
+      "pairs_with": [
+        {
+          "category": "celebration",
+          "how": "A party moment: start celebration-popper or celebration-confetti right with the cheer."
+        }
+      ],
+      "character": "cheerful group vocal",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "yay.wav (\"Group_Yay_Cheer.wav\")",
+        "author": "Stevedrums (Freesound)",
+        "url": "https://freesound.org/people/Stevedrums/sounds/393402/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "7b5f22e35bb01ea484363c82953792260436743d3964f9bb68ee34fb1e61d517"
+    },
+    {
       "id": "time-alarm",
       "name": "Alarm clock",
       "category": "time",
@@ -19658,6 +20463,193 @@
       ],
       "character": "rattling bells",
       "sha256": "aae78ca98fed919ccf4753e34b1f9422494d9618adc4f19b75806caa01870b3b"
+    },
+    {
+      "id": "time-alarm-digital",
+      "name": "Digital alarm clock",
+      "category": "time",
+      "file": "sounds/time/time-alarm-digital.wav",
+      "variant": {
+        "item": "alarm-digital"
+      },
+      "description": "A digital bedside alarm clock: four quick, sharp high beeps, a pause, repeated three times.",
+      "use_for": [
+        "Waking up, morning routines and bedside clock scenes",
+        "Hard deadlines, time-up alerts and urgent reminders",
+        "Modern or digital alarm moments"
+      ],
+      "avoid_for": [
+        "Calm scenes or subtle UI reminders (use time-alarm-gentle or time-timer)",
+        "On top of speech: the piercing beeps cut over a voice"
+      ],
+      "tags": [
+        "time",
+        "alarm",
+        "clock",
+        "digital",
+        "beeps",
+        "wake up",
+        "morning",
+        "deadline",
+        "urgent",
+        "reminder"
+      ],
+      "duration": 2.468,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start it when the alarm goes off; bursts repeat at 0, 1.0 and 2.0 s."
+      },
+      "parts": [
+        {
+          "what": "first burst",
+          "at": 0.0
+        },
+        {
+          "what": "second burst",
+          "at": 1.0
+        },
+        {
+          "what": "third burst",
+          "at": 2.0
+        }
+      ],
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.011,
+        "body_end": 2.462,
+        "audible_end": 2.463
+      },
+      "span_seconds": 2.462,
+      "fits_seconds": [
+        2.24,
+        2.74
+      ],
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -23.4,
+        "tier": "alarm-digital"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          0.95,
+          1.05
+        ],
+        "notes": "Cut cleanly in the silence before 1.0 s or 2.0 s for one or two bursts, or loop for longer."
+      },
+      "pairs_with": [
+        {
+          "category": "interface",
+          "how": "Snoozing the alarm: cut the alarm cleanly on a click-button-firm or impact-light-firm."
+        }
+      ],
+      "character": "sharp digital beeps",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "alarm-clock.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/alarm-clock",
+        "license": "CC0-1.0"
+      },
+      "sha256": "c011dcaff83dedc03c7a2b68cd86acf30cf2bcccda62b4c651f0bb4c4704e3ad"
+    },
+    {
+      "id": "time-alarm-gentle",
+      "name": "Gentle alarm",
+      "category": "time",
+      "file": "sounds/time/time-alarm-gentle.wav",
+      "variant": {
+        "item": "alarm-gentle"
+      },
+      "description": "Three soft rising bell notes repeated four times, growing gradually louder each time.",
+      "use_for": [
+        "Calm morning alarms, smartphone wake-ups and wellness routines",
+        "Gentle reminders, scheduled alerts and calendar nudges",
+        "Softly escalating attention over a few seconds"
+      ],
+      "avoid_for": [
+        "Urgent emergencies or harsh warnings (use time-alarm-digital or notification-siren)"
+      ],
+      "tags": [
+        "time",
+        "alarm",
+        "gentle",
+        "soft",
+        "bells",
+        "morning",
+        "wake up",
+        "phone",
+        "reminder",
+        "calm"
+      ],
+      "duration": 4.688,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start it as the alarm begins; phrases repeat at 0, 1.21, 2.40 and 3.60 s."
+      },
+      "parts": [
+        {
+          "what": "first phrase",
+          "at": 0.0
+        },
+        {
+          "what": "second phrase",
+          "at": 1.205
+        },
+        {
+          "what": "third phrase",
+          "at": 2.4
+        },
+        {
+          "what": "fourth phrase",
+          "at": 3.6
+        }
+      ],
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 3.931,
+        "body_end": 4.426,
+        "audible_end": 4.679
+      },
+      "span_seconds": 4.426,
+      "fits_seconds": [
+        4.43,
+        4.43
+      ],
+      "level": {
+        "lufs": -23.5,
+        "true_peak_dbtp": -18.7,
+        "tier": "alarm-gentle"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          1,
+          1
+        ],
+        "notes": "Don't change the rate: it detunes the bells. Cut between phrases (before 1.20, 2.40 or 3.60 s) to shorten."
+      },
+      "pairs_with": [
+        {
+          "category": "interface",
+          "how": "Dismissing the alarm: follow with click-tap-soft."
+        }
+      ],
+      "character": "soft rising bells",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "gentle-alarm.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/gentle-alarm",
+        "license": "CC0-1.0"
+      },
+      "sha256": "d2ea6667a9e04ce59f58d45f3acc28183fc70ec29e1667f45f0cac307b385b5c"
     },
     {
       "id": "time-clock",
@@ -19992,6 +20984,161 @@
       ],
       "character": "ting-ting",
       "sha256": "d7e2f137b81f3142f1c1600200c000c758cdc528c6b0eeeafbc00622651948dd"
+    },
+    {
+      "id": "time-wake-up-chime",
+      "name": "Wake-up chime",
+      "category": "time",
+      "file": "sounds/time/time-wake-up-chime.wav",
+      "variant": {
+        "item": "wake-up-chime"
+      },
+      "description": "Four slow, warm bell notes stepping upward and left to ring out peacefully.",
+      "use_for": [
+        "Morning transitions, sunrise scenes and fresh starts",
+        "Mindfulness, sleep apps and peaceful reminders",
+        "Opening a calm daily update or wellness segment"
+      ],
+      "avoid_for": [
+        "Fast-paced edits or urgent alerts"
+      ],
+      "tags": [
+        "time",
+        "wake up",
+        "chime",
+        "morning",
+        "bells",
+        "soft",
+        "calm",
+        "peaceful",
+        "reminder",
+        "wellness"
+      ],
+      "duration": 3.983,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start it as the morning cue or transition begins."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 1.663,
+        "body_end": 3.11,
+        "audible_end": 3.983
+      },
+      "span_seconds": 3.11,
+      "fits_seconds": [
+        3.11,
+        3.11
+      ],
+      "level": {
+        "lufs": -23.5,
+        "true_peak_dbtp": -19.4,
+        "tier": "wake-up-chime"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          1,
+          1
+        ],
+        "notes": "Don't change the rate: it detunes the bells. Fade out the tail early if you need a shorter ending."
+      },
+      "pairs_with": [
+        {
+          "category": "shimmers",
+          "how": "A bright sunrise reveal: layer shimmer-medium-soft quietly underneath."
+        }
+      ],
+      "character": "warm, slow bells",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "wake-up-chime.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/wake-up-chime",
+        "license": "CC0-1.0"
+      },
+      "sha256": "02df4cb8b0d91ef3673723f385b9d91120c33bfc19669dd114049ac561887c59"
+    },
+    {
+      "id": "money-bill-counter",
+      "name": "Bill counter machine",
+      "category": "money",
+      "file": "sounds/money/money-bill-counter.wav",
+      "variant": {
+        "item": "bill-counter"
+      },
+      "description": "A mechanical bill-counting machine rapidly flipping through a stack of banknotes.",
+      "use_for": [
+        "Large cash totals, big payouts or revenue surges",
+        "Banks, accounting and finance scenes",
+        "Fast money counting montages"
+      ],
+      "avoid_for": [
+        "Small or quiet personal payments (use money-notes or money-coin-drop)",
+        "On top of speech: the rapid mechanical flutter is busy"
+      ],
+      "tags": [
+        "money",
+        "cash",
+        "banknotes",
+        "bills",
+        "counter",
+        "machine",
+        "finance",
+        "revenue",
+        "counting",
+        "natural"
+      ],
+      "duration": 2.988,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start it as the machine begins counting; trim with a short fade out when it stops."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 2.699,
+        "body_end": 2.97,
+        "audible_end": 2.988
+      },
+      "span_seconds": 2.97,
+      "fits_seconds": [
+        2.7,
+        3.3
+      ],
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -11.3,
+        "tier": "bill-counter"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.1
+        ],
+        "notes": "Trim to length with a 30 ms fade out, or loop the middle for longer counting."
+      },
+      "pairs_with": [
+        {
+          "category": "data",
+          "how": "A fast revenue count-up: layer the bill counter under the climbing number, ending on money-register or data-number-land."
+        }
+      ],
+      "character": "mechanical, fluttering",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "money.wav (\"Money Counter.wav\")",
+        "author": "aidansamuel (Freesound)",
+        "url": "https://freesound.org/people/aidansamuel/sounds/540135/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "8cf074770c46abf43ed05d2b47df1ac6a7877c06d0327279f47dc52130c88792"
     },
     {
       "id": "money-card-tap",
@@ -20383,6 +21530,94 @@
       "sha256": "c89cbb7e5791699261afe20e41a3bf5e81e41a6f19e5ac5ad0427da89938b21b"
     },
     {
+      "id": "money-receipt-printer",
+      "name": "Receipt printer",
+      "category": "money",
+      "file": "sounds/money/money-receipt-printer.wav",
+      "variant": {
+        "item": "receipt-printer"
+      },
+      "description": "A thermal receipt printer feeding and printing a slip, then slicing the paper clean off.",
+      "use_for": [
+        "Checkout completed, order confirmed or invoice printed",
+        "Retail, cafes, POS demos and e-commerce receipts",
+        "Printing a summary or ticket"
+      ],
+      "avoid_for": [
+        "Abstract digital transactions without a receipt motif (use money-card-tap)"
+      ],
+      "tags": [
+        "money",
+        "receipt",
+        "printer",
+        "thermal",
+        "pos",
+        "checkout",
+        "order",
+        "retail",
+        "invoice",
+        "paper",
+        "natural"
+      ],
+      "duration": 1.567,
+      "channels": 1,
+      "sync": {
+        "at": 0.023,
+        "meets": "action-start",
+        "how": "Start it as the receipt begins printing; the paper cutter slices at about 1.01 s."
+      },
+      "parts": [
+        {
+          "what": "printing",
+          "at": 0.023
+        },
+        {
+          "what": "paper cut",
+          "at": 1.01
+        }
+      ],
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.023,
+        "peak": 1.213,
+        "body_end": 1.481,
+        "audible_end": 1.544
+      },
+      "span_seconds": 1.458,
+      "fits_seconds": [
+        1.27,
+        1.62
+      ],
+      "level": {
+        "lufs": -23.5,
+        "true_peak_dbtp": -9.9,
+        "tier": "receipt-printer"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.15
+        ],
+        "notes": "Cut before 1.01 s to drop the paper cutter, or speed up slightly for a shorter print."
+      },
+      "pairs_with": [
+        {
+          "category": "money",
+          "how": "A full checkout: money-card-tap first, then the receipt printer 200 ms after."
+        }
+      ],
+      "character": "thermal buzz and snip",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "receipt-printer.wav (\"Thermal Receipt Print & Cut\")",
+        "author": "twisterad3 (Freesound)",
+        "url": "https://freesound.org/people/twisterad3/sounds/413838/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "c2d78b7c6599c3b8f786e43ca5ebfec432ebca8baf6a7cf1af696a9ad85fad6c"
+    },
+    {
       "id": "money-register",
       "name": "Cash register",
       "category": "money",
@@ -20455,6 +21690,157 @@
       ],
       "character": "till and bell",
       "sha256": "14a028b35622d610413a46da7374a170c6bb9bad62346397012cc90b23fb10b6"
+    },
+    {
+      "id": "money-retro-coin",
+      "name": "Retro game coin",
+      "category": "money",
+      "file": "sounds/money/money-retro-coin.wav",
+      "variant": {
+        "item": "retro-coin"
+      },
+      "description": "Two quick 8-bit chiptune notes jumping up, like collecting a coin in a classic arcade game.",
+      "use_for": [
+        "Gamified rewards, points, tokens and arcade-style pickups",
+        "Playful sales, tips or micro-transactions",
+        "Retro gaming, pixel art and playful social edits"
+      ],
+      "avoid_for": [
+        "Serious corporate or financial scenes (use money-coin-drop or money-card-tap)"
+      ],
+      "tags": [
+        "money",
+        "coin",
+        "retro",
+        "8-bit",
+        "chiptune",
+        "arcade",
+        "game",
+        "pickup",
+        "points",
+        "reward",
+        "playful"
+      ],
+      "duration": 0.42,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Sync point on the frame the coin or point is collected."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.022,
+        "body_end": 0.42,
+        "audible_end": 0.42
+      },
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -21.2,
+        "tier": "retro-coin"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          1,
+          1
+        ],
+        "notes": "Keep at rate 1 so the chiptune interval stays in tune."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "A floating coin icon: a small pop as it appears, the retro coin when collected."
+        }
+      ],
+      "character": "bright 8-bit chip",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "retro-coin.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/retro-coin",
+        "license": "CC0-1.0"
+      },
+      "sha256": "711de52e41d50bed2e0e84d18b802de72fac1eca15825d46da09a8d9ff41c35c"
+    },
+    {
+      "id": "money-slot-payout",
+      "name": "Slot machine payout",
+      "category": "money",
+      "file": "sounds/money/money-slot-payout.wav",
+      "variant": {
+        "item": "slot-payout"
+      },
+      "description": "Coins pouring rapidly into a metal tray from a slot machine, with faint casino ambience behind them.",
+      "use_for": [
+        "Jackpots, windfalls and huge payouts",
+        "Gambling, prize draws and big bonus reveals",
+        "Exaggerated comic wealth moments"
+      ],
+      "avoid_for": [
+        "Subtle savings or everyday payments (use money-coin-drop or money-coins-pour)",
+        "On top of speech: the dense coin cascade masks a voice"
+      ],
+      "tags": [
+        "money",
+        "coins",
+        "slot",
+        "jackpot",
+        "payout",
+        "casino",
+        "win",
+        "bonus",
+        "cash",
+        "natural"
+      ],
+      "duration": 2.6,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start it as the coins begin pouring out."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.795,
+        "body_end": 2.579,
+        "audible_end": 2.6
+      },
+      "span_seconds": 2.579,
+      "fits_seconds": [
+        2.34,
+        2.87
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -13.3,
+        "tier": "slot-payout"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.1
+        ],
+        "notes": "Trim to length with a 50–100 ms fade out, or loop the middle for a longer jackpot."
+      },
+      "pairs_with": [
+        {
+          "category": "celebration",
+          "how": "A jackpot win: layer with celebration-yay or celebration-popper on the hit."
+        }
+      ],
+      "character": "metallic cascade, busy",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "slot-payout.wav (\"slot machine payout.wav\")",
+        "author": "jack126guy (Freesound)",
+        "url": "https://freesound.org/people/jack126guy/sounds/361346/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "364159439b3e214bb2fabea1191c4fd08682326a937066864bc4636ffd6d9bce"
     },
     {
       "id": "digital-blip-clear",
@@ -22672,6 +24058,1072 @@
       ],
       "character": "soft woody tick",
       "sha256": "a60916f54e990d5c67be412e5791e889f6b82d96dcf9a9b8d6e91f20b01517ab"
+    },
+    {
+      "id": "comedy-ba-dum-tss",
+      "name": "Ba dum tss",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-ba-dum-tss.wav",
+      "variant": {
+        "item": "ba-dum-tss"
+      },
+      "description": "The classic drum rimshot sting after a joke: a snare hit, a low tom, then a kick and crash cymbal.",
+      "use_for": [
+        "Landing a dad joke, pun or witty punchline",
+        "Self-aware comedic beats in tutorials, vlogs and social videos",
+        "Irony or playful sarcasm"
+      ],
+      "avoid_for": [
+        "Serious, formal or emotional moments",
+        "On top of speech: place it in the beat of silence right after the punchline"
+      ],
+      "tags": [
+        "comedy",
+        "meme",
+        "joke",
+        "punchline",
+        "rimshot",
+        "ba dum tss",
+        "drums",
+        "sting",
+        "pun",
+        "funny"
+      ],
+      "duration": 2.178,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Start it right on the beat after the punchline; snare at 0 s, tom at 0.19 s, cymbal crash at 0.48 s."
+      },
+      "parts": [
+        {
+          "what": "snare (ba)",
+          "at": 0.0
+        },
+        {
+          "what": "tom (dum)",
+          "at": 0.19
+        },
+        {
+          "what": "kick and crash (tss)",
+          "at": 0.48
+        }
+      ],
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.489,
+        "body_end": 0.938,
+        "audible_end": 1.871
+      },
+      "level": {
+        "lufs": -20.5,
+        "true_peak_dbtp": -11.9,
+        "tier": "ba-dum-tss"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          0.95,
+          1.05
+        ],
+        "notes": "Keep close to rate 1 so the drum kit sounds natural."
+      },
+      "pairs_with": [
+        {
+          "category": "celebration",
+          "how": "A cheesy joke winning the room: follow with celebration-applause-small."
+        }
+      ],
+      "character": "punchy kit rimshot",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "ba-dum-tss.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/ba-dum-tss",
+        "license": "CC0-1.0"
+      },
+      "sha256": "b8ec6c9e03085d37eb8486fef72d01e86aefeb5e3aba40e926ca9b3d036531a6"
+    },
+    {
+      "id": "comedy-censor-beep",
+      "name": "Censor beep",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-censor-beep.wav",
+      "variant": {
+        "item": "censor-beep"
+      },
+      "description": "The classic TV censor bleep: one second of a plain 1 kHz sine tone.",
+      "use_for": [
+        "Bleeping out swear words, secrets or redacted spoilers",
+        "Comedic censorship edits in vlogs, podcasts and reaction videos",
+        "Mock-redacting a price, name or confession"
+      ],
+      "avoid_for": [
+        "Subtle UI notifications (use tone-beep)",
+        "On top of speech you want heard: it is meant to replace or cover speech"
+      ],
+      "tags": [
+        "comedy",
+        "meme",
+        "censor",
+        "bleep",
+        "beep",
+        "tv",
+        "swear",
+        "redact",
+        "1khz",
+        "funny"
+      ],
+      "duration": 1.0,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start it on the exact frame the censored word begins, and trim its end to match the word's length."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.013,
+        "body_end": 1.0,
+        "audible_end": 1.0
+      },
+      "span_seconds": 1.0,
+      "fits_seconds": [
+        1.0,
+        1.0
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -22.0,
+        "tier": "censor-beep"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          1,
+          1
+        ],
+        "notes": "Keep at rate 1 so it stays at 1 kHz; trim to any length with a 5–10 ms fade out, or loop seamlessly for longer bleeps."
+      },
+      "pairs_with": [
+        {
+          "category": "digital",
+          "how": "A redacted screen moment: pair with digital-static for a mock broadcast cut."
+        }
+      ],
+      "character": "plain 1 kHz bleep",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "censor-beep.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/censor-beep",
+        "license": "CC0-1.0"
+      },
+      "sha256": "0d292f068f74776f48eb4513257925e7bc381ef16995a0f32a1d2f42b0172779"
+    },
+    {
+      "id": "comedy-monkey",
+      "name": "Monkey chatter",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-monkey.wav",
+      "variant": {
+        "item": "monkey"
+      },
+      "description": "A short, funny monkey vocalisation: quick excited chirps and hoots.",
+      "use_for": [
+        "Silly mistakes, chaotic moments and meme reactions",
+        "Playful animal or cartoon gags",
+        "Lighthearted blooper reels and social shorts"
+      ],
+      "avoid_for": [
+        "Corporate, serious or subtle edits",
+        "On top of speech: vocal chirps clash with a voiceover"
+      ],
+      "tags": [
+        "comedy",
+        "meme",
+        "monkey",
+        "animal",
+        "funny",
+        "silly",
+        "blooper",
+        "cartoon",
+        "reaction",
+        "chaotic"
+      ],
+      "duration": 1.267,
+      "channels": 1,
+      "sync": {
+        "at": 0.082,
+        "meets": "instant",
+        "how": "Put the sync point (0.082 s) on the frame of the silly reaction or cut."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.082,
+        "peak": 0.448,
+        "body_end": 1.099,
+        "audible_end": 1.186
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -15.5,
+        "tier": "monkey"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.15
+        ],
+        "notes": "Slight rate shifts change the character without breaking it."
+      },
+      "pairs_with": [
+        {
+          "category": "comedy-and-memes",
+          "how": "A chaotic gag: follow with comedy-slap or comedy-whistle-up."
+        }
+      ],
+      "character": "playful, vocal",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "monkey.wav (\"undefined\")",
+        "author": "AntumDeluge (Freesound)",
+        "url": "https://freesound.org/people/AntumDeluge/sounds/417823/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "5128cc61d6c82dc13a7a45a717168581a4853208786bd8e06c22c391939eece6"
+    },
+    {
+      "id": "comedy-sad-trombone",
+      "name": "Sad trombone",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-sad-trombone.wav",
+      "variant": {
+        "item": "sad-trombone"
+      },
+      "description": "The iconic descending muted trombone: wah, wah, wah, waaaah.",
+      "use_for": [
+        "Comedic fails, anticlimaxes and disappointing reveals",
+        "Losing a round, missed goals and funny setbacks",
+        "Exaggerated mock tragedy in YouTube and social edits"
+      ],
+      "avoid_for": [
+        "Genuine bad news, serious errors or subtle UI fails (use notification-error-soft)",
+        "On top of speech: it's long and expressive, best given its own beat"
+      ],
+      "tags": [
+        "comedy",
+        "meme",
+        "sad trombone",
+        "wah wah",
+        "fail",
+        "loser",
+        "disappointment",
+        "anticlimax",
+        "trombone",
+        "brass",
+        "funny"
+      ],
+      "duration": 4.538,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Start it right when the fail or bad news lands; the four notes enter at 0, 0.94, 1.87 and 2.83 s."
+      },
+      "parts": [
+        {
+          "what": "first wah",
+          "at": 0.0
+        },
+        {
+          "what": "second wah",
+          "at": 0.94
+        },
+        {
+          "what": "third wah",
+          "at": 1.87
+        },
+        {
+          "what": "final wah",
+          "at": 2.83
+        }
+      ],
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.486,
+        "body_end": 4.183,
+        "audible_end": 4.509
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -16.8,
+        "tier": "sad-trombone"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          1,
+          1
+        ],
+        "notes": "Don't change the rate: it detunes the trombone. Use comedy-whomp-whomp when you need a shorter fail sting."
+      },
+      "pairs_with": [
+        {
+          "category": "notifications",
+          "how": "A quiz fail: notification-buzzer first, then the sad trombone right after."
+        }
+      ],
+      "character": "wry muted brass",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "sad-trombone.wav (\"wah wah sad trombone.wav\")",
+        "author": "kirbydx (Freesound)",
+        "url": "https://freesound.org/people/kirbydx/sounds/175409/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "b593d977d39812a4f100f73a44fab0efd76d658f787e2837d78e4ca00c95bf67"
+    },
+    {
+      "id": "comedy-slap",
+      "name": "Comic slap",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-slap.wav",
+      "variant": {
+        "item": "slap"
+      },
+      "description": "A sharp crack paired with a punchy low thump: a classic slap.",
+      "use_for": [
+        "Comic slaps, facepalms and sharp meme punch-ins",
+        "Slapstick hits and snappy visual transitions",
+        "Dramatic text or sticker slapping onto screen"
+      ],
+      "avoid_for": [
+        "Gentle UI landings (use impact-light-firm or click-clap-soft)"
+      ],
+      "tags": [
+        "comedy",
+        "meme",
+        "slap",
+        "hit",
+        "smack",
+        "crack",
+        "facepalm",
+        "slapstick",
+        "impact",
+        "punchy"
+      ],
+      "duration": 0.175,
+      "channels": 1,
+      "sync": {
+        "at": 0.007,
+        "meets": "instant",
+        "how": "Put the sync point (0.007 s) on the exact frame of impact."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.007,
+        "body_end": 0.064,
+        "audible_end": 0.119
+      },
+      "level": {
+        "lufs": -20.0,
+        "true_peak_dbtp": -7.4,
+        "tier": "slap"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.15
+        ],
+        "notes": "Slightly lower rate makes it heavier; higher rate makes it snappier."
+      },
+      "pairs_with": [
+        {
+          "category": "whooshes",
+          "how": "A wind-up and slap: whoosh-fast-hard leading straight into the slap's sync point."
+        }
+      ],
+      "character": "sharp crack and thump",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "slap.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/slap",
+        "license": "CC0-1.0"
+      },
+      "sha256": "31e01d43643fdeef29fc871f23a0fbc27fc7abedb5057164740805c14046e7d0"
+    },
+    {
+      "id": "comedy-whistle-up",
+      "name": "Slide whistle up",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-whistle-up.wav",
+      "variant": {
+        "item": "whistle-up"
+      },
+      "description": "A short, bright slide whistle gliding smoothly upward in pitch.",
+      "use_for": [
+        "Cartoon jumps, eyebrows raising and sudden upward motion",
+        "Playful charts, prices or metrics shooting up",
+        "Cheeky pop-ins and lighthearted comedy beats"
+      ],
+      "avoid_for": [
+        "Serious or corporate videos (use zip-in-soft or riser-1s-soft)"
+      ],
+      "tags": [
+        "comedy",
+        "meme",
+        "whistle",
+        "slide whistle",
+        "cartoon",
+        "up",
+        "rise",
+        "jump",
+        "playful",
+        "funny"
+      ],
+      "duration": 0.543,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start it as the upward motion or jump begins."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.127,
+        "body_end": 0.453,
+        "audible_end": 0.508
+      },
+      "span_seconds": 0.453,
+      "fits_seconds": [
+        0.38,
+        0.57
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -23.5,
+        "tier": "whistle-up"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.2
+        ],
+        "notes": "Change the rate to fit a shorter or longer upward move."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "A cartoon leap into place: land the end of the whistle on pop-medium-in."
+        }
+      ],
+      "character": "bright rising whistle",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "whistle-up.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/whistle-up",
+        "license": "CC0-1.0"
+      },
+      "sha256": "ccdc45dcd764b536b93bf3f2615a621745d23dbf7423425e9d08b30cbe90e2b8"
+    },
+    {
+      "id": "comedy-whomp-whomp",
+      "name": "Whomp whomp",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-whomp-whomp.wav",
+      "variant": {
+        "item": "whomp-whomp"
+      },
+      "description": "Two short, falling muted brass notes: a quick comedic letdown.",
+      "use_for": [
+        "Quick comedic fails, awkward pauses and flat jokes",
+        "Short social edits where sad-trombone is too long",
+        "Minor bloopers, wrong guesses and playful anticlimaxes"
+      ],
+      "avoid_for": [
+        "Serious errors or professional app demos (use notification-error-soft)",
+        "On top of speech: give it its own quick beat"
+      ],
+      "tags": [
+        "comedy",
+        "meme",
+        "whomp whomp",
+        "womp womp",
+        "fail",
+        "letdown",
+        "brass",
+        "awkward",
+        "funny",
+        "short"
+      ],
+      "duration": 0.894,
+      "channels": 1,
+      "sync": {
+        "at": 0.006,
+        "meets": "instant",
+        "how": "Put the sync point (0.006 s) on the frame the letdown lands; second note falls at 0.385 s."
+      },
+      "parts": [
+        {
+          "what": "first note",
+          "at": 0.006
+        },
+        {
+          "what": "second note",
+          "at": 0.385
+        }
+      ],
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.006,
+        "peak": 0.561,
+        "body_end": 0.807,
+        "audible_end": 0.878
+      },
+      "level": {
+        "lufs": -21.0,
+        "true_peak_dbtp": -16.2,
+        "tier": "whomp-whomp"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          1,
+          1
+        ],
+        "notes": "Keep at rate 1 so the brass interval stays natural."
+      },
+      "pairs_with": [
+        {
+          "category": "comedy-and-memes",
+          "how": "An awkward cut: place it right after a sudden freeze-frame."
+        }
+      ],
+      "character": "muted falling brass",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "whomp-whomp.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/whomp-whomp",
+        "license": "CC0-1.0"
+      },
+      "sha256": "26f3f960d456d52b2a818ea2a7d563e4eb8107d24291a5575ecd8332f8cb5428"
+    },
+    {
+      "id": "dark-alien-signal",
+      "name": "Alien signal",
+      "category": "dark-and-eerie",
+      "file": "sounds/dark-and-eerie/dark-alien-signal.wav",
+      "variant": {
+        "item": "alien-signal"
+      },
+      "description": "Glassy, gliding electronic tones that tremble and drop in and out, like a far-off transmission from space.",
+      "use_for": [
+        "Sci-fi scenes, space visuals and mysterious broadcasts",
+        "UFO, conspiracy, anomaly or unexplained-phenomenon segments",
+        "Eerie tech or deep-space atmosphere"
+      ],
+      "avoid_for": [
+        "Bright corporate or everyday tech demos (use digital-scan-clear)",
+        "On top of speech: mid-high trembling tones compete with a voice"
+      ],
+      "tags": [
+        "dark",
+        "eerie",
+        "alien",
+        "signal",
+        "sci-fi",
+        "space",
+        "ufo",
+        "transmission",
+        "mystery",
+        "creepy",
+        "synth"
+      ],
+      "duration": 3.6,
+      "channels": 1,
+      "sync": {
+        "at": 0.011,
+        "meets": "action-start",
+        "how": "Start it as the mysterious signal, radar or sci-fi visual appears."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.011,
+        "peak": 2.695,
+        "body_end": 3.198,
+        "audible_end": 3.596
+      },
+      "span_seconds": 3.187,
+      "fits_seconds": [
+        2.77,
+        3.75
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -22.0,
+        "tier": "alien-signal"
+      },
+      "under_voiceover_db": -6,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.15
+        ],
+        "notes": "Trim to length with a 200–300 ms fade out."
+      },
+      "pairs_with": [
+        {
+          "category": "digital",
+          "how": "Intercepting a signal: lead in with digital-static or digital-radio."
+        }
+      ],
+      "character": "glassy, trembling",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "alien-signal.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/alien-signal",
+        "license": "CC0-1.0"
+      },
+      "sha256": "8a13762c0fab95db3347c8c864d92f28efef844bf4ddd8bde332a40fb6886434"
+    },
+    {
+      "id": "dark-creepy-music-box",
+      "name": "Creepy music box",
+      "category": "dark-and-eerie",
+      "file": "sounds/dark-and-eerie/dark-creepy-music-box.wav",
+      "variant": {
+        "item": "creepy-music-box"
+      },
+      "description": "Seven small, delicate bell notes, slightly out of tune, slowing down as the mechanism winds out.",
+      "use_for": [
+        "Horror intros, spooky storytelling and unsettling twists",
+        "Halloween edits, haunted-house scenes and true-crime mood",
+        "Creepy nostalgia or uncanny reveals"
+      ],
+      "avoid_for": [
+        "Warm, cheerful or family-friendly content",
+        "On top of speech: bright bell notes pull attention from a voice"
+      ],
+      "tags": [
+        "dark",
+        "eerie",
+        "creepy",
+        "music box",
+        "horror",
+        "spooky",
+        "halloween",
+        "haunted",
+        "bells",
+        "unsettling",
+        "thriller"
+      ],
+      "duration": 4.823,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start it as the eerie scene or reveal begins; let the final notes wind down."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.748,
+        "body_end": 3.812,
+        "audible_end": 4.528
+      },
+      "span_seconds": 3.812,
+      "fits_seconds": [
+        3.81,
+        3.81
+      ],
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -17.8,
+        "tier": "creepy-music-box"
+      },
+      "under_voiceover_db": -6,
+      "adapt": {
+        "rate": [
+          1,
+          1
+        ],
+        "notes": "Keep at rate 1 to preserve its eerie detuned winding-down feel; fade out early if needed."
+      },
+      "pairs_with": [
+        {
+          "category": "dark-and-eerie",
+          "how": "A horror turn: cut the music box abruptly with dark-horror-sting."
+        }
+      ],
+      "character": "detuned, delicate",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "creepy-music-box.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/creepy-music-box",
+        "license": "CC0-1.0"
+      },
+      "sha256": "580a1aa4c15400a1a236438764aea7910653925d4927be963523dc12b590e1f7"
+    },
+    {
+      "id": "dark-eerie-synth",
+      "name": "Eerie synth swell",
+      "category": "dark-and-eerie",
+      "file": "sounds/dark-and-eerie/dark-eerie-synth.wav",
+      "variant": {
+        "item": "eerie-synth"
+      },
+      "description": "A slow, dark retro synth chord that drifts up a step and gradually opens up.",
+      "use_for": [
+        "Suspenseful intros, dark plot twists and sci-fi dread",
+        "Thriller title cards, mystery documentaries and cyberpunk moods",
+        "Building uneasy atmosphere under a slow camera push"
+      ],
+      "avoid_for": [
+        "Upbeat, cheerful or fast-paced edits",
+        "On top of speech: dense low-mid synth pads compete with a voice"
+      ],
+      "tags": [
+        "dark",
+        "eerie",
+        "synth",
+        "retro",
+        "suspense",
+        "tension",
+        "dread",
+        "thriller",
+        "sci-fi",
+        "pad",
+        "atmosphere",
+        "horror"
+      ],
+      "duration": 5.44,
+      "channels": 1,
+      "sync": {
+        "at": 0.138,
+        "meets": "action-start",
+        "how": "Start it as the dark scene or slow reveal begins; it swells toward 3.6 s and fades out."
+      },
+      "timing": {
+        "audible_start": 0.014,
+        "onset": 0.138,
+        "peak": 3.6,
+        "body_end": 4.774,
+        "audible_end": 5.273
+      },
+      "span_seconds": 4.636,
+      "fits_seconds": [
+        4.21,
+        5.15
+      ],
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -13.9,
+        "tier": "eerie-synth"
+      },
+      "under_voiceover_db": -7,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.1
+        ],
+        "notes": "Fade out with a 400 ms fade if the scene cuts early."
+      },
+      "pairs_with": [
+        {
+          "category": "booms-and-bass",
+          "how": "A dramatic title card: land boom-hit-strong right as the synth reaches full swell."
+        }
+      ],
+      "character": "dark, swelling synth",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "eerie-synth.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/eerie-synth",
+        "license": "CC0-1.0"
+      },
+      "sha256": "b77215e2b333fc7987156231503aaef98fd0d72edee2022df583b5ebe6c341a7"
+    },
+    {
+      "id": "dark-ghost-wind",
+      "name": "Ghost wind",
+      "category": "dark-and-eerie",
+      "file": "sounds/dark-and-eerie/dark-ghost-wind.wav",
+      "variant": {
+        "item": "ghost-wind"
+      },
+      "description": "Hollow, breathy wind that rises and falls, like cold air drifting through an empty house at night.",
+      "use_for": [
+        "Haunted, abandoned or lonely atmospheric scenes",
+        "Spooky transitions, winter chills and ghost stories",
+        "Emptiness, silence or barren-wasteland jokes"
+      ],
+      "avoid_for": [
+        "Crisp UI transitions (use whoosh-slow-soft)",
+        "On top of speech: keep low or use between lines"
+      ],
+      "tags": [
+        "dark",
+        "eerie",
+        "ghost",
+        "wind",
+        "hollow",
+        "spooky",
+        "horror",
+        "atmosphere",
+        "ambient",
+        "night",
+        "cold",
+        "empty"
+      ],
+      "duration": 4.979,
+      "channels": 1,
+      "sync": {
+        "at": 0.277,
+        "meets": "action-start",
+        "how": "Start it as the eerie scene opens; the gust peaks around 2.16 s and dies away."
+      },
+      "timing": {
+        "audible_start": 0.041,
+        "onset": 0.277,
+        "peak": 2.162,
+        "body_end": 4.553,
+        "audible_end": 4.912
+      },
+      "span_seconds": 4.276,
+      "fits_seconds": [
+        3.56,
+        5.03
+      ],
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -14.3,
+        "tier": "ghost-wind"
+      },
+      "under_voiceover_db": -6,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Loops well from the middle with a 500 ms crossfade for longer atmospheric beds."
+      },
+      "pairs_with": [
+        {
+          "category": "dark-and-eerie",
+          "how": "A haunted room: layer dark-creepy-music-box over the ghost wind."
+        }
+      ],
+      "character": "hollow, breathy",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "ghost-wind.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/ghost-wind",
+        "license": "CC0-1.0"
+      },
+      "sha256": "a93e68437cb9cc549b0a1592552460068d48e78123af63368c7a1590bf1c92ee"
+    },
+    {
+      "id": "dark-horror-sting",
+      "name": "Horror sting",
+      "category": "dark-and-eerie",
+      "file": "sounds/dark-and-eerie/dark-horror-sting.wav",
+      "variant": {
+        "item": "horror-sting"
+      },
+      "description": "A sharp rising hiss that slams into a piercing, dissonant chord and dies away.",
+      "use_for": [
+        "Jump scares, shocking twists and sudden horror reveals",
+        "Thriller cuts, dramatic villain entrances and spooky stings",
+        "Comedic mock-horror reactions to scary news or bills"
+      ],
+      "avoid_for": [
+        "Calm or friendly videos",
+        "On top of speech: the dissonant chord is intentionally jarring"
+      ],
+      "tags": [
+        "dark",
+        "eerie",
+        "horror",
+        "sting",
+        "jump scare",
+        "scary",
+        "shock",
+        "twist",
+        "thriller",
+        "dissonant",
+        "chord"
+      ],
+      "duration": 2.881,
+      "channels": 1,
+      "sync": {
+        "at": 0.786,
+        "meets": "arrival",
+        "how": "Put the sync point (the clashing chord at 0.786 s) on the exact frame of the scare or shock reveal."
+      },
+      "parts": [
+        {
+          "what": "rising hiss",
+          "at": 0.18
+        },
+        {
+          "what": "clashing chord",
+          "at": 0.786
+        }
+      ],
+      "timing": {
+        "audible_start": 0.162,
+        "onset": 0.399,
+        "peak": 0.786,
+        "body_end": 1.652,
+        "audible_end": 2.635
+      },
+      "span_seconds": 0.606,
+      "fits_seconds": [
+        0.55,
+        0.67
+      ],
+      "level": {
+        "lufs": -19.5,
+        "true_peak_dbtp": -10.9,
+        "tier": "horror-sting"
+      },
+      "under_voiceover_db": -8,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.1
+        ],
+        "notes": "Trim the start if you want a shorter lead-in hiss before the chord."
+      },
+      "pairs_with": [
+        {
+          "category": "cinematic-hits",
+          "how": "A massive jump scare: layer cinematic-drum-big or boom-hit-strong right on the chord at 0.786 s."
+        }
+      ],
+      "character": "sharp, dissonant",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "horror-sting.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/horror-sting",
+        "license": "CC0-1.0"
+      },
+      "sha256": "0ab31a7cfbcd938ff4d928a6295532cc0e514b27de205dac1777dff0c7dc9c1b"
+    },
+    {
+      "id": "dark-pulse",
+      "name": "Dark heartbeat pulse",
+      "category": "dark-and-eerie",
+      "file": "sounds/dark-and-eerie/dark-pulse.wav",
+      "variant": {
+        "item": "dark-pulse"
+      },
+      "description": "A slow, low cinematic heartbeat: three deep double thumps with a resonant sub tail.",
+      "use_for": [
+        "Building tension, suspenseful pauses and high-stakes decisions",
+        "Thriller trailers, medical/stress drama and countdown tension",
+        "Waiting for a critical result or dramatic reveal"
+      ],
+      "avoid_for": [
+        "Lighthearted or corporate explainer moments",
+        "On top of speech: deep sub thumps rumble underneath a voice"
+      ],
+      "tags": [
+        "dark",
+        "eerie",
+        "pulse",
+        "heartbeat",
+        "thump",
+        "bass",
+        "tension",
+        "suspense",
+        "thriller",
+        "drama",
+        "deep"
+      ],
+      "duration": 3.4,
+      "channels": 1,
+      "sync": {
+        "at": 0.011,
+        "meets": "action-start",
+        "how": "Start it when the tension begins; the three double thumps land at 0.02, 1.00 and 1.98 s."
+      },
+      "parts": [
+        {
+          "what": "first heartbeat",
+          "at": 0.02
+        },
+        {
+          "what": "second heartbeat",
+          "at": 1.0
+        },
+        {
+          "what": "third heartbeat",
+          "at": 1.98
+        }
+      ],
+      "timing": {
+        "audible_start": 0.01,
+        "onset": 0.011,
+        "peak": 1.006,
+        "body_end": 2.662,
+        "audible_end": 3.13
+      },
+      "span_seconds": 2.651,
+      "fits_seconds": [
+        2.21,
+        3.12
+      ],
+      "level": {
+        "lufs": -21.0,
+        "true_peak_dbtp": -13.8,
+        "tier": "dark-pulse"
+      },
+      "under_voiceover_db": -8,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Speed up slightly for a racing pulse, or loop the 1-second beats for longer suspense."
+      },
+      "pairs_with": [
+        {
+          "category": "dark-and-eerie",
+          "how": "Building into a scare: end the third beat directly into dark-horror-sting."
+        },
+        {
+          "category": "risers-and-fallers",
+          "how": "Escalating tension: run riser-2s-strong across the second and third beats."
+        }
+      ],
+      "character": "deep, throbbing",
+      "source": {
+        "origin": "apexnorthca/free-sale-sounds",
+        "original_file": "dark-pulse.wav",
+        "author": "Slap Alert",
+        "url": "https://slapalert.com/sounds/dark-pulse",
+        "license": "CC0-1.0"
+      },
+      "sha256": "f7bd4471ac9f43428fbe126c656207c9f1b1315f3e62d6fc6435a2843eca248a"
     }
   ]
 }

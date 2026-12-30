@@ -1,6 +1,6 @@
 # SFX Kit catalogue
 
-Every sound in SFX Kit 1.0.0, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
+Every sound in SFX Kit 1.1.0, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
 
 ## Whooshes
 
@@ -98,10 +98,11 @@ Every sound in SFX Kit 1.0.0, one line each: its id (also its file name), length
 
 ## Cinematic hits
 
-<a id="cinematic-hits"></a>Big, bass-heavy hits for title slams, trailer beats and dramatic moments. 8 sounds in `sounds/cinematic-hits/`.
+<a id="cinematic-hits"></a>Big, bass-heavy hits for title slams, trailer beats and dramatic moments. 9 sounds in `sounds/cinematic-hits/`.
 
 - `cinematic-drum-big` 2.18 s, sync 0.011 s (meets the moment it happens): A giant drum struck hard: the crack of the stick and a big, deep boom. For: title slams and trailer beats.
 - `cinematic-drum-massive` 3.33 s, sync 0.034 s (meets the moment it happens): A colossal drum hit: a crack, then a huge boom sinking into a vast hall. For: title slams and trailer beats.
+- `cinematic-explosion` 3.20 s, sync 0.008 s (meets the moment it happens): A big explosion: a sharp blast, a roaring wave of noise that rumbles away, and debris scattering after it. For: explosions, blasts and dramatic destruction moments.
 - `cinematic-metal-big` 2.12 s, sync 0.030 s (meets the moment it happens): A big metal hit: a deep clang of steel ringing on. For: industrial, engineering and tech reveals.
 - `cinematic-metal-massive` 3.22 s, sync 0.015 s (meets the moment it happens): A massive metal hit: a great steel beam struck, its clang ringing into a vast hall. For: industrial, engineering and tech reveals.
 - `cinematic-slam-big` 2.23 s, sync 0.011 s (meets the moment it happens): A big slam: a heavy wooden door crashing shut in a hall. For: a door closing on a scene, or an ending.
@@ -192,7 +193,7 @@ Every sound in SFX Kit 1.0.0, one line each: its id (also its file name), length
 - `click-rocker-firm` 0.05 s, sync 0.021 s (meets the moment it happens): A firm rocker switch: a solid, chunky clunk, like a power switch. For: a power switch: on, off, start.
 - `click-rocker-medium` 0.04 s, sync 0.021 s (meets the moment it happens): A rocker switch: it tips over and lands with a chunky clunk. For: a power switch: on, off, start.
 - `click-rocker-soft` 0.04 s, sync 0.021 s (meets the moment it happens): A soft rocker switch: a tip and a gentle clunk. For: a power switch: on, off, start.
-- `click-snap-firm` 0.13 s, sync 0.015 s (meets the moment it happens): A sharp, bright finger snap. For: just like that: a change done in an instant.
+- `click-snap-firm` 0.12 s, sync 0.015 s (meets the moment it happens): A sharp, bright finger snap. For: just like that: a change done in an instant.
 - `click-snap-medium` 0.13 s, sync 0.015 s (meets the moment it happens): A clean finger snap. For: just like that: a change done in an instant.
 - `click-snap-soft` 0.15 s, sync 0.015 s (meets the moment it happens): A soft finger snap. For: just like that: a change done in an instant.
 - `click-tap-firm` 0.02 s, sync 0.009 s (meets the moment it happens): A firm, definite tap with a crisp tick. For: touchscreen taps in app demos.
@@ -310,12 +311,13 @@ Every sound in SFX Kit 1.0.0, one line each: its id (also its file name), length
 
 ## Notifications
 
-<a id="notifications"></a>Success and failure, errors, alerts, messages and attention. 28 sounds in `sounds/notifications/`.
+<a id="notifications"></a>Success and failure, errors, alerts, buzzers, sirens, messages and attention. 30 sounds in `sounds/notifications/`.
 
 - `notification-alert-clear` 0.66 s, sync 0.000 s (meets the moment it happens): A bright double ding: an alert. For: a new alert or warning.
 - `notification-alert-soft` 0.46 s, sync 0.000 s (meets the moment it happens): A warm double note: something needs a look. For: a new alert or warning.
 - `notification-attention-clear` 0.55 s, sync 0.000 s (meets the moment it happens): A single ringing chime. For: asking the viewer to look.
 - `notification-attention-soft` 0.33 s, sync 0.000 s (meets the moment it happens): A knock-knock on wood. For: asking the viewer to look.
+- `notification-buzzer` 2.60 s, sync 0.000 s (meets the moment it happens): A harsh, low electronic buzzer sounding three times. For: wrong answers in quizzes, trivia and game-show formats.
 - `notification-error-clear` 0.91 s, sync 0.000 s (meets the moment it happens): A clear, falling two-note chime: an error, without alarm. For: a failed action or a wrong input.
 - `notification-error-soft` 0.57 s, sync 0.000 s (meets the moment it happens): A soft, falling two-note marimba: something's not right, gently. For: a failed action or a wrong input.
 - `notification-failure-deflate` 0.54 s, sync 0.002 s (meets the moment it happens): Air whistling down, like a balloon letting go: a playful fail. For: a wrong answer, a mistake or a failed attempt.
@@ -330,6 +332,7 @@ Every sound in SFX Kit 1.0.0, one line each: its id (also its file name), length
 - `notification-message-in-soft` 0.42 s, sync 0.046 s (meets the moment it happens): A little bubble and a warm note: a new message. For: a message or email arriving.
 - `notification-message-out-clear` 0.57 s, sync 0.052 s (meets the moment it happens): A quick airy send with a bright little ping. For: a message or email being sent.
 - `notification-message-out-soft` 0.28 s, sync 0.061 s (meets the moment it happens): A soft puff of air with a small note: sent. For: a message or email being sent.
+- `notification-siren` 4.00 s, sync 0.000 s (meets the start of the action): A wailing emergency siren: one urgent tone sweeping up and back down, twice. For: emergencies, red alerts and breaking-news warnings.
 - `notification-success-bubble` 0.64 s, sync 0.045 s (meets the moment it happens): A bubble and two bright notes: a playful success. For: a task done, a goal reached, a right answer.
 - `notification-success-chime` 0.96 s, sync 0.000 s (meets the moment it happens): Two bells rising a fifth: a clear, bright success. For: a task done, a goal reached, a right answer.
 - `notification-success-clear` 0.61 s, sync 0.000 s (meets the moment it happens): A bright, rising three-note chime: success. For: a task completed or a form submitted.
@@ -343,16 +346,18 @@ Every sound in SFX Kit 1.0.0, one line each: its id (also its file name), length
 
 ## Tones
 
-<a id="tones"></a>Single notes: a ding for highlights, and steps that rise as text or list items appear. 8 sounds in `sounds/tones/`.
+<a id="tones"></a>Single notes and tones: dings, beeps, kalimba plucks, and steps that rise as text or list items appear. 10 sounds in `sounds/tones/`.
 
+- `tone-beep` 0.29 s, sync 0.000 s (meets the moment it happens): One clean, short electronic beep. For: scanners, barcode checks, microwaves and simple devices.
 - `tone-ding-high` 0.81 s, sync 0.000 s (meets the moment it happens): A small bell's clear ding (E, high). For: highlighting a key point, a feature or a benefit.
 - `tone-ding-low` 1.14 s, sync 0.000 s (meets the moment it happens): A small bell's clear ding (G, low). For: highlighting a key point, a feature or a benefit.
 - `tone-ding-mid` 1.06 s, sync 0.000 s (meets the moment it happens): A small bell's clear ding (C, middle). For: highlighting a key point, a feature or a benefit.
-- `tone-step-1` 0.51 s, sync 0.000 s (meets the moment it happens): Step 1 of 5: a soft marimba note (C), each one higher. For: words, lines or list items appearing one by one: step 1 for the first, 2 for the second….
-- `tone-step-2` 0.45 s, sync 0.000 s (meets the moment it happens): Step 2 of 5: a soft marimba note (E), each one higher. For: words, lines or list items appearing one by one: step 1 for the first, 2 for the second….
-- `tone-step-3` 0.40 s, sync 0.000 s (meets the moment it happens): Step 3 of 5: a soft marimba note (G), each one higher. For: words, lines or list items appearing one by one: step 1 for the first, 2 for the second….
-- `tone-step-4` 0.37 s, sync 0.000 s (meets the moment it happens): Step 4 of 5: a soft marimba note (A), each one higher. For: words, lines or list items appearing one by one: step 1 for the first, 2 for the second….
-- `tone-step-5` 0.35 s, sync 0.000 s (meets the moment it happens): Step 5 of 5: a soft marimba note (C), each one higher. For: words, lines or list items appearing one by one: step 1 for the first, 2 for the second….
+- `tone-kalimba` 0.95 s, sync 0.000 s (meets the moment it happens): One warm plucked metal tine note that rings out gently, like a thumb piano. For: soft highlights, thoughtful points and friendly callouts.
+- `tone-step-1` 0.51 s, sync 0.000 s (meets the moment it happens): Step 1 of 5: a soft marimba note (C), each one higher. For: words, lines or list items appearing one by one: step 1 for the first, 2 for the second…
+- `tone-step-2` 0.45 s, sync 0.000 s (meets the moment it happens): Step 2 of 5: a soft marimba note (E), each one higher. For: words, lines or list items appearing one by one: step 1 for the first, 2 for the second…
+- `tone-step-3` 0.40 s, sync 0.000 s (meets the moment it happens): Step 3 of 5: a soft marimba note (G), each one higher. For: words, lines or list items appearing one by one: step 1 for the first, 2 for the second…
+- `tone-step-4` 0.37 s, sync 0.000 s (meets the moment it happens): Step 4 of 5: a soft marimba note (A), each one higher. For: words, lines or list items appearing one by one: step 1 for the first, 2 for the second…
+- `tone-step-5` 0.35 s, sync 0.000 s (meets the moment it happens): Step 5 of 5: a soft marimba note (C), each one higher. For: words, lines or list items appearing one by one: step 1 for the first, 2 for the second…
 
 ## Shimmers
 
@@ -389,36 +394,47 @@ Every sound in SFX Kit 1.0.0, one line each: its id (also its file name), length
 
 ## Celebration
 
-<a id="celebration"></a>Applause, party poppers, confetti and fireworks. 5 sounds in `sounds/celebration/`.
+<a id="celebration"></a>Applause, cheers, drum rolls, air horns, level-ups, party poppers, confetti and fireworks. 9 sounds in `sounds/celebration/`.
 
+- `celebration-air-horn` 1.23 s, sync 0.000 s (meets the moment it happens): Two loud, brash blasts of a truck air horn, recorded up close. For: hype moments, big announcements and sports highlights.
 - `celebration-applause-big` 4.58 s, sync 0.000 s (meets the start of the action): A crowd applauding in a hall. For: a big achievement or launch.
 - `celebration-applause-small` 2.94 s, sync 0.000 s (meets the start of the action): A few people applauding warmly. For: praise for a person or a team.
 - `celebration-confetti` 2.05 s, sync 0.166 s (meets the moment it happens): A burst of confetti: a soft puff, then tiny paper flakes falling. For: confetti falling on screen.
+- `celebration-drum-roll` 4.00 s, sync 2.685 s (meets the arrival): A snare drum roll that builds in tension, ending in one hard hit with a crash cymbal. For: building suspense before announcing a winner, prize or big reveal.
 - `celebration-fireworks` 3.33 s, sync 0.989 s (meets the moment it happens): A firework: a rocket whistling up, a boom and a crackling shower. For: big launches and grand openings.
+- `celebration-level-up` 1.10 s, sync 0.000 s (meets the moment it happens): A bright rising run of bell notes that lands and rings out on a triumphant top note. For: levelling up, unlocking a badge, rank or achievement.
 - `celebration-popper` 0.95 s, sync 0.010 s (meets the moment it happens): A party popper: a sharp pop and streamers rustling out. For: congratulations, birthdays, anniversaries.
+- `celebration-yay` 1.39 s, sync 0.241 s (meets the moment it happens): A small group of people cheering an enthusiastic 'yay!'. For: playful wins, team celebrations and happy surprises.
 
 ## Time
 
-<a id="time"></a>Clocks ticking, alarms, timers, stopwatches and countdowns. 6 sounds in `sounds/time/`.
+<a id="time"></a>Clocks ticking, alarms, timers, stopwatches and countdowns. 9 sounds in `sounds/time/`.
 
 - `time-alarm` 2.31 s, sync 0.000 s (meets the start of the action): An alarm clock ringing: a hammer rattling between two bells. For: wake-up calls, reminders.
+- `time-alarm-digital` 2.47 s, sync 0.000 s (meets the start of the action): A digital bedside alarm clock: four quick, sharp high beeps, a pause, repeated three times. For: waking up, morning routines and bedside clock scenes.
+- `time-alarm-gentle` 4.69 s, sync 0.000 s (meets the start of the action): Three soft rising bell notes repeated four times, growing gradually louder each time. For: calm morning alarms, smartphone wake-ups and wellness routines.
 - `time-clock` 3.04 s, sync 0.000 s (meets the start of the action): A clock ticking: tick, tock, once a second. For: time passing, waiting.
 - `time-clock-fast` 2.53 s, sync 0.000 s (meets the start of the action): Fast, urgent ticking: twice a second. For: time running out, urgency.
 - `time-countdown` 3.60 s, sync 0.000 s (meets the moment it happens): A countdown: three beeps a second apart, then a higher beep on go. For: 3, 2, 1, go: launches and starts.
 - `time-stopwatch` 1.63 s, sync 0.000 s (meets the moment it happens): A stopwatch: a click to start, fine ticking, a click to stop. For: timing something: speed, records, races.
 - `time-timer` 1.10 s, sync 0.139 s (meets the moment it happens): A timer finishing: a click and a bright ting-ting. For: time's up, done, ready.
+- `time-wake-up-chime` 3.98 s, sync 0.000 s (meets the start of the action): Four slow, warm bell notes stepping upward and left to ring out peacefully. For: morning transitions, sunrise scenes and fresh starts.
 
 ## Money
 
-<a id="money"></a>Coins, a till, paying by card and counting notes. 7 sounds in `sounds/money/`.
+<a id="money"></a>Coins, a till, paying by card, counting notes, receipt printers and payouts. 11 sounds in `sounds/money/`.
 
+- `money-bill-counter` 2.99 s, sync 0.000 s (meets the start of the action): A mechanical bill-counting machine rapidly flipping through a stack of banknotes. For: large cash totals, big payouts or revenue surges.
 - `money-card-tap` 0.27 s, sync 0.113 s (meets the moment it happens): A contactless card tapped on a reader, and its beep. For: paying by card or phone.
 - `money-coin-drop` 0.68 s, sync 0.010 s (meets the moment it happens): A coin dropped on a table: it rings, bounces and rattles flat. For: a saving or a small payment.
 - `money-coin-spin` 2.06 s, sync 1.672 s (meets the arrival): A coin spinning on a table, rattling faster until it lies still. For: a decision hanging: a coin toss.
 - `money-coin-stack` 0.86 s, sync 0.000 s (meets the moment it happens): Coins set down on a stack, one by one: short, dry chinks. For: savings growing step by step.
-- `money-coins-pour` 1.13 s, sync 0.000 s (meets the start of the action): A handful of coins poured onto a pile: a dense, short clatter. For: savings, revenue or rewards piling up.
+- `money-coins-pour` 1.12 s, sync 0.000 s (meets the start of the action): A handful of coins poured onto a pile: a dense, short clatter. For: savings, revenue or rewards piling up.
 - `money-notes` 0.81 s, sync 0.000 s (meets the start of the action): Banknotes being counted, flicked through one by one. For: counting money, cash payments.
+- `money-receipt-printer` 1.57 s, sync 0.023 s (meets the start of the action): A thermal receipt printer feeding and printing a slip, then slicing the paper clean off. For: checkout completed, order confirmed or invoice printed.
 - `money-register` 0.91 s, sync 0.093 s (meets the moment it happens): A cash register: a key, the bell's ching and the drawer sliding open. For: a sale made, revenue in.
+- `money-retro-coin` 0.42 s, sync 0.000 s (meets the moment it happens): Two quick 8-bit chiptune notes jumping up, like collecting a coin in a classic arcade game. For: gamified rewards, points, tokens and arcade-style pickups.
+- `money-slot-payout` 2.60 s, sync 0.000 s (meets the start of the action): Coins pouring rapidly into a metal tray from a slot machine, with faint casino ambience behind them. For: jackpots, windfalls and huge payouts.
 
 ## Digital
 
@@ -438,7 +454,7 @@ Every sound in SFX Kit 1.0.0, one line each: its id (also its file name), length
 - `digital-power-up` 1.13 s, sync 0.000 s (meets the moment it happens): A device powering up: a click, its hum rising, a ping when it's ready. For: a device or screen switching on.
 - `digital-process-clear` 1.10 s, sync 0.071 s (meets the start of the action): Busy processing: a bright, steady run of pips. For: something loading or computing.
 - `digital-process-subtle` 1.12 s, sync 0.093 s (meets the start of the action): Quiet processing: a soft run of tiny pips. For: something loading or computing.
-- `digital-radio` 1.63 s, sync 0.000 s (meets the start of the action): A radio being tuned: static, whistles sweeping past, snatches of stations. For: searching for a signal, scanning channels.
+- `digital-radio` 1.62 s, sync 0.000 s (meets the start of the action): A radio being tuned: static, whistles sweeping past, snatches of stations. For: searching for a signal, scanning channels.
 - `digital-scan-clear` 0.84 s, sync 0.000 s (meets the start of the action): A clean scan: a defined tone gliding up, pulsing. For: scanning a document, face or code.
 - `digital-scan-subtle` 0.84 s, sync 0.000 s (meets the start of the action): A soft scan: a gentle tone gliding up with slow pulses. For: scanning a document, face or code.
 - `digital-scramble` 0.95 s, sync 0.000 s (meets the start of the action): Scrambling: rapid random pips, like text decoding. For: text or code decoding or scrambling.
@@ -461,3 +477,26 @@ Every sound in SFX Kit 1.0.0, one line each: its id (also its file name), length
 - `data-progress-long` 1.98 s, sync 0.008 s (meets the start of the action): A two-second progress fill. For: a progress bar filling.
 - `data-progress-short` 0.99 s, sync 0.007 s (meets the start of the action): A one-second progress fill: rising air with soft ticks filling in. For: a progress bar filling.
 - `data-tick` 0.02 s, sync 0.008 s (meets the moment it happens): A single soft, woody tick: one step of a number changing. For: a number stepping up or down.
+
+## Comedy and memes
+
+<a id="comedy-and-memes"></a>Joke stings, cartoon reactions, censor bleeps, slaps and meme fail sounds. 7 sounds in `sounds/comedy-and-memes/`.
+
+- `comedy-ba-dum-tss` 2.18 s, sync 0.000 s (meets the moment it happens): The classic drum rimshot sting after a joke: a snare hit, a low tom, then a kick and crash cymbal. For: landing a dad joke, pun or witty punchline.
+- `comedy-censor-beep` 1.00 s, sync 0.000 s (meets the start of the action): The classic TV censor bleep: one second of a plain 1 kHz sine tone. For: bleeping out swear words, secrets or redacted spoilers.
+- `comedy-monkey` 1.27 s, sync 0.082 s (meets the moment it happens): A short, funny monkey vocalisation: quick excited chirps and hoots. For: silly mistakes, chaotic moments and meme reactions.
+- `comedy-sad-trombone` 4.54 s, sync 0.000 s (meets the moment it happens): The iconic descending muted trombone: wah, wah, wah, waaaah. For: comedic fails, anticlimaxes and disappointing reveals.
+- `comedy-slap` 0.17 s, sync 0.007 s (meets the moment it happens): A sharp crack paired with a punchy low thump: a classic slap. For: comic slaps, facepalms and sharp meme punch-ins.
+- `comedy-whistle-up` 0.54 s, sync 0.000 s (meets the start of the action): A short, bright slide whistle gliding smoothly upward in pitch. For: cartoon jumps, eyebrows raising and sudden upward motion.
+- `comedy-whomp-whomp` 0.89 s, sync 0.006 s (meets the moment it happens): Two short, falling muted brass notes: a quick comedic letdown. For: quick comedic fails, awkward pauses and flat jokes.
+
+## Dark and eerie
+
+<a id="dark-and-eerie"></a>Suspense, horror stings, dark pulses, eerie synths, ghost wind and sci-fi signals. 6 sounds in `sounds/dark-and-eerie/`.
+
+- `dark-alien-signal` 3.60 s, sync 0.011 s (meets the start of the action): Glassy, gliding electronic tones that tremble and drop in and out, like a far-off transmission from space. For: sci-fi scenes, space visuals and mysterious broadcasts.
+- `dark-creepy-music-box` 4.82 s, sync 0.000 s (meets the start of the action): Seven small, delicate bell notes, slightly out of tune, slowing down as the mechanism winds out. For: horror intros, spooky storytelling and unsettling twists.
+- `dark-eerie-synth` 5.44 s, sync 0.138 s (meets the start of the action): A slow, dark retro synth chord that drifts up a step and gradually opens up. For: suspenseful intros, dark plot twists and sci-fi dread.
+- `dark-ghost-wind` 4.98 s, sync 0.277 s (meets the start of the action): Hollow, breathy wind that rises and falls, like cold air drifting through an empty house at night. For: haunted, abandoned or lonely atmospheric scenes.
+- `dark-horror-sting` 2.88 s, sync 0.786 s (meets the arrival): A sharp rising hiss that slams into a piercing, dissonant chord and dies away. For: jump scares, shocking twists and sudden horror reveals.
+- `dark-pulse` 3.40 s, sync 0.011 s (meets the start of the action): A slow, low cinematic heartbeat: three deep double thumps with a resonant sub tail. For: building tension, suspenseful pauses and high-stakes decisions.

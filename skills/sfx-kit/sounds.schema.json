@@ -142,6 +142,18 @@
           "items": { "type": "object", "required": ["category", "how"], "properties": { "category": { "type": "string" }, "how": { "type": "string" } } }
         },
         "character": { "type": "string", "description": "A word or two on its tone." },
+        "source": {
+          "type": "object",
+          "description": "Origin and attribution of the sound when merged from an external CC0 source.",
+          "required": ["origin", "original_file", "author", "url", "license"],
+          "properties": {
+            "origin": { "type": "string", "description": "Collection or repository the sound came from." },
+            "original_file": { "type": "string", "description": "Original file name or title at the source." },
+            "author": { "type": "string", "description": "Original creator or Freesound author." },
+            "url": { "type": "string", "description": "Source URL." },
+            "license": { "const": "CC0-1.0" }
+          }
+        },
         "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "The file's SHA-256." }
       }
     }
