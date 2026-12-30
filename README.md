@@ -2,7 +2,7 @@
 
 Also on Hugging Face: [huggingface.co/datasets/wyzowl/sfx-kit](https://huggingface.co/datasets/wyzowl/sfx-kit).
 
-349 CC0 sound effects for videos, animations and interfaces, made to be as easy for AI tools to use as for
+370 CC0 sound effects for videos, animations and interfaces, made to be as easy for AI tools to use as for
 people. Every sound comes with the data needed to choose it, place it in time and mix it: what it is, when to use it
 and when not to, its length, its sync point and its level.
 
@@ -40,10 +40,11 @@ Free for any use, commercial or not: [CC0](LICENSE), no credit required.
 | [Money](skills/sfx-kit/catalogue.md#money) | 11 | Coins, a till, paying by card, counting notes, receipt printers and payouts |
 | [Digital](skills/sfx-kit/catalogue.md#digital) | 20 | Scanning, processing, glitches, static and data security |
 | [Data](skills/sfx-kit/catalogue.md#data) | 12 | Count-ups, progress, bars, charts and numbers landing |
-| [Comedy and memes](skills/sfx-kit/catalogue.md#comedy-and-memes) | 7 | Joke stings, cartoon reactions, censor bleeps, slaps and meme fail sounds |
+| [Comedy and memes](skills/sfx-kit/catalogue.md#comedy-and-memes) | 10 | Joke stings, cartoon reactions, groans, laughs, censor bleeps, slaps and meme fail sounds |
 | [Dark and eerie](skills/sfx-kit/catalogue.md#dark-and-eerie) | 6 | Suspense, horror stings, dark pulses, eerie synths, ghost wind and sci-fi signals |
+| [Cartoon and anime](skills/sfx-kit/catalogue.md#cartoon-and-anime) | 18 | Playful cartoon pops, jumps, swooshes, twangs, bites, magic chimes, licks, kisses and anime reaction cues |
 
-Every sound is a WAV file (48 kHz, 24-bit), 75 MB in all.
+Every sound is a WAV file (48 kHz, 24-bit), 79 MB in all.
 
 ## Install as an agent skill
 
@@ -58,7 +59,7 @@ npx skills add nkchinh/sfx-kit -a claude-code   # for one agent only
 npx skills add nkchinh/sfx-kit --list           # see what's in the repo without installing
 ```
 
-The skill is about 75 MB, as it carries all 349 WAVs. Then just ask, for example: *"add sound effects to
+The skill is about 79 MB, as it carries all 370 WAVs. Then just ask, for example: *"add sound effects to
 `promo.mp4`: the logo lands at 0.8 s, three bullet points pop in at 2, 2.5 and 3 s, voiceover from 1 to 6 s"*.
 Rendering a finished mix needs `ffmpeg` and `python3`; choosing and placing sounds needs neither.
 
@@ -148,10 +149,37 @@ in [`sounds.json`](skills/sfx-kit/sounds.json):
 | `dark-horror-sting` | `horror-sting.wav` | [Slap Alert](https://slapalert.com/sounds/horror-sting) | CC0 1.0 |
 | `dark-pulse` | `dark-pulse.wav` | [Slap Alert](https://slapalert.com/sounds/dark-pulse) | CC0 1.0 |
 
+A further 21 CC0 cartoon, anime and comedy sound effects were curated directly from [Freesound](https://freesound.org/),
+normalised, trimmed and loudness-matched to the same 48 kHz / 24-bit WAV standard:
+
+| Sound ID | Original file | Source & author | Licence |
+| --- | --- | --- | --- |
+| `comedy-crowd-groan` | `802586__jelloapocalypse__dull-groan.mp3` | "Dull Groan" by [jelloapocalypse](https://freesound.org/people/jelloapocalypse/sounds/802586/) | CC0 1.0 |
+| `comedy-laugh` | `792953__nightdrawr__cartoon-laugh.mp3` | "Cartoon laugh" by [nightdrawr](https://freesound.org/people/nightdrawr/sounds/792953/) | CC0 1.0 |
+| `comedy-burp` | `684129__ezzin__burp-human.wav` | "Burp Human" by [ezzin](https://freesound.org/people/ezzin/sounds/684129/) | CC0 1.0 |
+| `anime-pitch-bend` | `586113__berdnikov2004__anime-sound-fx-echoed-pitch-bend.wav` | "Anime Sound FX - Echoed pitch-bend" by [berdnikov2004](https://freesound.org/people/berdnikov2004/sounds/586113/) | CC0 1.0 |
+| `anime-ear-twitch` | `788226__s0cket__anime-ear-twitch.wav` | "anime ear twitch" by [s0cket](https://freesound.org/people/s0cket/sounds/788226/) | CC0 1.0 |
+| `cartoon-poink` | `615433__berkem27__poink.m4a` | "Poink" by [berkem27](https://freesound.org/people/berkem27/sounds/615433/) | CC0 1.0 |
+| `cartoon-shlup` | `615434__berkem27__shlup.m4a` | "Shlup" by [berkem27](https://freesound.org/people/berkem27/sounds/615434/) | CC0 1.0 |
+| `cartoon-bounce-jump` | `618961__hemplock__cute-bounce-jump.wav` | "Cute Bounce Jump" by [hemplock](https://freesound.org/people/hemplock/sounds/618961/) | CC0 1.0 |
+| `cartoon-jump` | `462958__bastianhallo__cartoon-jump.wav` | "Cartoon Jump" by [bastianhallo](https://freesound.org/people/bastianhallo/sounds/462958/) | CC0 1.0 |
+| `cartoon-jump-arcade` | `709046__funnyvoices__jump-eu2-fx.wav` | "Jump EU2 FX" by [funnyvoices](https://freesound.org/people/funnyvoices/sounds/709046/) | CC0 1.0 |
+| `cartoon-toaster-rise` | `800536__alixtwix6__8-toaster-rise.mp3` | "Toaster rise" by [alixtwix6](https://freesound.org/people/alixtwix6/sounds/800536/) | CC0 1.0 |
+| `cartoon-ruler-twang` | `817400__chaos-kid__small-plastic-ruler-springing-against-table.wav` | "Small, plastic ruler springing against table" by [chaos-kid](https://freesound.org/people/chaos-kid/sounds/817400/) | CC0 1.0 |
+| `cartoon-ruler-twang-low` | `817401__chaos-kid__small-plastic-ruler-springing-against-table-lower-pitch.wav` | "Small, plastic ruler springing against table (lower pitch)" by [chaos-kid](https://freesound.org/people/chaos-kid/sounds/817401/) | CC0 1.0 |
+| `cartoon-cork-pop` | `676000__craigsmith__s24-24-comedy-cartoon-cork-pop.wav` | "Comedy cartoon cork pop" by [craigsmith](https://freesound.org/people/craigsmith/sounds/676000/) | CC0 1.0 |
+| `cartoon-fwump` | `853424__floomatic__fwump.wav` | "Fwump" by [floomatic](https://freesound.org/people/floomatic/sounds/853424/) | CC0 1.0 |
+| `cartoon-bite` | `641235__captainyulef__cartoon-bite.wav` | "Cartoon Bite" by [captainyulef](https://freesound.org/people/captainyulef/sounds/641235/) | CC0 1.0 |
+| `cartoon-bubbles-sink` | `657930__lilmati__cartoon-drowning-02.wav` | "Cartoon, Drowning" by [lilmati](https://freesound.org/people/lilmati/sounds/657930/) | CC0 1.0 |
+| `cartoon-magic-spell` | `817466__qubodup__cliche-magic-spell-sound.wav` | "Cliche Magic Spell Sound" by [qubodup](https://freesound.org/people/qubodup/sounds/817466/) (edit of Sailor55) | CC0 1.0 |
+| `cartoon-lick-big` | `819128__melis12-creator__cartoon-licking-big-tongue.wav` | "Cartoon Licking, Big Tongue" by [melis12-creator](https://freesound.org/people/melis12-creator/sounds/819128/) | CC0 1.0 |
+| `cartoon-lick-small` | `819129__melis12-creator__cartoon-licking-small-tongue.wav` | "Cartoon Licking, Small Tongue" by [melis12-creator](https://freesound.org/people/melis12-creator/sounds/819129/) | CC0 1.0 |
+| `cartoon-kiss` | `867288__mariannadeoliveira__kiss-cartoon.wav` | "Kiss cartoon" by [mariannadeoliveira](https://freesound.org/people/mariannadeoliveira/sounds/867288/) | CC0 1.0 |
+
 ## Licence
 
 [CC0 1.0 Universal](LICENSE): no rights reserved. Use the sounds and the data for anything, commercial or not, change
 them, and share them, with no need to ask or credit. If you'd like to give credit, though, it's welcome: "SFX Kit by
 Wyzowl".
 
-Version 1.1.0.
+Version 1.2.0.

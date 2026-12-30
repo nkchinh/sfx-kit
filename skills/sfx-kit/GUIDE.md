@@ -6,7 +6,7 @@ use the sounds, how many and how loud, is up to you.
 
 ## What you have
 
-- `sounds/<category>/<id>.wav`: 349 sounds in 30 categories. WAV, 48 kHz, 24-bit; mono, or stereo
+- `sounds/<category>/<id>.wav`: 370 sounds in 31 categories. WAV, 48 kHz, 24-bit; mono, or stereo
   that's centred (never panned).
 - [`sounds.json`](sounds.json): every sound's data (described at the end). Load it to search and place sounds in code.
 - [`catalogue.md`](catalogue.md): one line per sound, by category. Short enough to read whole.
@@ -53,7 +53,8 @@ siblings in the catalogue (other intensities, lengths and variants), and each so
 | Time, deadlines, alarms | `time-clock`, `time-clock-fast`, `time-countdown` | `time-alarm-digital`, `time-alarm-gentle`, `time-wake-up-chime` |
 | A highlight, something special | `shimmer-short-soft`, `tone-ding-mid` | `tone-kalimba` for a warm pluck; `tone-beep` for a clean electronic beep |
 | Celebrating a win | `celebration-popper`, `celebration-applause-small`, `celebration-yay` | `celebration-drum-roll` before a reveal; `celebration-level-up`, `celebration-air-horn`, `celebration-fireworks` |
-| Comedy, jokes, meme fails | `comedy-ba-dum-tss`, `comedy-whomp-whomp`, `comedy-sad-trombone` | `comedy-slap`, `comedy-whistle-up`, `comedy-censor-beep`, `comedy-monkey` |
+| Comedy, jokes, meme fails | `comedy-ba-dum-tss`, `comedy-whomp-whomp`, `comedy-sad-trombone`, `comedy-crowd-groan` | `comedy-slap`, `comedy-whistle-up`, `comedy-censor-beep`, `comedy-monkey`, `comedy-laugh`, `comedy-burp` |
+| Cartoon and anime actions | `cartoon-poink`, `cartoon-cork-pop`, `cartoon-shlup`, `cartoon-jump`, `anime-pitch-bend` | `anime-ear-twitch`, `cartoon-bounce-jump`, `cartoon-jump-arcade`, `cartoon-toaster-rise`, `cartoon-ruler-twang`, `cartoon-fwump`, `cartoon-bite`, `cartoon-magic-spell`, `cartoon-kiss`, `cartoon-lick-big`, `cartoon-bubbles-sink` |
 | Dark, eerie, horror or sci-fi | `dark-horror-sting`, `dark-pulse`, `dark-eerie-synth` | `dark-ghost-wind`, `dark-creepy-music-box`, `dark-alien-signal` |
 | Technology at work: data, AI | `digital-scan-clear`, `digital-process-clear`, `digital-hacker` | |
 | Errors, hacks, security | `digital-glitch-clear`, `digital-static`, `digital-denied`, `digital-breach` | `digital-decrypt` for access granted |

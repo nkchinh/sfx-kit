@@ -1,7 +1,7 @@
 {
   "$schema": "./sounds.schema.json",
   "name": "SFX Kit",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "349 CC0 sound effects for videos, animations and interfaces, with the data an AI tool needs to choose, place and mix each one.",
   "homepage": "https://github.com/wyzowl/sfx-kit",
   "license": "CC0-1.0",
@@ -784,9 +784,9 @@
     {
       "id": "comedy-and-memes",
       "title": "Comedy and memes",
-      "description": "Joke stings, cartoon reactions, censor bleeps, slaps and meme fail sounds",
+      "description": "Joke stings, cartoon reactions, groans, laughs, censor bleeps, slaps and meme fail sounds",
       "folder": "sounds/comedy-and-memes",
-      "count": 7,
+      "count": 10,
       "dimensions": {
         "item": [
           "ba-dum-tss",
@@ -795,7 +795,10 @@
           "censor-beep",
           "slap",
           "monkey",
-          "whistle-up"
+          "whistle-up",
+          "crowd-groan",
+          "laugh",
+          "burp"
         ]
       },
       "labels": {
@@ -831,6 +834,35 @@
         "ghost-wind": "Ghost wind",
         "horror-sting": "Horror sting",
         "creepy-music-box": "Creepy music box"
+      }
+    },
+    {
+      "id": "cartoon-and-anime",
+      "title": "Cartoon and anime",
+      "description": "Playful cartoon pops, jumps, swooshes, twangs, bites, magic chimes, licks, kisses and anime reaction cues",
+      "folder": "sounds/cartoon-and-anime",
+      "count": 18,
+      "dimensions": {
+        "item": [
+          "anime-pitch-bend",
+          "anime-ear-twitch",
+          "poink",
+          "shlup",
+          "bounce-jump",
+          "jump",
+          "jump-arcade",
+          "toaster-rise",
+          "ruler-twang",
+          "ruler-twang-low",
+          "cork-pop",
+          "fwump",
+          "bite",
+          "bubbles-sink",
+          "magic-spell",
+          "lick-big",
+          "lick-small",
+          "kiss"
+        ]
       }
     }
   ],
@@ -24147,6 +24179,79 @@
       "sha256": "b8ec6c9e03085d37eb8486fef72d01e86aefeb5e3aba40e926ca9b3d036531a6"
     },
     {
+      "id": "comedy-burp",
+      "name": "Comic burp",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-burp.wav",
+      "variant": {
+        "item": "burp"
+      },
+      "description": "A short, blunt human burp with cartoon comic timing.",
+      "use_for": [
+        "Eating, drinking or stuffed-full cartoon gags",
+        "Crude slapstick interruptions and meme punchlines",
+        "Comedic character reactions after a meal"
+      ],
+      "avoid_for": [
+        "Corporate, clean or formal videos",
+        "On top of speech: vocal timbre clashes with a voiceover"
+      ],
+      "tags": [
+        "comedy",
+        "meme",
+        "burp",
+        "belch",
+        "cartoon",
+        "food",
+        "eat",
+        "human",
+        "funny",
+        "slapstick"
+      ],
+      "duration": 0.526,
+      "channels": 1,
+      "sync": {
+        "at": 0.104,
+        "meets": "instant",
+        "how": "Put the sync point (0.104 s) on the frame the character burps."
+      },
+      "timing": {
+        "audible_start": 0.102,
+        "onset": 0.104,
+        "peak": 0.178,
+        "body_end": 0.419,
+        "audible_end": 0.459
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -10.2,
+        "tier": "burp"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.15
+        ],
+        "notes": "Lower rate makes it deeper and bigger; higher rate makes it smaller and squeakier."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "An eating gag: cartoon-bite first, then a pause and comedy-burp."
+        }
+      ],
+      "character": "short, gruff vocal",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "684129__ezzin__burp-human.wav (\"Burp Human\")",
+        "author": "ezzin",
+        "url": "https://freesound.org/people/ezzin/sounds/684129/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "3c6ea08c619b8332fc290d53e41a498df3aa14de5fd11975533bb84015c45895"
+    },
+    {
       "id": "comedy-censor-beep",
       "name": "Censor beep",
       "category": "comedy-and-memes",
@@ -24223,6 +24328,153 @@
         "license": "CC0-1.0"
       },
       "sha256": "0d292f068f74776f48eb4513257925e7bc381ef16995a0f32a1d2f42b0172779"
+    },
+    {
+      "id": "comedy-crowd-groan",
+      "name": "Crowd groan",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-crowd-groan.wav",
+      "variant": {
+        "item": "crowd-groan"
+      },
+      "description": "A small group of people letting out a flat, bored, underwhelmed groan together.",
+      "use_for": [
+        "Bad jokes, cringe pitches and underwhelming reveals",
+        "Anticlimactic speeches or lame plot twists in comedy shorts",
+        "Offscreen crowd reacting with mild disinterest"
+      ],
+      "avoid_for": [
+        "On top of speech: layered voices compete directly with a voiceover",
+        "Serious or dramatic scenes"
+      ],
+      "tags": [
+        "comedy",
+        "meme",
+        "groan",
+        "crowd",
+        "bored",
+        "meh",
+        "lame",
+        "anticlimax",
+        "underwhelming",
+        "cartoon",
+        "reaction"
+      ],
+      "duration": 1.977,
+      "channels": 1,
+      "sync": {
+        "at": 0.288,
+        "meets": "instant",
+        "how": "Put the sync point (0.288 s) on the beat right after the flat joke or underwhelming reveal."
+      },
+      "timing": {
+        "audible_start": 0.183,
+        "onset": 0.288,
+        "peak": 0.55,
+        "body_end": 1.786,
+        "audible_end": 1.97
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -14.6,
+        "tier": "crowd-groan"
+      },
+      "under_voiceover_db": -6,
+      "adapt": {
+        "rate": [
+          0.95,
+          1.08
+        ],
+        "notes": "Keep near rate 1 so the voices stay natural; trim the tail with a 60 ms fade out if needed."
+      },
+      "pairs_with": [
+        {
+          "category": "comedy-and-memes",
+          "how": "A dead joke: land the punchline, leave a 0.3 s beat, then play the crowd groan."
+        }
+      ],
+      "character": "flat, bored crowd vocal",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "802586__jelloapocalypse__dull-groan.mp3 (\"Dull Groan\")",
+        "author": "jelloapocalypse",
+        "url": "https://freesound.org/people/jelloapocalypse/sounds/802586/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "058f088b5eab771c78ce0293ae033211071db96e8d5d8eb41ce001483b2dabb7"
+    },
+    {
+      "id": "comedy-laugh",
+      "name": "Cartoon laugh",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-laugh.wav",
+      "variant": {
+        "item": "laugh"
+      },
+      "description": "A short, bright, cheeky cartoon chuckle climbing through quick giggles.",
+      "use_for": [
+        "Mischievous gags, silly wins and playful teasing",
+        "Animated characters giggling or laughing off a prank",
+        "Lighthearted meme reactions and comedy shorts"
+      ],
+      "avoid_for": [
+        "On top of speech: bright vocal giggles clash with dialogue",
+        "Serious, corporate or realistic live-action scenes"
+      ],
+      "tags": [
+        "comedy",
+        "cartoon",
+        "laugh",
+        "giggle",
+        "chuckle",
+        "funny",
+        "joy",
+        "playful",
+        "meme",
+        "vocal"
+      ],
+      "duration": 0.87,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Start it on the frame the character breaks into a laugh or the prank lands."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.66,
+        "body_end": 0.84,
+        "audible_end": 0.854
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -9.0,
+        "tier": "laugh"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.12
+        ],
+        "notes": "Slight rate changes shift the character's voice pitch cleanly."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "A playful prank: follow cartoon-cork-pop or cartoon-ruler-twang with the laugh."
+        }
+      ],
+      "character": "bright, cheeky giggle",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "792953__nightdrawr__cartoon-laugh.mp3 (\"Cartoon laugh\")",
+        "author": "nightdrawr",
+        "url": "https://freesound.org/people/nightdrawr/sounds/792953/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "a76141e98c14b6c0053900e6ae08f477172b6630665c5f7b667398a205f193b2"
     },
     {
       "id": "comedy-monkey",
@@ -25124,6 +25376,1383 @@
         "license": "CC0-1.0"
       },
       "sha256": "f7bd4471ac9f43428fbe126c656207c9f1b1315f3e62d6fc6435a2843eca248a"
+    },
+    {
+      "id": "anime-ear-twitch",
+      "name": "Anime ear twitch",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/anime-ear-twitch.wav",
+      "variant": {
+        "item": "anime-ear-twitch"
+      },
+      "description": "A tiny, crisp, flicky motion cue made for an animated ear twitch or subtle head flick.",
+      "use_for": [
+        "An anime character's ear twitching, blinking or perking up",
+        "Tiny micro-motions, eyebrow flicks and small cartoon twitches",
+        "Subtle character reaction beats"
+      ],
+      "avoid_for": [
+        "Large screen transitions or heavy impacts"
+      ],
+      "tags": [
+        "anime",
+        "cartoon",
+        "ear",
+        "twitch",
+        "flick",
+        "micro",
+        "motion",
+        "cute",
+        "subtle",
+        "blink"
+      ],
+      "duration": 0.155,
+      "channels": 1,
+      "sync": {
+        "at": 0.044,
+        "meets": "instant",
+        "how": "Put the sync point (0.044 s) on the peak frame of the ear twitch or micro-flick."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.044,
+        "body_end": 0.154,
+        "audible_end": 0.155
+      },
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -16.2,
+        "tier": "anime-ear-twitch"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Speed up slightly for an even tinier flick, or slow down for a heavier wiggle."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Noticing something: anime-ear-twitch first, then anime-pitch-bend or cartoon-poink."
+        }
+      ],
+      "character": "tiny, flicky twitch",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "788226__s0cket__anime-ear-twitch.wav (\"anime ear twitch\")",
+        "author": "s0cket",
+        "url": "https://freesound.org/people/s0cket/sounds/788226/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "421a6cd39eeeabcffce8ed2bdff25f88f0ac83bdfd551b67db59f3e4322421d6"
+    },
+    {
+      "id": "anime-pitch-bend",
+      "name": "Anime pitch bend",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/anime-pitch-bend.wav",
+      "variant": {
+        "item": "anime-pitch-bend"
+      },
+      "description": "A sweet, bright Japanese anime synth pitch-bend gliding quickly with a light echo tail.",
+      "use_for": [
+        "Cute anime reactions, sparkles and sudden realisations",
+        "Playful character pop-ups, emotes and kawaii transitions",
+        "Stylised gaming or Japanese-inspired motion graphics"
+      ],
+      "avoid_for": [
+        "Serious, corporate or grounded realistic videos"
+      ],
+      "tags": [
+        "anime",
+        "cartoon",
+        "cute",
+        "japanese",
+        "pitch-bend",
+        "synth",
+        "echo",
+        "sweet",
+        "kawaii",
+        "emote"
+      ],
+      "duration": 0.9,
+      "channels": 1,
+      "sync": {
+        "at": 0.031,
+        "meets": "instant",
+        "how": "Put the sync point (0.031 s) on the frame the anime emote or reaction pops in."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.031,
+        "body_end": 0.436,
+        "audible_end": 0.526
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -21.1,
+        "tier": "anime-pitch-bend"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.15
+        ],
+        "notes": "Slight rate shifts change the pitch brightness; keep near 1 for the original synth feel."
+      },
+      "pairs_with": [
+        {
+          "category": "shimmers",
+          "how": "A kawaii reveal: layer shimmer-short-sparkle at −4 dB right at the sync point."
+        }
+      ],
+      "character": "sweet, echoed synth",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "586113__berdnikov2004__anime-sound-fx-echoed-pitch-bend.wav (\"Anime Sound FX - Echoed pitch-bend\")",
+        "author": "berdnikov2004",
+        "url": "https://freesound.org/people/berdnikov2004/sounds/586113/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "f92cb69e8ef1af09756facda1a29bb4012070d32a03a13c7d8e2508a110ec91e"
+    },
+    {
+      "id": "cartoon-bite",
+      "name": "Cartoon bite",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-bite.wav",
+      "variant": {
+        "item": "bite"
+      },
+      "description": "A crisp, snappy single cartoon chomp.",
+      "use_for": [
+        "Animated characters taking a bite out of food or an object",
+        "Playful logo or icon 'chomp' animations",
+        "Comic snaps, jaws closing and food videos"
+      ],
+      "avoid_for": [
+        "Realistic cinematic eating scenes"
+      ],
+      "tags": [
+        "cartoon",
+        "bite",
+        "chomp",
+        "crunch",
+        "eat",
+        "food",
+        "snap",
+        "jaws",
+        "funny",
+        "mouth"
+      ],
+      "duration": 0.205,
+      "channels": 1,
+      "sync": {
+        "at": 0.163,
+        "meets": "instant",
+        "how": "Put the sync point (0.163 s) on the exact frame the teeth snap shut."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.163,
+        "body_end": 0.183,
+        "audible_end": 0.197
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -10.3,
+        "tier": "bite"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Repeat two or three times at slight rate variations (0.95, 1.05) for a quick chomping sequence."
+      },
+      "pairs_with": [
+        {
+          "category": "comedy-and-memes",
+          "how": "A funny meal beat: two cartoon-bites followed by comedy-burp."
+        }
+      ],
+      "character": "crisp, snappy chomp",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "641235__captainyulef__cartoon-bite.wav (\"Cartoon Bite\")",
+        "author": "captainyulef",
+        "url": "https://freesound.org/people/captainyulef/sounds/641235/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "682d9af7d3b3d91b5e8a6af44cd46e7f491b78b76fd0d36f4c39f89aa2d175f2"
+    },
+    {
+      "id": "cartoon-bounce-jump",
+      "name": "Cute bounce jump",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-bounce-jump.wav",
+      "variant": {
+        "item": "bounce-jump"
+      },
+      "description": "A short, cute, jelly-like bounce jump that springs upward in pitch.",
+      "use_for": [
+        "Cute game characters jumping or hopping",
+        "Bouncy menu buttons, jelly animations and playful icons",
+        "Silly little surprises and lighthearted shorts"
+      ],
+      "avoid_for": [
+        "Serious or realistic motion (use move-bounce)"
+      ],
+      "tags": [
+        "cartoon",
+        "cute",
+        "bounce",
+        "jump",
+        "boing",
+        "jelly",
+        "game",
+        "plop",
+        "silly",
+        "playful"
+      ],
+      "duration": 0.341,
+      "channels": 1,
+      "sync": {
+        "at": 0.023,
+        "meets": "action-start",
+        "how": "Put the sync point (0.023 s) on the frame the character or icon springs off."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.023,
+        "body_end": 0.318,
+        "audible_end": 0.341
+      },
+      "span_seconds": 0.318,
+      "fits_seconds": [
+        0.25,
+        0.38
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -21.0,
+        "tier": "bounce-jump"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Raise rate for a smaller, higher hop; lower for a bouncier, heavier jump."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "A bouncy landing: follow the jump with pop-small-in on touch-down."
+        }
+      ],
+      "character": "cute, jelly boing",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "618961__hemplock__cute-bounce-jump.wav (\"Cute Bounce Jump\")",
+        "author": "hemplock",
+        "url": "https://freesound.org/people/hemplock/sounds/618961/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "342e3678d6e74a1ed06f99c390b94b39043189a5f27acf168547fcfb6a0f2c67"
+    },
+    {
+      "id": "cartoon-bubbles-sink",
+      "name": "Cartoon drowning bubbles",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-bubbles-sink.wav",
+      "variant": {
+        "item": "bubbles-sink"
+      },
+      "description": "A playful burst of cartoon water bubbles and glugs, like sinking underwater or a retro game-over.",
+      "use_for": [
+        "Cartoon characters sinking, dunking or bubbling underwater",
+        "Retro game-over, water hazard or comical defeat moments",
+        "Playful underwater or potion-bubbling transitions"
+      ],
+      "avoid_for": [
+        "Realistic ocean or water scenes (use props-splash or props-drip)"
+      ],
+      "tags": [
+        "cartoon",
+        "bubbles",
+        "drowning",
+        "water",
+        "glug",
+        "sink",
+        "underwater",
+        "game-over",
+        "retro",
+        "animation"
+      ],
+      "duration": 0.766,
+      "channels": 1,
+      "sync": {
+        "at": 0.023,
+        "meets": "action-start",
+        "how": "Start it as the character goes under or the bubbles begin rising."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.023,
+        "peak": 0.08,
+        "body_end": 0.713,
+        "audible_end": 0.756
+      },
+      "span_seconds": 0.69,
+      "fits_seconds": [
+        0.58,
+        0.81
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -12.0,
+        "tier": "bubbles-sink"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Lower rate gives deeper, slower glugs; higher rate gives tiny fast bubbles."
+      },
+      "pairs_with": [
+        {
+          "category": "everyday-props",
+          "how": "Falling into water: props-splash first, then cartoon-bubbles-sink right after."
+        }
+      ],
+      "character": "bubbly, glugging sink",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "657930__lilmati__cartoon-drowning-02.wav (\"Cartoon, Drowning\")",
+        "author": "lilmati",
+        "url": "https://freesound.org/people/lilmati/sounds/657930/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "b88949d1fa21e117b2c45a4ca083c4378fbc6ae6da952b8e4dc536bc4599f48a"
+    },
+    {
+      "id": "cartoon-cork-pop",
+      "name": "Vintage cork pop",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-cork-pop.wav",
+      "variant": {
+        "item": "cork-pop"
+      },
+      "description": "A classic Hollywood vintage cartoon cork pop: hollow, punchy and instantly recognisable.",
+      "use_for": [
+        "Popping corks, plugs, eyes or objects bursting out in cartoon style",
+        "Retro animation gags and cheeky pop-in reveals",
+        "Comedic surprises and sudden appearances"
+      ],
+      "avoid_for": [
+        "Sleek, minimalist modern app UI (use pop-medium-in)"
+      ],
+      "tags": [
+        "cartoon",
+        "comedy",
+        "cork",
+        "pop",
+        "vintage",
+        "retro",
+        "classic",
+        "hollywood",
+        "plop",
+        "gag"
+      ],
+      "duration": 0.56,
+      "channels": 1,
+      "sync": {
+        "at": 0.066,
+        "meets": "instant",
+        "how": "Put the sync point (0.066 s) on the exact frame the cork or object pops free."
+      },
+      "timing": {
+        "audible_start": 0.032,
+        "onset": 0.046,
+        "peak": 0.066,
+        "body_end": 0.233,
+        "audible_end": 0.411
+      },
+      "level": {
+        "lufs": -21.0,
+        "true_peak_dbtp": -15.3,
+        "tier": "cork-pop"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Higher rate makes a tighter small pop; lower rate makes a bigger hollow pop."
+      },
+      "pairs_with": [
+        {
+          "category": "celebration",
+          "how": "A comic celebration: cartoon-cork-pop into celebration-confetti or celebration-yay."
+        }
+      ],
+      "character": "vintage hollow cork pop",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "676000__craigsmith__s24-24-comedy-cartoon-cork-pop.wav (\"Comedy cartoon cork pop\")",
+        "author": "craigsmith",
+        "url": "https://freesound.org/people/craigsmith/sounds/676000/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "82341f6f9356b480d5ececa81ff57f40a868dd87235736bd87fdf44f9d0db671"
+    },
+    {
+      "id": "cartoon-fwump",
+      "name": "Cartoon suction fwump",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-fwump.wav",
+      "variant": {
+        "item": "fwump"
+      },
+      "description": "A hollow, resonant vacuum-suction 'fwump', like debris sucked into a hose or a bottle pulled off lips.",
+      "use_for": [
+        "Objects getting sucked into a tube, vacuum, portal or black hole",
+        "Plungers, suction cups or plugs pulling loose with a hollow thump",
+        "Cartoon vanishings and pneumatic tube deliveries"
+      ],
+      "avoid_for": [
+        "Subtle UI disappearances (use pop-small-out or appear-poof)"
+      ],
+      "tags": [
+        "cartoon",
+        "fwump",
+        "suck",
+        "vacuum",
+        "plop",
+        "tube",
+        "hollow",
+        "suction",
+        "pop",
+        "vanish"
+      ],
+      "duration": 1.058,
+      "channels": 1,
+      "sync": {
+        "at": 0.201,
+        "meets": "instant",
+        "how": "Put the sync point (0.201 s) on the frame the object pops free or gets gulped in."
+      },
+      "timing": {
+        "audible_start": 0.07,
+        "onset": 0.128,
+        "peak": 0.201,
+        "body_end": 0.43,
+        "audible_end": 0.731
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -14.4,
+        "tier": "fwump"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Lower rate gives a bigger tube; higher rate gives a smaller bottle pop."
+      },
+      "pairs_with": [
+        {
+          "category": "reverse-whooshes",
+          "how": "Getting vacuumed in: reverse-whoosh-short-soft leading straight into cartoon-fwump."
+        }
+      ],
+      "character": "hollow suction pop",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "853424__floomatic__fwump.wav (\"Fwump\")",
+        "author": "floomatic",
+        "url": "https://freesound.org/people/floomatic/sounds/853424/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "95c0b1cf465f022e7de3445ac43c3eb266be32178582d313ea41d55646e21992"
+    },
+    {
+      "id": "cartoon-jump",
+      "name": "Cartoon synth jump",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-jump.wav",
+      "variant": {
+        "item": "jump"
+      },
+      "description": "A silly, springy cartoon synth jump sweeping smoothly upward like a classic animation or video game hop.",
+      "use_for": [
+        "Cartoon or video game characters jumping and hopping",
+        "Playful bounces, cheeky pop-ups and lighthearted animations",
+        "Silly transitions and upbeat gaming edits"
+      ],
+      "avoid_for": [
+        "Serious, corporate or realistic live-action scenes (use move-bounce)"
+      ],
+      "tags": [
+        "cartoon",
+        "jump",
+        "synth",
+        "game",
+        "animation",
+        "funny",
+        "silly",
+        "hop",
+        "spring",
+        "playful"
+      ],
+      "duration": 0.443,
+      "channels": 1,
+      "sync": {
+        "at": 0.008,
+        "meets": "action-start",
+        "how": "Put the sync point (0.008 s) on the frame the character leaps off the ground."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.008,
+        "body_end": 0.358,
+        "audible_end": 0.427
+      },
+      "span_seconds": 0.35,
+      "fits_seconds": [
+        0.28,
+        0.44
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -18.6,
+        "tier": "jump"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.25
+        ],
+        "notes": "Raise rate for a quick, tiny hop; lower rate for a bigger, longer jump."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "A cartoon jump and landing: cartoon-jump on takeoff, impact-light-soft on touchdown."
+        }
+      ],
+      "character": "silly, rising synth",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "462958__bastianhallo__cartoon-jump.wav (\"Cartoon Jump\")",
+        "author": "bastianhallo",
+        "url": "https://freesound.org/people/bastianhallo/sounds/462958/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "768b9590cef154af4fef1c44eedaf26cfc29ed0ea2fc2151aa7611b9e28056fd"
+    },
+    {
+      "id": "cartoon-jump-arcade",
+      "name": "Arcade cartoon jump",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-jump-arcade.wav",
+      "variant": {
+        "item": "jump-arcade"
+      },
+      "description": "A bright, energetic electronic jump sweep with retro game and sci-fi cartoon flair.",
+      "use_for": [
+        "Arcade or platformer game jumps and power leaps",
+        "Upbeat cartoon launches and bouncy transitions",
+        "Gamified UI hops and playful sci-fi edits"
+      ],
+      "avoid_for": [
+        "Organic, realistic or serious edits"
+      ],
+      "tags": [
+        "cartoon",
+        "jump",
+        "arcade",
+        "game",
+        "electronic",
+        "sci-fi",
+        "leap",
+        "spring",
+        "retro",
+        "playful"
+      ],
+      "duration": 0.349,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start it on the exact frame the jump or upward launch begins."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.181,
+        "body_end": 0.347,
+        "audible_end": 0.349
+      },
+      "span_seconds": 0.347,
+      "fits_seconds": [
+        0.28,
+        0.41
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -16.4,
+        "tier": "jump-arcade"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Adjust rate to match the jump's hang time and character size."
+      },
+      "pairs_with": [
+        {
+          "category": "money",
+          "how": "Jumping for a coin: cartoon-jump-arcade on takeoff, money-retro-coin at the peak."
+        }
+      ],
+      "character": "bright, arcade sweep",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "709046__funnyvoices__jump-eu2-fx.wav (\"Jump EU2 FX\")",
+        "author": "funnyvoices",
+        "url": "https://freesound.org/people/funnyvoices/sounds/709046/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "fad97785ef82a8b52b392af402bf4950cb6612aabfa0685bc9439e761e0ec3ac"
+    },
+    {
+      "id": "cartoon-kiss",
+      "name": "Cartoon smooch",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-kiss.wav",
+      "variant": {
+        "item": "kiss"
+      },
+      "description": "A playful flurry of crisp cartoon cheek pecks building up to a big, loud studio smooch.",
+      "use_for": [
+        "Cartoon kisses on the cheek, flying hearts and affectionate gags",
+        "Chef's-kiss moments and playful romance memes",
+        "Animated characters showering someone with kisses"
+      ],
+      "avoid_for": [
+        "Serious or corporate videos"
+      ],
+      "tags": [
+        "cartoon",
+        "kiss",
+        "smooch",
+        "peck",
+        "love",
+        "heart",
+        "cheek",
+        "comedy",
+        "funny",
+        "mouth"
+      ],
+      "duration": 1.95,
+      "channels": 1,
+      "sync": {
+        "at": 0.034,
+        "meets": "action-start",
+        "how": "Start at 0.034 s for the full flurry of kisses, or trim to 1.40 s for just the big final smooch."
+      },
+      "parts": [
+        {
+          "what": "quick pecks",
+          "at": 0.034
+        },
+        {
+          "what": "second flurry",
+          "at": 0.82
+        },
+        {
+          "what": "big final smooch",
+          "at": 1.55
+        }
+      ],
+      "timing": {
+        "audible_start": 0.033,
+        "onset": 0.034,
+        "peak": 1.741,
+        "body_end": 1.884,
+        "audible_end": 1.923
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -12.1,
+        "tier": "kiss"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.15
+        ],
+        "notes": "Cut at 0.16 s (with a 20 ms fade out) for a single quick peck, or trim to 1.40–1.95 s for one loud smooch."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "Floating heart icons: pair the kisses with pop-small-bubble."
+        }
+      ],
+      "character": "crisp, playful smooches",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "867288__mariannadeoliveira__kiss-cartoon.wav (\"Kiss cartoon\")",
+        "author": "mariannadeoliveira",
+        "url": "https://freesound.org/people/mariannadeoliveira/sounds/867288/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "897d64b88c4cdd5b66781513490f2e1cbfec8f60eb60390ad900a1dd59b4c902"
+    },
+    {
+      "id": "cartoon-lick-big",
+      "name": "Cartoon lick, big tongue",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-lick-big.wav",
+      "variant": {
+        "item": "lick-big"
+      },
+      "description": "Two exaggerated, wet, sloppy cartoon licks, as if from a big goofy tongue or dog.",
+      "use_for": [
+        "Big cartoon animals, monsters or silly characters licking something",
+        "Ice cream, popsicle or tasty-food comedy animations",
+        "Exaggerated goofy reactions in cartoons and memes"
+      ],
+      "avoid_for": [
+        "Serious, corporate or formal videos",
+        "On top of speech: wet vocal mouth sounds are distracting over narration"
+      ],
+      "tags": [
+        "cartoon",
+        "lick",
+        "tongue",
+        "slurp",
+        "wet",
+        "big",
+        "animal",
+        "food",
+        "funny",
+        "mouth"
+      ],
+      "duration": 2.717,
+      "channels": 1,
+      "sync": {
+        "at": 0.134,
+        "meets": "action-start",
+        "how": "Put the sync point (0.134 s) where the first big lick starts; a second lick follows at 1.77 s."
+      },
+      "parts": [
+        {
+          "what": "first big lick",
+          "at": 0.134
+        },
+        {
+          "what": "second big lick",
+          "at": 1.77
+        }
+      ],
+      "timing": {
+        "audible_start": 0.036,
+        "onset": 0.134,
+        "peak": 2.03,
+        "body_end": 2.581,
+        "audible_end": 2.616
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -16.3,
+        "tier": "lick-big"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.15
+        ],
+        "notes": "Cut at 0.95 s (with a 30 ms fade out) to use just the first lick, or start at 1.73 s for only the second."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Tasting and biting: first lick from cartoon-lick-big followed by cartoon-bite."
+        }
+      ],
+      "character": "wet, sloppy slurp",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "819128__melis12-creator__cartoon-licking-big-tongue.wav (\"Cartoon Licking, Big Tongue\")",
+        "author": "melis12-creator",
+        "url": "https://freesound.org/people/melis12-creator/sounds/819128/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "f1f18e62fa53cf3c98f00568847f218a1d6a4ddf9e1418c524b0b601670270e0"
+    },
+    {
+      "id": "cartoon-lick-small",
+      "name": "Cartoon lick, small tongue",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-lick-small.wav",
+      "variant": {
+        "item": "lick-small"
+      },
+      "description": "Two light, quick cartoon licks, smaller and perkier than the big-tongue version.",
+      "use_for": [
+        "Small cute characters or pets licking a treat or lollipop",
+        "Quick cheeky cartoon licks and playful food animations",
+        "Lighthearted character emotes"
+      ],
+      "avoid_for": [
+        "Serious, corporate or formal videos",
+        "On top of speech: mouth sounds distract from narration"
+      ],
+      "tags": [
+        "cartoon",
+        "lick",
+        "tongue",
+        "slurp",
+        "wet",
+        "small",
+        "cute",
+        "lollipop",
+        "funny",
+        "mouth"
+      ],
+      "duration": 2.15,
+      "channels": 1,
+      "sync": {
+        "at": 0.167,
+        "meets": "action-start",
+        "how": "Put the sync point (0.167 s) where the first quick lick starts; a second lick follows at 1.56 s."
+      },
+      "parts": [
+        {
+          "what": "first small lick",
+          "at": 0.167
+        },
+        {
+          "what": "second small lick",
+          "at": 1.56
+        }
+      ],
+      "timing": {
+        "audible_start": 0.087,
+        "onset": 0.167,
+        "peak": 1.913,
+        "body_end": 1.96,
+        "audible_end": 2.01
+      },
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -12.6,
+        "tier": "lick-small"
+      },
+      "under_voiceover_db": -5,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.15
+        ],
+        "notes": "Cut at 0.60 s (with a 30 ms fade out) for a single quick lick, or start at 1.53 s for the second."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "A cute character moment: pair with anime-ear-twitch or cartoon-kiss."
+        }
+      ],
+      "character": "light, quick slurp",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "819129__melis12-creator__cartoon-licking-small-tongue.wav (\"Cartoon Licking, Small Tongue\")",
+        "author": "melis12-creator",
+        "url": "https://freesound.org/people/melis12-creator/sounds/819129/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "f8622fae88231dcbee5aa38205cb4dda10e7b43cf3b84862f5ddd953151f9a9f"
+    },
+    {
+      "id": "cartoon-magic-spell",
+      "name": "Magic spell chime",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-magic-spell.wav",
+      "variant": {
+        "item": "magic-spell"
+      },
+      "description": "A cliché cartoon fairy-wand magic spell: bright cascading music-box chimes sparkling across two seconds.",
+      "use_for": [
+        "Casting a spell, waving a magic wand or fairy-tale transformations",
+        "Cute magical reveals, sparkles and cartoon dream transitions",
+        "Fantasy games, kids animations and whimsical storytelling"
+      ],
+      "avoid_for": [
+        "Minimal corporate UI reveals (use shimmer-medium-sparkle or appear-materialise)"
+      ],
+      "tags": [
+        "cartoon",
+        "magic",
+        "spell",
+        "fairy",
+        "wand",
+        "chimes",
+        "bells",
+        "sparkle",
+        "wizard",
+        "cute",
+        "fantasy"
+      ],
+      "duration": 2.158,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start it as the wand waves or the magical transformation begins."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 1.399,
+        "body_end": 2.102,
+        "audible_end": 2.142
+      },
+      "span_seconds": 2.102,
+      "fits_seconds": [
+        1.9,
+        2.3
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -16.0,
+        "tier": "magic-spell"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          1,
+          1
+        ],
+        "notes": "Keep at rate 1 so the chimes stay cleanly pitched; trim the tail with a 100 ms fade out for shorter spells."
+      },
+      "pairs_with": [
+        {
+          "category": "appear-and-vanish",
+          "how": "A magical appearance: cartoon-magic-spell paired with appear-materialise or appear-poof."
+        }
+      ],
+      "character": "sparkly fairy bells",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "817466__qubodup__cliche-magic-spell-sound.wav (\"Cliche Magic Spell Sound\")",
+        "author": "qubodup (edit of Sailor55)",
+        "url": "https://freesound.org/people/qubodup/sounds/817466/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "c948db2697348aaf5fd87883c70625623be4ad640282f8362aefa86baf294c3e"
+    },
+    {
+      "id": "cartoon-poink",
+      "name": "Cartoon poink",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-poink.wav",
+      "variant": {
+        "item": "poink"
+      },
+      "description": "A bouncy, hollow cartoon boink-plop that pops upward and rings out playfully.",
+      "use_for": [
+        "Cartoon objects, stickers or speech bubbles popping into view",
+        "Bouncy icon appearances and silly surprises",
+        "Playful character hops or nose boops"
+      ],
+      "avoid_for": [
+        "Clean, serious UI animations (use pop-small-in or pop-medium-in)"
+      ],
+      "tags": [
+        "cartoon",
+        "poink",
+        "boink",
+        "plop",
+        "pop",
+        "appear",
+        "bouncy",
+        "funny",
+        "playful",
+        "surprise"
+      ],
+      "duration": 1.347,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Put the start (0.000 s) on the frame the element pops or boinks into view."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.204,
+        "body_end": 0.536,
+        "audible_end": 0.798
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -16.3,
+        "tier": "poink"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Faster for smaller objects, slower for bigger bounces; trim the tail with a 40 ms fade out if needed."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Zipping in and popping: cartoon-shlup into cartoon-poink."
+        }
+      ],
+      "character": "bouncy, hollow plop",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "615433__berkem27__poink.m4a (\"Poink\")",
+        "author": "berkem27",
+        "url": "https://freesound.org/people/berkem27/sounds/615433/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "c7f211cc2e0ad2f5a98838b034fd36beb3e1e2c35852d8a1d804a5165ca3e50c"
+    },
+    {
+      "id": "cartoon-ruler-twang",
+      "name": "Plastic ruler twang",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-ruler-twang.wav",
+      "variant": {
+        "item": "ruler-twang"
+      },
+      "description": "A real plastic ruler smacked over the edge of a table: a silly, fast-wobbling cartoon boing.",
+      "use_for": [
+        "Cartoon springs, wobbly props and bouncy signposts",
+        "Dazed or bonked character reactions",
+        "Playful slapstick impacts with a funny wobble"
+      ],
+      "avoid_for": [
+        "Clean, modern corporate motion (use move-spring)"
+      ],
+      "tags": [
+        "cartoon",
+        "comedy",
+        "twang",
+        "boing",
+        "spring",
+        "ruler",
+        "wobble",
+        "silly",
+        "slapstick",
+        "foley"
+      ],
+      "duration": 1.357,
+      "channels": 1,
+      "sync": {
+        "at": 0.036,
+        "meets": "action-start",
+        "how": "Put the sync point (0.036 s) on the frame the object is flicked or begins wobbling."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.036,
+        "peak": 0.208,
+        "body_end": 0.808,
+        "audible_end": 1.167
+      },
+      "span_seconds": 0.772,
+      "fits_seconds": [
+        0.64,
+        0.91
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -6.3,
+        "tier": "ruler-twang"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Use cartoon-ruler-twang-low for a deeper, longer wobble, or fade the tail early."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "A cartoon bonk: impact-light-firm right at the twang's onset."
+        }
+      ],
+      "character": "wobbly plastic twang",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "817400__chaos-kid__small-plastic-ruler-springing-against-table.wav (\"Small, plastic ruler springing against table\")",
+        "author": "chaos-kid",
+        "url": "https://freesound.org/people/chaos-kid/sounds/817400/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "aa5116079d8842c0b70b9924413ac0398ed29f601bd8b20ef0605a66738cf389"
+    },
+    {
+      "id": "cartoon-ruler-twang-low",
+      "name": "Plastic ruler twang, low",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-ruler-twang-low.wav",
+      "variant": {
+        "item": "ruler-twang-low"
+      },
+      "description": "A deeper, slower-wobbling plastic ruler twang ringing out for over two seconds.",
+      "use_for": [
+        "Bigger cartoon props, heavy diving boards or floppy poles wobbling",
+        "Drawn-out comical boings and silly slapstick landings",
+        "Larger characters bouncing or vibrating"
+      ],
+      "avoid_for": [
+        "Fast, snappy UI animations (use cartoon-ruler-twang or move-spring)"
+      ],
+      "tags": [
+        "cartoon",
+        "comedy",
+        "twang",
+        "boing",
+        "spring",
+        "ruler",
+        "low",
+        "wobble",
+        "silly",
+        "foley"
+      ],
+      "duration": 2.421,
+      "channels": 1,
+      "sync": {
+        "at": 0.036,
+        "meets": "action-start",
+        "how": "Put the sync point (0.036 s) on the frame the big wobble starts."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.036,
+        "peak": 0.244,
+        "body_end": 1.633,
+        "audible_end": 2.275
+      },
+      "span_seconds": 1.597,
+      "fits_seconds": [
+        1.33,
+        1.88
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -6.0,
+        "tier": "ruler-twang-low"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Fade the tail with a 60 ms fade out if the wobble settles sooner on screen."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "A heavy comical bounce: impact-medium-firm right as the twang begins."
+        }
+      ],
+      "character": "deep wobbly twang",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "817401__chaos-kid__small-plastic-ruler-springing-against-table-lower-pitch.wav (\"Small, plastic ruler springing against table (lower pitch)\")",
+        "author": "chaos-kid",
+        "url": "https://freesound.org/people/chaos-kid/sounds/817401/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "bf050875e2d6a0c6b1a1fe19e2d99b8a5dd291e1ef6a4e49ceac78c40ed984e8"
+    },
+    {
+      "id": "cartoon-shlup",
+      "name": "Cartoon fast swoosh",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-shlup.wav",
+      "variant": {
+        "item": "shlup"
+      },
+      "description": "A slick, fast cartoon swoosh with a slippery pitch-swept zip.",
+      "use_for": [
+        "Cartoon characters or props zipping quickly across screen",
+        "Snappy comic entrances, exits and fast arm swings",
+        "Playful whip-pans and sticker tosses"
+      ],
+      "avoid_for": [
+        "Clean corporate motion graphics (use whoosh-fast-soft or swish-medium)"
+      ],
+      "tags": [
+        "cartoon",
+        "shlup",
+        "swoosh",
+        "whoosh",
+        "zip",
+        "fast",
+        "slip",
+        "swish",
+        "motion",
+        "quick"
+      ],
+      "duration": 0.267,
+      "channels": 1,
+      "sync": {
+        "at": 0.069,
+        "meets": "move-peak",
+        "how": "Put the sync point (0.069 s) on the fastest frame of the quick cartoon move."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.014,
+        "peak": 0.069,
+        "body_end": 0.188,
+        "audible_end": 0.238
+      },
+      "fits_seconds": [
+        0.12,
+        0.35
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -16.8,
+        "tier": "shlup"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Speed up for a sharper flick or slow down slightly for a broader swipe."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "A comic swipe-in: cartoon-shlup during the move, landing on cartoon-poink or cartoon-cork-pop."
+        }
+      ],
+      "character": "slick, quick zip",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "615434__berkem27__shlup.m4a (\"Shlup\")",
+        "author": "berkem27",
+        "url": "https://freesound.org/people/berkem27/sounds/615434/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "ab33400e27f7761b6d915429d5dca2a8a6937299bd1be1ef5553865c333bd0fc"
+    },
+    {
+      "id": "cartoon-toaster-rise",
+      "name": "Cartoon toaster rise",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-toaster-rise.wav",
+      "variant": {
+        "item": "toaster-rise"
+      },
+      "description": "A quick, playful cartoon upward slide that pops straight up like toast from a toaster.",
+      "use_for": [
+        "Something popping up suddenly from below frame",
+        "A light-bulb idea, surprised glance or character peeking up",
+        "Playful comic reveals and rising gag cues"
+      ],
+      "avoid_for": [
+        "Serious builds or cinematic tension (use riser-1s-soft)"
+      ],
+      "tags": [
+        "cartoon",
+        "comedy",
+        "rise",
+        "slide",
+        "toaster",
+        "pop-up",
+        "up",
+        "peek",
+        "funny",
+        "comic"
+      ],
+      "duration": 0.489,
+      "channels": 1,
+      "sync": {
+        "at": 0.345,
+        "meets": "arrival",
+        "how": "Put the sync point (0.345 s) on the frame the rising object reaches the top."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.171,
+        "peak": 0.345,
+        "body_end": 0.435,
+        "audible_end": 0.485
+      },
+      "span_seconds": 0.345,
+      "fits_seconds": [
+        0.28,
+        0.43
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -16.8,
+        "tier": "toaster-rise"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.25
+        ],
+        "notes": "Scale rate to match the upward pop-up duration."
+      },
+      "pairs_with": [
+        {
+          "category": "tones",
+          "how": "A bright idea popping up: cartoon-toaster-rise arriving on tone-ding-high."
+        }
+      ],
+      "character": "rising, playful slide",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "800536__alixtwix6__8-toaster-rise.mp3 (\"Toaster rise\")",
+        "author": "alixtwix6",
+        "url": "https://freesound.org/people/alixtwix6/sounds/800536/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "2f89643768c36b2953ff527c111c7ac5d4faccf90ad2b0827ec584f9522ab53a"
     }
   ]
 }

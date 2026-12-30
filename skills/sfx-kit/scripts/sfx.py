@@ -6,7 +6,7 @@ Standard library only (ffmpeg is needed just for `plan --render`).
   python3 sfx.py search pop appear            # find sounds by what happens on screen
   python3 sfx.py search whoosh --category whooshes --limit 5
   python3 sfx.py show whoosh-medium-soft      # full record + absolute file path
-  python3 sfx.py categories                   # the 30 categories
+  python3 sfx.py categories                   # the 31 categories
   python3 sfx.py plan cues.json               # start times, rates, trims, gains
   python3 sfx.py plan cues.json --render out.wav
   python3 sfx.py plan cues.json --video in.mp4 --render out.mp4
