@@ -1,6 +1,6 @@
 # SFX Kit catalogue
 
-Every sound in SFX Kit 1.4.0, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
+Every sound in SFX Kit 1.5.0, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
 
 ## Whooshes
 
@@ -90,7 +90,7 @@ Every sound in SFX Kit 1.4.0, one line each: its id (also its file name), length
 
 ## Impacts
 
-<a id="impacts"></a>Objects landing, colliding and hitting. 13 sounds in `sounds/impacts/`.
+<a id="impacts"></a>Objects landing, colliding and hitting. 14 sounds in `sounds/impacts/`.
 
 - `impact-deep-firm` 1.15 s, sync 0.010 s (meets the moment it happens): A deep, booming knock: a big object landing on a wooden stage. For: big, weighty landings with real bass.
 - `impact-deep-hard` 1.21 s, sync 0.010 s (meets the moment it happens): A deep, hard hit: a crisp crack over a heavy, rumbling low end. For: big, weighty landings with real bass.
@@ -98,6 +98,7 @@ Every sound in SFX Kit 1.4.0, one line each: its id (also its file name), length
 - `impact-heavy-firm` 0.30 s, sync 0.011 s (meets the moment it happens): A deep, weighty knock: a heavy object landing on a wooden floor. For: big elements landing.
 - `impact-heavy-hard` 0.30 s, sync 0.010 s (meets the moment it happens): A big, solid hit: crisp on top and deep underneath. For: big elements landing.
 - `impact-heavy-soft` 0.32 s, sync 0.018 s (meets the moment it happens): A heavy, muffled thump: weight landing on something soft. For: big elements landing.
+- `impact-ice-break` 0.48 s, sync 0.012 s (meets the moment it happens): A sharp, crunchy impact of solid ice cracking and breaking into scattered crystalline shards. For: ice shattering, a frozen object breaking free or winter title slams.
 - `impact-light-firm` 0.10 s, sync 0.011 s (meets the moment it happens): A light wooden tap: a small object set down on a table. For: small elements landing or snapping into place.
 - `impact-light-hard` 0.09 s, sync 0.010 s (meets the moment it happens): A light, crisp tick: a small, hard object landing on stone. For: small elements landing or snapping into place.
 - `impact-light-soft` 0.17 s, sync 0.012 s (meets the moment it happens): A light, muffled landing: something small dropping onto a cushion. For: small elements landing or snapping into place.
@@ -290,7 +291,7 @@ Every sound in SFX Kit 1.4.0, one line each: its id (also its file name), length
 
 ## Foley
 
-<a id="foley"></a>Paper, card, fabric, plastic, glass and wood being handled. 12 sounds in `sounds/foley/`.
+<a id="foley"></a>Paper, card, fabric, plastic, glass, wood and ice. 13 sounds in `sounds/foley/`.
 
 - `foley-card-slide` 0.36 s, sync 0.000 s (meets the start of the action): A card slid across a table: a smooth little zip. For: cards dealt or placed.
 - `foley-card-touch` 0.05 s, sync 0.010 s (meets the moment it happens): A stiff card set down: a short, crisp tack. For: cards dealt or placed.
@@ -298,6 +299,7 @@ Every sound in SFX Kit 1.4.0, one line each: its id (also its file name), length
 - `foley-fabric-touch` 0.27 s, sync 0.022 s (meets the moment it happens): A soft pat and rustle of fabric. For: clothing, bags and soft products.
 - `foley-glass-slide` 0.65 s, sync 0.002 s (meets the start of the action): Glass gliding on a surface, faintly singing. For: glasses and bottles.
 - `foley-glass-touch` 0.47 s, sync 0.011 s (meets the moment it happens): A glass clink that rings out. For: glasses and bottles.
+- `foley-ice-freeze` 1.28 s, sync 0.000 s (meets the start of the action): Crisp, organic crackling frost and crystallising ice spreading quickly over a surface. For: frost spreading across a window, screen, logo or character freezing solid.
 - `foley-paper-slide` 0.49 s, sync 0.006 s (meets the start of the action): Paper sliding across a desk: a soft, dry hiss. For: documents, letters and invoices appearing.
 - `foley-paper-touch` 0.31 s, sync 0.022 s (meets the moment it happens): A sheet of paper handled: a quick crinkle and rustle. For: documents, letters and invoices appearing.
 - `foley-plastic-slide` 0.41 s, sync 0.006 s (meets the start of the action): Plastic sliding: a bright, light scrape. For: plastic products and packaging.
@@ -372,8 +374,9 @@ Every sound in SFX Kit 1.4.0, one line each: its id (also its file name), length
 
 ## Shimmers
 
-<a id="shimmers"></a>Highlights, sparkles and positive reveals. 9 sounds in `sounds/shimmers/`.
+<a id="shimmers"></a>Highlights, sparkles and positive reveals. 10 sounds in `sounds/shimmers/`.
 
+- `shimmer-ice-freeze` 2.00 s, sync 0.121 s (meets the moment it happens): A crystalline, sparkling ice spell freeze: crisp frosty chimes blooming and ringing out with wintry shimmer. For: casting an ice or frost spell, freezing an enemy or winter magic reveal.
 - `shimmer-long-bright` 2.07 s, sync 0.010 s (meets the moment it happens): A long shimmer: a bright cloud of glassy glints. For: positive reveals: a result, a product, a logo.
 - `shimmer-long-soft` 1.92 s, sync 0.010 s (meets the moment it happens): A long shimmer: a few soft, glassy glints that ring out gently. For: gentle highlights: a feature, a benefit, a tick.
 - `shimmer-long-sparkle` 1.85 s, sync 0.010 s (meets the moment it happens): A long shimmer: a dense, tinkling sparkle, high and light. For: magic moments: something new, delightful or premium.
@@ -519,7 +522,7 @@ Every sound in SFX Kit 1.4.0, one line each: its id (also its file name), length
 
 ## Cartoon and anime
 
-<a id="cartoon-and-anime"></a>Playful cartoon pops, jumps, swooshes, twangs, boings, whistles, punches, splats, bites, squeaks, magic chimes, licks, kisses and anime reaction cues. 38 sounds in `sounds/cartoon-and-anime/`.
+<a id="cartoon-and-anime"></a>Playful cartoon pops, jumps, swooshes, twangs, boings, whistles, punches, splats, bites, squeaks, magic chimes, licks, kisses and anime reaction cues. 39 sounds in `sounds/cartoon-and-anime/`.
 
 - `anime-ear-twitch` 0.15 s, sync 0.044 s (meets the moment it happens): A tiny, crisp, flicky motion cue made for an animated ear twitch or subtle head flick. For: An anime character's ear twitching, blinking or perking up.
 - `anime-pitch-bend` 0.90 s, sync 0.031 s (meets the moment it happens): A sweet, bright Japanese anime synth pitch-bend gliding quickly with a light echo tail. For: cute anime reactions, sparkles and sudden realisations.
@@ -554,6 +557,7 @@ Every sound in SFX Kit 1.4.0, one line each: its id (also its file name), length
 - `cartoon-splat` 0.53 s, sync 0.102 s (meets the moment it happens): A wet, squishy, comical cartoon splat like slime, mud, paint or a pie hitting a surface. For: slime, mud, ketchup, paint or a pie splattering onto a screen or character.
 - `cartoon-sprout` 0.17 s, sync 0.000 s (meets the moment it happens): A snappy, cheerful upward cartoon sprout-pop, like a plant, bump or exclamation springing out. For: A flower, sprout, cartoon lump or speech icon springing suddenly into view.
 - `cartoon-squeaky-toy` 0.45 s, sync 0.013 s (meets the moment it happens): A classic rubber dog-toy / clown-nose squeak with a crisp double squeeze-and-release chirp. For: clown noses, rubber chickens, dog toys or squishy characters being poked.
+- `cartoon-teeth-chattering` 6.74 s, sync 0.029 s (meets the start of the action): Rapid, clattering cartoon teeth chattering continuously in the freezing cold or sheer fright. For: A cartoon character shivering from freezing cold or trembling in fear.
 - `cartoon-toaster-rise` 0.49 s, sync 0.345 s (meets the arrival): A quick, playful cartoon upward slide that pops straight up like toast from a toaster. For: something popping up suddenly from below frame.
 - `cartoon-toy-button` 0.24 s, sync 0.000 s (meets the moment it happens): A bouncy, playful cartoon toy button boing-press with a cute rubbery spring rebound. For: A colourful cartoon button, toy switch or kids-game control being pressed.
 - `cartoon-whistle-dizzy` 0.85 s, sync 0.006 s (meets the start of the action): A classic wobbling up-and-down cartoon slide whistle for a dizzy spin or crazy double-take. For: A cartoon character getting dizzy, seeing stars or doing a wild double-take.

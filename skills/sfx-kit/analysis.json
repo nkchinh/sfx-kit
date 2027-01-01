@@ -1,6 +1,6 @@
 {
   "name": "SFX Kit",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "about": "Every sound's detailed measurements, from the finished files: loudness, spectrum and stereo image. Its timing, and the sync point to place it by, are in sounds.json.",
   "sounds": {
     "whoosh-fast-hard": {
@@ -2350,6 +2350,44 @@
           "high": -48.6,
           "air": -68.2,
           "ultra": -104
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
+    "impact-ice-break": {
+      "loudness": {
+        "short_150ms_max_lufs": -20.5,
+        "momentary_400ms_max_lufs": -23.7,
+        "integrated_lufs": null,
+        "body_rms_dbfs": -27.5,
+        "sample_peak_dbfs": -9.1,
+        "true_peak_dbtp": -8.9,
+        "crest_factor_db": 18.4,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "sharp, crunchy ice crack",
+        "centroid_hz": 5812,
+        "centroid_at_peak_hz": 4774,
+        "centroid_start_hz": 4774,
+        "centroid_end_hz": 2623,
+        "rolloff_85_hz": 10477,
+        "flatness": 0.206,
+        "tonality_db": 7.6,
+        "bands_db": {
+          "sub": -45.9,
+          "low": -21.9,
+          "lowMid": -21.3,
+          "mid": -9.9,
+          "presence": -3.4,
+          "high": -6.0,
+          "air": -8.1,
+          "ultra": -16.6
         }
       },
       "stereo": {
@@ -7869,6 +7907,44 @@
         "panning": "mono: centred"
       }
     },
+    "foley-ice-freeze": {
+      "loudness": {
+        "short_150ms_max_lufs": -22.0,
+        "momentary_400ms_max_lufs": -22.6,
+        "integrated_lufs": -26.3,
+        "body_rms_dbfs": -29.4,
+        "sample_peak_dbfs": -8.7,
+        "true_peak_dbtp": -8.4,
+        "crest_factor_db": 20.7,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "crisp, crackling frost",
+        "centroid_hz": 5806,
+        "centroid_at_peak_hz": 2847,
+        "centroid_start_hz": 6988,
+        "centroid_end_hz": 9165,
+        "rolloff_85_hz": 10406,
+        "flatness": 0.219,
+        "tonality_db": 5.6,
+        "bands_db": {
+          "sub": -59.1,
+          "low": -45.0,
+          "lowMid": -30.8,
+          "mid": -6.2,
+          "presence": -5.2,
+          "high": -5.3,
+          "air": -9.1,
+          "ultra": -13.8
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
     "foley-paper-slide": {
       "loudness": {
         "short_150ms_max_lufs": -25,
@@ -9988,6 +10064,44 @@
           "high": -74.2,
           "air": -85.7,
           "ultra": -112.7
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
+    "shimmer-ice-freeze": {
+      "loudness": {
+        "short_150ms_max_lufs": -21.5,
+        "momentary_400ms_max_lufs": -22.5,
+        "integrated_lufs": -28.4,
+        "body_rms_dbfs": -31.2,
+        "sample_peak_dbfs": -15.7,
+        "true_peak_dbtp": -15.7,
+        "crest_factor_db": 15.5,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "crystalline, wintry magic",
+        "centroid_hz": 4370,
+        "centroid_at_peak_hz": 4329,
+        "centroid_start_hz": 6407,
+        "centroid_end_hz": 3440,
+        "rolloff_85_hz": 4711,
+        "flatness": 0.012,
+        "tonality_db": 15.3,
+        "bands_db": {
+          "sub": -104.8,
+          "low": -90.4,
+          "lowMid": -81.0,
+          "mid": -38.3,
+          "presence": -0.7,
+          "high": -11.6,
+          "air": -12.6,
+          "ultra": -16.1
         }
       },
       "stereo": {
@@ -15118,6 +15232,44 @@
           "high": -3.4,
           "air": -19.1,
           "ultra": -24.6
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
+    "cartoon-teeth-chattering": {
+      "loudness": {
+        "short_150ms_max_lufs": -22.5,
+        "momentary_400ms_max_lufs": -23.9,
+        "integrated_lufs": -28.6,
+        "body_rms_dbfs": -31.2,
+        "sample_peak_dbfs": -14.3,
+        "true_peak_dbtp": -14.3,
+        "crest_factor_db": 16.9,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "rapid, clattering shiver",
+        "centroid_hz": 2444,
+        "centroid_at_peak_hz": 2404,
+        "centroid_start_hz": 2279,
+        "centroid_end_hz": 2147,
+        "rolloff_85_hz": 2461,
+        "flatness": 0.001,
+        "tonality_db": 13.4,
+        "bands_db": {
+          "sub": -63.3,
+          "low": -46.2,
+          "lowMid": -39.4,
+          "mid": -9.0,
+          "presence": -0.8,
+          "high": -13.3,
+          "air": -52.4,
+          "ultra": -54.2
         }
       },
       "stereo": {

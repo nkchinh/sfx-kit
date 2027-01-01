@@ -6,7 +6,7 @@ use the sounds, how many and how loud, is up to you.
 
 ## What you have
 
-- `sounds/<category>/<id>.wav`: 416 sounds in 32 categories. WAV, 48 kHz, 24-bit; mono, or stereo
+- `sounds/<category>/<id>.wav`: 420 sounds in 32 categories. WAV, 48 kHz, 24-bit; mono, or stereo
   that's centred (never panned).
 - [`sounds.json`](sounds.json): every sound's data (described at the end). Load it to search and place sounds in code.
 - [`catalogue.md`](catalogue.md): one line per sound, by category. Short enough to read whole.
@@ -26,7 +26,7 @@ siblings in the catalogue (other intensities, lengths and variants), and each so
 | Something slides or moves across | `whoosh-fast-soft` (a move of 0.12 to 0.44 s), `whoosh-medium-soft` (0.28 to 0.81 s), `whoosh-slow-soft` (0.52 to 1.5 s) | medium and hard intensities for bigger, bolder moves; `whoosh-throw-spin` for a tumbling/spinning throw |
 | A quick flick, or a line or arrow drawing in | `swish-medium`, `swish-quick`, `swish-crisp`, `zip-in-medium` | `swish-whip`, `swish-throw-whip`, `swish-whiff-light`, `swish-double`, `swish-multiple` for rapid swings/flurry; `zip-out-medium` for something leaving |
 | A finger swiping in an app demo | `swipe-fast-soft`, `swipe-medium-firm` | |
-| Something lands or settles | `impact-light-firm`, `impact-medium-soft` | heavier weights for bigger things; `impact-punch` for an action punch hit |
+| Something lands or settles | `impact-light-firm`, `impact-medium-soft` | heavier weights for bigger things; `impact-punch` for an action punch hit; `impact-ice-break` for cracking ice |
 | A big title or logo slams in | `cinematic-drum-big`, `impact-deep-hard` | `boom-hit-medium` and the other booms; `cinematic-explosion` for a blast |
 | A reveal after a build | `riser-2s-soft`, ending on `shimmer-medium-bright` or `boom-hit-medium` | the riser's sync point is its end |
 | Something collapses or is pulled away | `reverse-whoosh-short-soft` | |
@@ -51,7 +51,7 @@ siblings in the catalogue (other intensities, lengths and variants), and each so
 | Progress or loading | `data-progress-short`, `digital-process-subtle` | |
 | Money, prices, payments | `money-register`, `money-coin-drop`, `money-card-tap` | `money-receipt-printer`, `money-bill-counter`, `money-retro-coin`, `money-slot-payout` |
 | Time, deadlines, alarms | `time-clock`, `time-clock-fast`, `time-countdown` | `time-alarm-digital`, `time-alarm-gentle`, `time-wake-up-chime` |
-| A highlight, something special | `shimmer-short-soft`, `tone-ding-mid` | `tone-kalimba` for a warm pluck; `tone-beep` for a clean electronic beep |
+| A highlight, something special | `shimmer-short-soft`, `tone-ding-mid` | `tone-kalimba` for a warm pluck; `tone-beep` for a clean electronic beep; `shimmer-ice-freeze` for a frosty magic shimmer |
 | Celebrating a win | `celebration-popper`, `celebration-applause-small`, `celebration-yay` | `celebration-drum-roll` before a reveal; `celebration-level-up`, `celebration-air-horn`, `celebration-fireworks` |
 | Comedy, jokes, meme fails | `comedy-ba-dum-tss`, `comedy-whomp-whomp`, `comedy-sad-trombone`, `comedy-crowd-groan`, `comedy-whistle-sad` | `comedy-slap`, `comedy-whistle-up`, `comedy-wolf-whistle`, `comedy-censor-beep`, `comedy-monkey`, `comedy-laugh`, `comedy-burp` |
 | Cartoon and anime actions | `cartoon-poink`, `cartoon-cork-pop`, `cartoon-boing-harp`, `cartoon-gulp`, `cartoon-splat`, `cartoon-punch`, `anime-pitch-bend` | `cartoon-squeaky-toy`, `cartoon-sprout`, `cartoon-smooch`, `cartoon-ricochet`, `cartoon-celesta-gliss`, `cartoon-whistle-dizzy`, `cartoon-whistle-up-slide`, `cartoon-pop-drip`, `cartoon-jump`, `anime-ear-twitch` |
@@ -60,7 +60,7 @@ siblings in the catalogue (other intensities, lengths and variants), and each so
 | Technology at work: data, AI | `digital-scan-clear`, `digital-process-clear`, `digital-hacker` | |
 | Errors, hacks, security | `digital-glitch-clear`, `digital-static`, `digital-denied`, `digital-breach` | `digital-decrypt` for access granted |
 | A device switching on or off | `digital-power-up`, `digital-power-down` | |
-| Paper, books, boxes, tools | `props-page-turn`, `props-box-open`, `props-scissors` | `foley-paper-touch` and the other materials |
+| Paper, books, boxes, tools, ice | `props-page-turn`, `props-box-open`, `props-scissors`, `foley-ice-freeze` | `foley-paper-touch` and the other materials |
 | Locks, latches, shutters and machines | `mechanical-lock-light`, `mechanical-switch-heavy`, `mechanical-shutter-dslr` | `mechanical-shutter-light` and `mechanical-shutter-heavy` for quick camera clicks |
 | An opening: the logo or title at the start | a long sting, such as `sting-bright-long` or `sting-airy-long`: its lead-in builds to the logo | `riser-1s-soft` into `shimmer-medium-bright` for a title |
 | The logo at the end | `sting-warm-short` | seven characters (warm, bright, bold, minimal, playful, tech, airy) in two lengths; `shimmer-short-bright` for a logo less than a second before the end |

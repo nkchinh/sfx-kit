@@ -1,7 +1,7 @@
 {
   "$schema": "./sounds.schema.json",
   "name": "SFX Kit",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "349 CC0 sound effects for videos, animations and interfaces, with the data an AI tool needs to choose, place and mix each one.",
   "homepage": "https://github.com/wyzowl/sfx-kit",
   "license": "CC0-1.0",
@@ -177,7 +177,7 @@
       "title": "Impacts",
       "description": "Objects landing, colliding and hitting",
       "folder": "sounds/impacts",
-      "count": 13,
+      "count": 14,
       "dimensions": {
         "weight": [
           "light",
@@ -189,7 +189,8 @@
           "soft",
           "firm",
           "hard",
-          "punch"
+          "punch",
+          "ice"
         ]
       }
     },
@@ -460,9 +461,9 @@
     {
       "id": "foley",
       "title": "Foley",
-      "description": "Paper, card, fabric, plastic, glass and wood being handled",
+      "description": "Paper, card, fabric, plastic, glass, wood and ice",
       "folder": "sounds/foley",
-      "count": 12,
+      "count": 13,
       "dimensions": {
         "material": [
           "paper",
@@ -470,11 +471,13 @@
           "fabric",
           "plastic",
           "glass",
-          "wood"
+          "wood",
+          "ice"
         ],
         "action": [
           "touch",
-          "slide"
+          "slide",
+          "freeze"
         ]
       }
     },
@@ -601,7 +604,7 @@
       "title": "Shimmers",
       "description": "Highlights, sparkles and positive reveals",
       "folder": "sounds/shimmers",
-      "count": 9,
+      "count": 10,
       "dimensions": {
         "length": [
           "short",
@@ -611,7 +614,8 @@
         "character": [
           "soft",
           "bright",
-          "sparkle"
+          "sparkle",
+          "ice"
         ]
       }
     },
@@ -871,7 +875,7 @@
       "title": "Cartoon and anime",
       "description": "Playful cartoon pops, jumps, swooshes, twangs, boings, whistles, punches, splats, bites, squeaks, magic chimes, licks, kisses and anime reaction cues",
       "folder": "sounds/cartoon-and-anime",
-      "count": 38,
+      "count": 39,
       "dimensions": {
         "item": [
           "anime-pitch-bend",
@@ -911,7 +915,8 @@
           "toy-button",
           "whistle-dizzy",
           "whistle-up-quick",
-          "whistle-up-slide"
+          "whistle-up-slide",
+          "teeth-chattering"
         ]
       }
     },
@@ -5515,6 +5520,80 @@
       ],
       "character": "deep, muffled",
       "sha256": "7e2d91a2ebccc3be2d82f5293ec442c8490548e0823c22f73eddaa43f74b8076"
+    },
+    {
+      "id": "impact-ice-break",
+      "name": "Impact, ice break",
+      "category": "impacts",
+      "file": "sounds/impacts/impact-ice-break.wav",
+      "variant": {
+        "weight": "heavy",
+        "surface": "ice"
+      },
+      "description": "A sharp, crunchy impact of solid ice cracking and breaking into scattered crystalline shards.",
+      "use_for": [
+        "Ice shattering, a frozen object breaking free or winter title slams",
+        "Crisp breaking-ice transitions and frozen-state game hits",
+        "Crystalline crack and smash moments"
+      ],
+      "avoid_for": [
+        "Soft padded landings (use impact-medium-soft)"
+      ],
+      "tags": [
+        "impact",
+        "ice",
+        "break",
+        "crack",
+        "shatter",
+        "smash",
+        "crunch",
+        "frozen",
+        "cold",
+        "shards",
+        "natural"
+      ],
+      "duration": 0.479,
+      "channels": 1,
+      "sync": {
+        "at": 0.012,
+        "meets": "instant",
+        "how": "Put the sync point on the exact frame the ice cracks and breaks."
+      },
+      "timing": {
+        "audible_start": 0.005,
+        "onset": 0.005,
+        "peak": 0.012,
+        "body_end": 0.257,
+        "audible_end": 0.448
+      },
+      "level": {
+        "lufs": -20.5,
+        "true_peak_dbtp": -8.9,
+        "tier": "heavy"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Speed up slightly for thinner icicles or slow down for a heavier glacier crack."
+      },
+      "pairs_with": [
+        {
+          "category": "foley",
+          "how": "Use foley-ice-freeze first to freeze an object, then impact-ice-break to smash it."
+        }
+      ],
+      "character": "sharp, crunchy ice crack",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "719973__inmotionaudio__icebrk-break04-inmotionaudio-freesamplesunday.wav (\"ICEBrk_Break04_InMotionAudio_FREESampleSunday\")",
+        "author": "InMotionAudio",
+        "url": "https://freesound.org/people/InMotionAudio/sounds/719973/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "c0a1b887bf638f2af279fb920bc1e46886579dd20c7274b505fb6206f54b5219"
     },
     {
       "id": "impact-light-firm",
@@ -15362,6 +15441,89 @@
       "sha256": "cf673adf193ee40cceefed956b500212b312397b43cfb18257584d42c8694953"
     },
     {
+      "id": "foley-ice-freeze",
+      "name": "Ice, freezing crackle",
+      "category": "foley",
+      "file": "sounds/foley/foley-ice-freeze.wav",
+      "variant": {
+        "material": "ice",
+        "action": "freeze"
+      },
+      "description": "Crisp, organic crackling frost and crystallising ice spreading quickly over a surface.",
+      "use_for": [
+        "Frost spreading across a window, screen, logo or character freezing solid",
+        "Winter transitions, cold-snap graphics and freeze-frame moments",
+        "Realistic ice formation in games and animations"
+      ],
+      "avoid_for": [
+        "Magical sparkly spells (use shimmer-ice-freeze instead or layer both)"
+      ],
+      "tags": [
+        "foley",
+        "ice",
+        "freeze",
+        "freezing",
+        "frozen",
+        "frost",
+        "cold",
+        "crackle",
+        "winter",
+        "crystal",
+        "natural"
+      ],
+      "duration": 1.276,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start on the frame the frost begins spreading or freezing over."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.002,
+        "peak": 0.966,
+        "body_end": 1.224,
+        "audible_end": 1.269
+      },
+      "span_seconds": 1.269,
+      "fits_seconds": [
+        1.02,
+        1.59
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -8.4,
+        "tier": "slide"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.25
+        ],
+        "notes": "Scale rate to match the freeze animation, or trim early with a 30 ms fade out."
+      },
+      "pairs_with": [
+        {
+          "category": "shimmers",
+          "how": "Layer with shimmer-ice-freeze for a magical icy freeze-over."
+        },
+        {
+          "category": "impacts",
+          "how": "Follow with impact-ice-break when the frozen object cracks apart."
+        }
+      ],
+      "character": "crisp, crackling frost",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "869786__idontknowagreatname__freezing.wav (\"Freezing\")",
+        "author": "idontknowagreatname",
+        "url": "https://freesound.org/people/idontknowagreatname/sounds/869786/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "297a9058e0b74e0e6efe3ece666adb5a6b515f8e1a821220f9da5dbd8234f78d"
+    },
+    {
       "id": "foley-paper-slide",
       "name": "Paper slide",
       "category": "foley",
@@ -19089,6 +19251,90 @@
       ],
       "character": "warm marimba, C6",
       "sha256": "d9ae370878290e3e8710accdaa283a3fec6d9aabd641d75807befa12dd2b0a5e"
+    },
+    {
+      "id": "shimmer-ice-freeze",
+      "name": "Shimmer, ice freeze spell",
+      "category": "shimmers",
+      "file": "sounds/shimmers/shimmer-ice-freeze.wav",
+      "variant": {
+        "length": "long",
+        "character": "ice"
+      },
+      "description": "A crystalline, sparkling ice spell freeze: crisp frosty chimes blooming and ringing out with wintry shimmer.",
+      "use_for": [
+        "Casting an ice or frost spell, freezing an enemy or winter magic reveal",
+        "Sparkling cold-theme title cards, holiday graphics and icy transitions",
+        "Crystalline fantasy ability activation"
+      ],
+      "avoid_for": [
+        "On top of speech: sustained bright icy chimes compete with voiceover"
+      ],
+      "tags": [
+        "shimmer",
+        "ice",
+        "freeze",
+        "freezing",
+        "frost",
+        "spell",
+        "magic",
+        "crystal",
+        "cold",
+        "fantasy",
+        "winter",
+        "sparkle"
+      ],
+      "duration": 2.001,
+      "channels": 1,
+      "sync": {
+        "at": 0.121,
+        "meets": "instant",
+        "how": "Start on the frame the ice spell triggers or frost blooms."
+      },
+      "timing": {
+        "audible_start": 0.035,
+        "onset": 0.121,
+        "peak": 0.263,
+        "body_end": 0.984,
+        "audible_end": 1.562
+      },
+      "span_seconds": 1.527,
+      "fits_seconds": [
+        1.36,
+        1.7
+      ],
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -15.7,
+        "tier": "bright"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.12
+        ],
+        "notes": "Keep rate near 1.0 to preserve the crystalline tonal shimmer; fade out early if you need a shorter tail."
+      },
+      "pairs_with": [
+        {
+          "category": "foley",
+          "how": "Layer foley-ice-freeze underneath at −3 dB for extra physical ice crackle."
+        },
+        {
+          "category": "impacts",
+          "how": "Finish a freeze-and-shatter combo with impact-ice-break."
+        }
+      ],
+      "character": "crystalline, wintry magic",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "880760__qvantor__ice-spell-freeze.wav (\"Ice Spell Freeze\")",
+        "author": "Qvantor",
+        "url": "https://freesound.org/people/Qvantor/sounds/880760/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "02ee520ecf84979302fe9b0e80fa471afaa1c91077aadfb677d834febae98307"
     },
     {
       "id": "shimmer-long-bright",
@@ -28953,6 +29199,83 @@
         "license": "CC0-1.0"
       },
       "sha256": "8570d93db701a822b7b4dbbcdfb20e28e1c44a4c26c77ab572afbc977ec6927a"
+    },
+    {
+      "id": "cartoon-teeth-chattering",
+      "name": "Cartoon teeth chattering",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-teeth-chattering.wav",
+      "variant": {
+        "item": "teeth-chattering"
+      },
+      "description": "Rapid, clattering cartoon teeth chattering continuously in the freezing cold or sheer fright.",
+      "use_for": [
+        "A cartoon character shivering from freezing cold or trembling in fear",
+        "Winter, frostbite, snowstorm or scared-stiff comedic gags",
+        "Loopable nervous trembling beats"
+      ],
+      "avoid_for": [
+        "On top of speech: continuous rapid clattering distracts from dialogue"
+      ],
+      "tags": [
+        "cartoon",
+        "teeth",
+        "chattering",
+        "shiver",
+        "cold",
+        "freezing",
+        "scared",
+        "fear",
+        "clatter",
+        "comedy"
+      ],
+      "duration": 6.742,
+      "channels": 1,
+      "sync": {
+        "at": 0.029,
+        "meets": "action-start",
+        "how": "Start on the frame the character begins shivering or chattering."
+      },
+      "timing": {
+        "audible_start": 0.029,
+        "onset": 0.035,
+        "peak": 4.134,
+        "body_end": 6.7,
+        "audible_end": 6.721
+      },
+      "span_seconds": 6.692,
+      "fits_seconds": [
+        5.35,
+        7.87
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -14.3,
+        "tier": "teeth-chattering"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Trim cleanly to any shorter duration with a 30 ms fade out, or loop its middle section."
+      },
+      "pairs_with": [
+        {
+          "category": "foley",
+          "how": "Start with foley-ice-freeze as the character turns to ice, then cartoon-teeth-chattering."
+        }
+      ],
+      "character": "rapid, clattering shiver",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "238258__childproof_food__teeth-chattering-wav.wav (\"Teeth chattering.wav\")",
+        "author": "ChildProof_Food",
+        "url": "https://freesound.org/people/ChildProof_Food/sounds/238258/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "13575341c2d53d6e7a677c2283b40e5e74cdf15c8be20e8d0bfd517285f4b80e"
     },
     {
       "id": "cartoon-toaster-rise",
