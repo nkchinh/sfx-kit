@@ -1,7 +1,7 @@
 {
   "$schema": "./sounds.schema.json",
   "name": "SFX Kit",
-  "version": "1.5.0",
+  "version": "1.5.2",
   "description": "349 CC0 sound effects for videos, animations and interfaces, with the data an AI tool needs to choose, place and mix each one.",
   "homepage": "https://github.com/wyzowl/sfx-kit",
   "license": "CC0-1.0",
@@ -461,9 +461,9 @@
     {
       "id": "foley",
       "title": "Foley",
-      "description": "Paper, card, fabric, plastic, glass, wood and ice",
+      "description": "Paper, card, fabric, plastic, glass, wood, metal and ice",
       "folder": "sounds/foley",
-      "count": 13,
+      "count": 15,
       "dimensions": {
         "material": [
           "paper",
@@ -472,12 +472,15 @@
           "plastic",
           "glass",
           "wood",
-          "ice"
+          "ice",
+          "metal"
         ],
         "action": [
           "touch",
           "slide",
-          "freeze"
+          "freeze",
+          "scrape",
+          "saw"
         ]
       }
     },
@@ -15524,6 +15527,85 @@
       "sha256": "297a9058e0b74e0e6efe3ece666adb5a6b515f8e1a821220f9da5dbd8234f78d"
     },
     {
+      "id": "foley-metal-scrape",
+      "name": "Metal, rasping scrape",
+      "category": "foley",
+      "file": "sounds/foley/foley-metal-scrape.wav",
+      "variant": {
+        "material": "metal",
+        "action": "scrape"
+      },
+      "description": "Gritty, metallic rasping strokes like a saw scraping across rusty metal pipe, ending with a faint wet clink.",
+      "use_for": [
+        "Metal scraping, sawing into metal pipe or rusty hardware grinding",
+        "Gritty workshop, industrial, suspense or horror foley accents",
+        "Harsh mechanical friction or rusty latch/stopper pulling shut"
+      ],
+      "avoid_for": [
+        "Clean modern UI or soft corporate scenes"
+      ],
+      "tags": [
+        "foley",
+        "metal",
+        "scrape",
+        "saw",
+        "rasp",
+        "rust",
+        "rusty",
+        "grind",
+        "pipe",
+        "industrial",
+        "natural"
+      ],
+      "duration": 1.825,
+      "channels": 1,
+      "sync": {
+        "at": 0.055,
+        "meets": "action-start",
+        "how": "Start on the frame the metallic scraping or sawing motion begins."
+      },
+      "timing": {
+        "audible_start": 0.055,
+        "onset": 0.078,
+        "peak": 0.631,
+        "body_end": 1.21,
+        "audible_end": 1.667
+      },
+      "span_seconds": 1.612,
+      "fits_seconds": [
+        1.34,
+        1.9
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -11.4,
+        "tier": "slide"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Slow down slightly for heavier iron scraping, or trim after the first stroke with a 30 ms fade out."
+      },
+      "pairs_with": [
+        {
+          "category": "mechanical",
+          "how": "Pair with mechanical-lock-heavy or mechanical-latch-heavy for a rusty metal door or mechanism."
+        }
+      ],
+      "character": "gritty, rusty metal rasp",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "223051__productionnow__rasping-saw-on-metal-wav.wav (\"Rasping Saw on Metal.wav\")",
+        "author": "ProductionNow",
+        "url": "https://freesound.org/people/ProductionNow/sounds/223051/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "ac1f70df5c02caadecbdfca30a1d594d5be2e0c173186d5476107c6e11a7e987"
+    },
+    {
       "id": "foley-paper-slide",
       "name": "Paper slide",
       "category": "foley",
@@ -15796,6 +15878,85 @@
       ],
       "character": "plastic, touch",
       "sha256": "c61e0be4b1f150b55f4efc7088991b137d73562b0f75302061348291091482f4"
+    },
+    {
+      "id": "foley-wood-saw",
+      "name": "Wood, hand saw",
+      "category": "foley",
+      "file": "sounds/foley/foley-wood-saw.wav",
+      "variant": {
+        "material": "wood",
+        "action": "saw"
+      },
+      "description": "Crisp, rhythmic hand-saw strokes cutting back and forth through solid wood.",
+      "use_for": [
+        "Sawing wood, carpentry, DIY building and craft montage scenes",
+        "Cutting through timber, logs or wooden props in animation",
+        "Building, workshop or maker-theme transitions"
+      ],
+      "avoid_for": [
+        "Smooth paper or digital cuts (use props-scissors or foley-paper-slide)"
+      ],
+      "tags": [
+        "foley",
+        "wood",
+        "saw",
+        "sawing",
+        "foxtail",
+        "carpentry",
+        "diy",
+        "cut",
+        "workshop",
+        "craft",
+        "natural"
+      ],
+      "duration": 0.944,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start on the frame the hand saw begins cutting into the wood."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.007,
+        "peak": 0.117,
+        "body_end": 0.907,
+        "audible_end": 0.939
+      },
+      "span_seconds": 0.939,
+      "fits_seconds": [
+        0.78,
+        1.1
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -15.6,
+        "tier": "slide"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Loop cleanly with a short crossfade for longer sawing sequences, or speed up for brisk strokes."
+      },
+      "pairs_with": [
+        {
+          "category": "foley",
+          "how": "Follow with foley-wood-touch or impact-medium-firm when the cut wood piece drops."
+        }
+      ],
+      "character": "crisp, rhythmic wood saw",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "501316__jappehallunken__sawing-wood.flac (\"Sawing wood\")",
+        "author": "JappeHallunken",
+        "url": "https://freesound.org/people/JappeHallunken/sounds/501316/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "68f870712558c8ad931683763eb50ea4382e4343da8f85ff3ea79aa5d068b252"
     },
     {
       "id": "foley-wood-slide",

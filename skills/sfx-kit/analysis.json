@@ -1,6 +1,6 @@
 {
   "name": "SFX Kit",
-  "version": "1.5.0",
+  "version": "1.5.2",
   "about": "Every sound's detailed measurements, from the finished files: loudness, spectrum and stereo image. Its timing, and the sync point to place it by, are in sounds.json.",
   "sounds": {
     "whoosh-fast-hard": {
@@ -7945,6 +7945,44 @@
         "panning": "mono: centred"
       }
     },
+    "foley-metal-scrape": {
+      "loudness": {
+        "short_150ms_max_lufs": -22.5,
+        "momentary_400ms_max_lufs": -24.3,
+        "integrated_lufs": -29.3,
+        "body_rms_dbfs": -33.3,
+        "sample_peak_dbfs": -11.4,
+        "true_peak_dbtp": -11.4,
+        "crest_factor_db": 21.9,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "gritty, rusty metal rasp",
+        "centroid_hz": 3900,
+        "centroid_at_peak_hz": 5084,
+        "centroid_start_hz": 3993,
+        "centroid_end_hz": 962,
+        "rolloff_85_hz": 7078,
+        "flatness": 0.062,
+        "tonality_db": 8.9,
+        "bands_db": {
+          "sub": -26.7,
+          "low": -10.3,
+          "lowMid": -9.1,
+          "mid": -9.4,
+          "presence": -5.1,
+          "high": -5.3,
+          "air": -12.3,
+          "ultra": -27.9
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
     "foley-paper-slide": {
       "loudness": {
         "short_150ms_max_lufs": -25,
@@ -8088,6 +8126,44 @@
           "high": -27.9,
           "air": -61.5,
           "ultra": -93.8
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
+    "foley-wood-saw": {
+      "loudness": {
+        "short_150ms_max_lufs": -22.5,
+        "momentary_400ms_max_lufs": -25.8,
+        "integrated_lufs": null,
+        "body_rms_dbfs": -31.6,
+        "sample_peak_dbfs": -15.7,
+        "true_peak_dbtp": -15.6,
+        "crest_factor_db": 15.9,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "crisp, rhythmic wood saw",
+        "centroid_hz": 2252,
+        "centroid_at_peak_hz": 2089,
+        "centroid_start_hz": 1950,
+        "centroid_end_hz": 1921,
+        "rolloff_85_hz": 4266,
+        "flatness": 0.005,
+        "tonality_db": 9.4,
+        "bands_db": {
+          "sub": -23.0,
+          "low": -19.5,
+          "lowMid": -10.9,
+          "mid": -3.1,
+          "presence": -4.7,
+          "high": -11.8,
+          "air": -19.5,
+          "ultra": -44.6
         }
       },
       "stereo": {

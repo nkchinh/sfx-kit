@@ -1,6 +1,6 @@
 # SFX Kit catalogue
 
-Every sound in SFX Kit 1.5.0, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
+Every sound in SFX Kit 1.5.2, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
 
 ## Whooshes
 
@@ -291,7 +291,7 @@ Every sound in SFX Kit 1.5.0, one line each: its id (also its file name), length
 
 ## Foley
 
-<a id="foley"></a>Paper, card, fabric, plastic, glass, wood and ice. 13 sounds in `sounds/foley/`.
+<a id="foley"></a>Paper, card, fabric, plastic, glass, wood, metal and ice. 15 sounds in `sounds/foley/`.
 
 - `foley-card-slide` 0.36 s, sync 0.000 s (meets the start of the action): A card slid across a table: a smooth little zip. For: cards dealt or placed.
 - `foley-card-touch` 0.05 s, sync 0.010 s (meets the moment it happens): A stiff card set down: a short, crisp tack. For: cards dealt or placed.
@@ -300,10 +300,12 @@ Every sound in SFX Kit 1.5.0, one line each: its id (also its file name), length
 - `foley-glass-slide` 0.65 s, sync 0.002 s (meets the start of the action): Glass gliding on a surface, faintly singing. For: glasses and bottles.
 - `foley-glass-touch` 0.47 s, sync 0.011 s (meets the moment it happens): A glass clink that rings out. For: glasses and bottles.
 - `foley-ice-freeze` 1.28 s, sync 0.000 s (meets the start of the action): Crisp, organic crackling frost and crystallising ice spreading quickly over a surface. For: frost spreading across a window, screen, logo or character freezing solid.
+- `foley-metal-scrape` 1.82 s, sync 0.055 s (meets the start of the action): Gritty, metallic rasping strokes like a saw scraping across rusty metal pipe, ending with a faint wet clink. For: metal scraping, sawing into metal pipe or rusty hardware grinding.
 - `foley-paper-slide` 0.49 s, sync 0.006 s (meets the start of the action): Paper sliding across a desk: a soft, dry hiss. For: documents, letters and invoices appearing.
 - `foley-paper-touch` 0.31 s, sync 0.022 s (meets the moment it happens): A sheet of paper handled: a quick crinkle and rustle. For: documents, letters and invoices appearing.
 - `foley-plastic-slide` 0.41 s, sync 0.006 s (meets the start of the action): Plastic sliding: a bright, light scrape. For: plastic products and packaging.
 - `foley-plastic-touch` 0.08 s, sync 0.010 s (meets the moment it happens): A hollow tap on plastic. For: plastic products and packaging.
+- `foley-wood-saw` 0.94 s, sync 0.000 s (meets the start of the action): Crisp, rhythmic hand-saw strokes cutting back and forth through solid wood. For: sawing wood, carpentry, DIY building and craft montage scenes.
 - `foley-wood-slide` 0.58 s, sync 0.010 s (meets the start of the action): Wood sliding on wood: a grainy rub. For: wooden objects and furniture.
 - `foley-wood-touch` 0.13 s, sync 0.012 s (meets the moment it happens): A knuckle knock on wood. For: wooden objects and furniture.
 
