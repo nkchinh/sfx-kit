@@ -1,10 +1,10 @@
 # SFX Kit catalogue
 
-Every sound in SFX Kit 1.2.0, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
+Every sound in SFX Kit 1.4.0, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
 
 ## Whooshes
 
-<a id="whooshes"></a>Movement, sliding, flying and transitions. 9 sounds in `sounds/whooshes/`.
+<a id="whooshes"></a>Movement, sliding, flying and transitions. 10 sounds in `sounds/whooshes/`.
 
 - `whoosh-fast-hard` 0.25 s, sync 0.092 s (meets the move's fastest point): A fast, crisp whip of air with a bright edge and a little push behind it. For: whip pans.
 - `whoosh-fast-medium` 0.25 s, sync 0.096 s (meets the move's fastest point): A quick, clean swish of air with a defined middle. For: cards flicking in or out.
@@ -15,14 +15,23 @@ Every sound in SFX Kit 1.2.0, one line each: its id (also its file name), length
 - `whoosh-slow-hard` 1.02 s, sync 0.403 s (meets the move's fastest point): A big, slow rush of air: a deep swell, a bright peak and a long tail. For: large, dramatic moves.
 - `whoosh-slow-medium` 1.00 s, sync 0.438 s (meets the move's fastest point): A slow, full sweep of air with a gentle swell and a long, settled tail. For: large panels or maps sliding.
 - `whoosh-slow-soft` 1.05 s, sync 0.452 s (meets the move's fastest point): A long, soft breath of air drifting past. For: slow camera drifts.
+- `whoosh-throw-spin` 1.57 s, sync 0.014 s (meets the start of the action): A rhythmic series of tumbling, spinning air whooshes, like a boomerang, blade or baton flying through the air. For: A spinning object, boomerang, hammer or card tumbling across the screen.
 
 ## Swishes and zips
 
-<a id="swishes-and-zips"></a>Quick, sharp movement: flicks, cuts, and things zipping in or out. 9 sounds in `sounds/swishes-and-zips/`.
+<a id="swishes-and-zips"></a>Quick, sharp movement: flicks, whip-swishes, air whiffs, multi-swishes, cuts, and things zipping in or out. 17 sounds in `sounds/swishes-and-zips/`.
 
+- `swish-crisp` 0.20 s, sync 0.047 s (meets the move's fastest point): A crisp, focused organic swish cutting cleanly through the air. For: fast motion graphics, cards or arrows snapping across frame.
+- `swish-double` 0.56 s, sync 0.000 s (meets the start of the action): Two rapid back-and-forth swishes: a punchy primary flick followed by a lighter return swoosh. For: A quick back-and-forth gesture, double swipe or two-step reveal.
 - `swish-hard` 0.17 s, sync 0.054 s (meets the move's fastest point): A fast, sharp swish: a thin rod cutting the air. For: text, icons or arrows flicked into place.
 - `swish-medium` 0.20 s, sync 0.076 s (meets the move's fastest point): A quick, clean swish through the air, with a little whistle. For: text, icons or arrows flicked into place.
+- `swish-multiple` 0.93 s, sync 0.000 s (meets the start of the action): A rapid flurry of four organic swishes cutting back and forth through the air. For: A rapid flurry of cards, icons or items flying across screen.
+- `swish-quick` 0.19 s, sync 0.034 s (meets the move's fastest point): An ultra-quick, bright, snappy swish with a crisp high-mid edge. For: ultra-fast UI flicks, cursor darts and snap cuts.
 - `swish-soft` 0.22 s, sync 0.085 s (meets the move's fastest point): A soft, thin swish: something light flicked past. For: text, icons or arrows flicked into place.
+- `swish-throw-whip` 0.30 s, sync 0.108 s (meets the move's fastest point): A snappy, airy arm-throw whip swish that peaks sharply and tapers cleanly. For: throwing an object, tossing a card or whipping a graphic across frame.
+- `swish-whiff-deep` 0.23 s, sync 0.078 s (meets the move's fastest point): A deeper, fuller air whiff with warm low-mid body, like a heavy swing missing its target. For: A heavy punch, swing or strike missing through thin air.
+- `swish-whiff-light` 0.20 s, sync 0.044 s (meets the move's fastest point): A light, compact puff of air: a quick, soft whiff past the ear. For: subtle hand waves, light dodges or a small swing missing.
+- `swish-whip` 0.23 s, sync 0.045 s (meets the move's fastest point): A punchy, resonant single whip-swish with full mid-range air cutting cleanly across. For: bold whip-pan cuts, fast swings and energetic element entrances.
 - `zip-in-hard` 0.28 s, sync 0.188 s (meets the arrival): A fast, bright zip that lands with a snap. For: icons, labels or badges zipping in and stopping.
 - `zip-in-medium` 0.35 s, sync 0.233 s (meets the arrival): A quick zip in: rising to a stop. For: icons, labels or badges zipping in and stopping.
 - `zip-in-soft` 0.41 s, sync 0.294 s (meets the arrival): Something small zipping gently into place. For: icons, labels or badges zipping in and stopping.
@@ -81,7 +90,7 @@ Every sound in SFX Kit 1.2.0, one line each: its id (also its file name), length
 
 ## Impacts
 
-<a id="impacts"></a>Objects landing, colliding and hitting. 12 sounds in `sounds/impacts/`.
+<a id="impacts"></a>Objects landing, colliding and hitting. 13 sounds in `sounds/impacts/`.
 
 - `impact-deep-firm` 1.15 s, sync 0.010 s (meets the moment it happens): A deep, booming knock: a big object landing on a wooden stage. For: big, weighty landings with real bass.
 - `impact-deep-hard` 1.21 s, sync 0.010 s (meets the moment it happens): A deep, hard hit: a crisp crack over a heavy, rumbling low end. For: big, weighty landings with real bass.
@@ -95,6 +104,7 @@ Every sound in SFX Kit 1.2.0, one line each: its id (also its file name), length
 - `impact-medium-firm` 0.17 s, sync 0.012 s (meets the moment it happens): A solid knock: a medium-sized object landing on wood. For: cards and panels landing.
 - `impact-medium-hard` 0.16 s, sync 0.010 s (meets the moment it happens): A crisp, solid hit with a short, bright edge. For: cards and panels landing.
 - `impact-medium-soft` 0.21 s, sync 0.013 s (meets the moment it happens): A soft, padded thud: something landing on fabric. For: cards and panels landing.
+- `impact-punch` 0.31 s, sync 0.101 s (meets the moment it happens): A crisp, weighty action punch impact: sharp slap-crack on top with a solid low thud underneath. For: action punches, melee hits and combat strikes in games or edits.
 
 ## Cinematic hits
 
@@ -149,10 +159,10 @@ Every sound in SFX Kit 1.2.0, one line each: its id (also its file name), length
 <a id="appear-and-vanish"></a>Things vanishing in a puff, dissolving, materialising, flipping over and bursting. 6 sounds in `sounds/appear-and-vanish/`.
 
 - `appear-burst` 1.00 s, sync 0.010 s (meets the moment it happens): Something bursting apart: a pop, a thump and pieces scattering. For: A bubble or shape bursting.
-- `appear-dissolve` 1.15 s, sync 0.000 s (meets the start of the action): Something dissolving into fine particles that drift away. For: an element dissolving or breaking into particles.
+- `appear-dissolve` 1.15 s, sync 0.000 s (meets the start of the action): Something dissolving into fine particles that drift away. For: An element dissolving or breaking into particles.
 - `appear-flip-quick` 0.18 s, sync 0.155 s (meets the arrival): A card flipping over quickly, landing with a light tap. For: A card flipping to reveal its back.
 - `appear-flip-slow` 0.44 s, sync 0.407 s (meets the arrival): A panel turning over slowly, landing softly. For: A big panel or page turning over.
-- `appear-materialise` 1.21 s, sync 0.026 s (meets the start of the action): Something materialising: particles gathering in and settling. For: an element appearing out of particles.
+- `appear-materialise` 1.21 s, sync 0.026 s (meets the start of the action): Something materialising: particles gathering in and settling. For: An element appearing out of particles.
 - `appear-poof` 0.62 s, sync 0.026 s (meets the moment it happens): A poof: something vanishing in a puff of smoke, a few glints as it clears. For: something vanishing, magically.
 
 ## Shape changes
@@ -256,13 +266,13 @@ Every sound in SFX Kit 1.2.0, one line each: its id (also its file name), length
 
 - `phone-keypad` 1.12 s, sync 0.000 s (meets the moment it happens): Six keys dialled, each with its keypad tone. For: dialling a number.
 - `phone-ring-classic` 2.91 s, sync 0.000 s (meets the moment it happens): A classic telephone ring: bells rattling, twice. For: A call in a classic or retro scene.
-- `phone-ring-modern` 2.08 s, sync 0.000 s (meets the moment it happens): A modern ringtone: a short kalimba figure, played twice. For: an incoming call on a smartphone.
+- `phone-ring-modern` 2.08 s, sync 0.000 s (meets the moment it happens): A modern ringtone: a short kalimba figure, played twice. For: An incoming call on a smartphone.
 - `phone-vibrate-hand` 0.34 s, sync 0.000 s (meets the moment it happens): A phone buzzing once in the hand. For: A quick alert on a phone in hand.
 - `phone-vibrate-table` 1.12 s, sync 0.000 s (meets the moment it happens): A phone vibrating on a table, twice: a buzzing rattle. For: A message or call arriving on a phone.
 
 ## Mechanical
 
-<a id="mechanical"></a>Locks, latches, switches, shutters and other mechanisms. 12 sounds in `sounds/mechanical/`.
+<a id="mechanical"></a>Locks, latches, switches, shutters and other mechanisms. 13 sounds in `sounds/mechanical/`.
 
 - `mechanical-latch-heavy` 0.19 s, sync 0.078 s (meets the moment it happens): A door latch catching: a slide and a solid click home. For: A door, lid or panel closing.
 - `mechanical-latch-light` 0.11 s, sync 0.052 s (meets the moment it happens): A small latch clicking shut, like a cabinet door. For: A door, lid or panel closing.
@@ -270,6 +280,7 @@ Every sound in SFX Kit 1.2.0, one line each: its id (also its file name), length
 - `mechanical-lock-light` 0.29 s, sync 0.210 s (meets the moment it happens): A small lock turning: pin clicks and a light bolt. For: security and privacy moments: data locked, account secured.
 - `mechanical-ratchet-heavy` 0.53 s, sync 0.000 s (meets the start of the action): A heavier ratchet, slower and deeper clicks. For: A dial or knob being turned.
 - `mechanical-ratchet-light` 0.40 s, sync 0.000 s (meets the start of the action): A small dial or ratchet turning, quick clicks. For: A dial or knob being turned.
+- `mechanical-shutter-dslr` 0.39 s, sync 0.016 s (meets the moment it happens): A real Canon DSLR camera taking a photo: a crisp mirror flip and shutter click followed by a mechanical release. For: A real photo, DSLR snapshot or freeze-frame being captured.
 - `mechanical-shutter-heavy` 0.18 s, sync 0.010 s (meets the moment it happens): A camera's mirror and shutter: a fuller, slower ka-chunk. For: A screenshot or photo being taken.
 - `mechanical-shutter-light` 0.11 s, sync 0.010 s (meets the moment it happens): A compact camera shutter: a quick ka-chik. For: A screenshot or photo being taken.
 - `mechanical-slider-heavy` 0.73 s, sync 0.615 s (meets the arrival): A wooden drawer sliding shut. For: A drawer or panel sliding shut.
@@ -480,7 +491,7 @@ Every sound in SFX Kit 1.2.0, one line each: its id (also its file name), length
 
 ## Comedy and memes
 
-<a id="comedy-and-memes"></a>Joke stings, cartoon reactions, groans, laughs, censor bleeps, slaps and meme fail sounds. 10 sounds in `sounds/comedy-and-memes/`.
+<a id="comedy-and-memes"></a>Joke stings, cartoon reactions, groans, laughs, slide and wolf whistles, censor bleeps, slaps and meme fail sounds. 12 sounds in `sounds/comedy-and-memes/`.
 
 - `comedy-ba-dum-tss` 2.18 s, sync 0.000 s (meets the moment it happens): The classic drum rimshot sting after a joke: a snare hit, a low tom, then a kick and crash cymbal. For: landing a dad joke, pun or witty punchline.
 - `comedy-burp` 0.53 s, sync 0.104 s (meets the moment it happens): A short, blunt human burp with cartoon comic timing. For: eating, drinking or stuffed-full cartoon gags.
@@ -490,8 +501,10 @@ Every sound in SFX Kit 1.2.0, one line each: its id (also its file name), length
 - `comedy-monkey` 1.27 s, sync 0.082 s (meets the moment it happens): A short, funny monkey vocalisation: quick excited chirps and hoots. For: silly mistakes, chaotic moments and meme reactions.
 - `comedy-sad-trombone` 4.54 s, sync 0.000 s (meets the moment it happens): The iconic descending muted trombone: wah, wah, wah, waaaah. For: comedic fails, anticlimaxes and disappointing reveals.
 - `comedy-slap` 0.17 s, sync 0.007 s (meets the moment it happens): A sharp crack paired with a punchy low thump: a classic slap. For: comic slaps, facepalms and sharp meme punch-ins.
+- `comedy-whistle-sad` 0.86 s, sync 0.021 s (meets the start of the action): A classic downward cartoon slide whistle drooping slowly in pitch: a deflated, sad fail. For: comedic fails, shrinking confidence, sinking charts or deflating moments.
 - `comedy-whistle-up` 0.54 s, sync 0.000 s (meets the start of the action): A short, bright slide whistle gliding smoothly upward in pitch. For: cartoon jumps, eyebrows raising and sudden upward motion.
 - `comedy-whomp-whomp` 0.89 s, sync 0.006 s (meets the moment it happens): Two short, falling muted brass notes: a quick comedic letdown. For: quick comedic fails, awkward pauses and flat jokes.
+- `comedy-wolf-whistle` 1.02 s, sync 0.185 s (meets the moment it happens): The iconic two-part comedic wolf whistle: a quick rising note followed by a sweeping up-and-down 'whee-wheew!'. For: playful 'looking sharp!' reveals, glow-ups, sleek car or outfit showcases.
 
 ## Dark and eerie
 
@@ -506,15 +519,21 @@ Every sound in SFX Kit 1.2.0, one line each: its id (also its file name), length
 
 ## Cartoon and anime
 
-<a id="cartoon-and-anime"></a>Playful cartoon pops, jumps, swooshes, twangs, bites, magic chimes, licks, kisses and anime reaction cues. 18 sounds in `sounds/cartoon-and-anime/`.
+<a id="cartoon-and-anime"></a>Playful cartoon pops, jumps, swooshes, twangs, boings, whistles, punches, splats, bites, squeaks, magic chimes, licks, kisses and anime reaction cues. 38 sounds in `sounds/cartoon-and-anime/`.
 
-- `anime-ear-twitch` 0.15 s, sync 0.044 s (meets the moment it happens): A tiny, crisp, flicky motion cue made for an animated ear twitch or subtle head flick. For: an anime character's ear twitching, blinking or perking up.
+- `anime-ear-twitch` 0.15 s, sync 0.044 s (meets the moment it happens): A tiny, crisp, flicky motion cue made for an animated ear twitch or subtle head flick. For: An anime character's ear twitching, blinking or perking up.
 - `anime-pitch-bend` 0.90 s, sync 0.031 s (meets the moment it happens): A sweet, bright Japanese anime synth pitch-bend gliding quickly with a light echo tail. For: cute anime reactions, sparkles and sudden realisations.
 - `cartoon-bite` 0.20 s, sync 0.163 s (meets the moment it happens): A crisp, snappy single cartoon chomp. For: animated characters taking a bite out of food or an object.
+- `cartoon-boing-harp` 1.12 s, sync 0.035 s (meets the moment it happens): A rich, twangy real jaw harp boing with classic cartoon coil-spring wobble and long resonance. For: A character or object springing, bouncing or wobbling in classic cartoon style.
 - `cartoon-bounce-jump` 0.34 s, sync 0.023 s (meets the start of the action): A short, cute, jelly-like bounce jump that springs upward in pitch. For: cute game characters jumping or hopping.
+- `cartoon-bubble-pop` 0.42 s, sync 0.082 s (meets the moment it happens): A round, hollow cartoon water bubble blooping up and popping cleanly. For: A single cartoon bubble rising or popping.
+- `cartoon-bubbles-drown` 3.31 s, sync 0.001 s (meets the start of the action): An extended three-second cascade of comical cartoon bubbles and glugs sinking steadily underwater. For: A cartoon character sinking slowly underwater or comically drowning.
 - `cartoon-bubbles-sink` 0.77 s, sync 0.023 s (meets the start of the action): A playful burst of cartoon water bubbles and glugs, like sinking underwater or a retro game-over. For: cartoon characters sinking, dunking or bubbling underwater.
+- `cartoon-celesta-gliss` 1.44 s, sync 0.000 s (meets the start of the action): A sparkling, dreamy upward celesta glissando cascading through bright bell-like notes. For: A magical idea, fairytale reveal, daydream transition or sparkle moment.
 - `cartoon-cork-pop` 0.56 s, sync 0.066 s (meets the moment it happens): A classic Hollywood vintage cartoon cork pop: hollow, punchy and instantly recognisable. For: popping corks, plugs, eyes or objects bursting out in cartoon style.
+- `cartoon-crank` 0.16 s, sync 0.041 s (meets the moment it happens): A short, snappy cartoon jaw-snap or mechanical crank click with crisp wooden bite. For: A cartoon crocodile snap, quick chomp or mechanical wind-up notch.
 - `cartoon-fwump` 1.06 s, sync 0.201 s (meets the moment it happens): A hollow, resonant vacuum-suction 'fwump', like debris sucked into a hose or a bottle pulled off lips. For: objects getting sucked into a tube, vacuum, portal or black hole.
+- `cartoon-gulp` 1.11 s, sync 0.658 s (meets the moment it happens): A classic, exaggerated cartoon nervous swallow: a clear, comedic 'gulp!' with throat resonance. For: A character nervously swallowing in fear, dread or awkward silence.
 - `cartoon-jump` 0.44 s, sync 0.008 s (meets the start of the action): A silly, springy cartoon synth jump sweeping smoothly upward like a classic animation or video game hop. For: cartoon or video game characters jumping and hopping.
 - `cartoon-jump-arcade` 0.35 s, sync 0.000 s (meets the start of the action): A bright, energetic electronic jump sweep with retro game and sci-fi cartoon flair. For: arcade or platformer game jumps and power leaps.
 - `cartoon-kiss` 1.95 s, sync 0.034 s (meets the start of the action): A playful flurry of crisp cartoon cheek pecks building up to a big, loud studio smooch. For: cartoon kisses on the cheek, flying hearts and affectionate gags.
@@ -522,7 +541,39 @@ Every sound in SFX Kit 1.2.0, one line each: its id (also its file name), length
 - `cartoon-lick-small` 2.15 s, sync 0.167 s (meets the start of the action): Two light, quick cartoon licks, smaller and perkier than the big-tongue version. For: small cute characters or pets licking a treat or lollipop.
 - `cartoon-magic-spell` 2.16 s, sync 0.000 s (meets the start of the action): A cliché cartoon fairy-wand magic spell: bright cascading music-box chimes sparkling across two seconds. For: casting a spell, waving a magic wand or fairy-tale transformations.
 - `cartoon-poink` 1.35 s, sync 0.000 s (meets the moment it happens): A bouncy, hollow cartoon boink-plop that pops upward and rings out playfully. For: cartoon objects, stickers or speech bubbles popping into view.
+- `cartoon-pop-distorted` 0.16 s, sync 0.009 s (meets the moment it happens): A loud, bold, slightly overdriven mouth-pop with extra punch and comedic attitude. For: meme-style bold pop-ins, sticker slams and chaotic cartoon reveals.
+- `cartoon-pop-drip` 0.14 s, sync 0.029 s (meets the moment it happens): A tiny, cute, glassy cartoon lip-pop that doubles cleanly as a playful water droplet. For: cute icons, notifications, stickers or tiny cartoon bubbles popping in.
+- `cartoon-popup-zip-1` 0.46 s, sync 0.010 s (meets the start of the action): A cute, chirpy cartoon whistle-zip popping playfully upward into view. For: A cute cartoon icon, character or sticker zipping playfully up into frame.
+- `cartoon-popup-zip-2` 0.62 s, sync 0.009 s (meets the start of the action): A slightly longer, bouncy variation of a cute cartoon whistle-zip popping playfully onto screen. For: A cartoon character, eye-pop or prop springing playfully into frame.
+- `cartoon-punch` 0.45 s, sync 0.149 s (meets the moment it happens): An exaggerated, theatrical slapstick cartoon punch with a snappy whip-crack and punchy follow-through. For: slapstick cartoon fights, comic knockouts and meme punchlines.
+- `cartoon-ricochet` 0.47 s, sync 0.000 s (meets the moment it happens): A sharp, twangy metallic bullet ricochet whining away across pitch, classic Western and cartoon style. For: bullets, arrows, coins or objects bouncing wildly off metal or stone.
 - `cartoon-ruler-twang` 1.36 s, sync 0.036 s (meets the start of the action): A real plastic ruler smacked over the edge of a table: a silly, fast-wobbling cartoon boing. For: cartoon springs, wobbly props and bouncy signposts.
 - `cartoon-ruler-twang-low` 2.42 s, sync 0.036 s (meets the start of the action): A deeper, slower-wobbling plastic ruler twang ringing out for over two seconds. For: bigger cartoon props, heavy diving boards or floppy poles wobbling.
 - `cartoon-shlup` 0.27 s, sync 0.069 s (meets the move's fastest point): A slick, fast cartoon swoosh with a slippery pitch-swept zip. For: cartoon characters or props zipping quickly across screen.
+- `cartoon-smooch` 0.45 s, sync 0.294 s (meets the moment it happens): A single big, exaggerated, wet suction-pop cartoon smooch. For: A single big cartoon kiss, blowing a kiss or lipstick-stamp reveal.
+- `cartoon-splat` 0.53 s, sync 0.102 s (meets the moment it happens): A wet, squishy, comical cartoon splat like slime, mud, paint or a pie hitting a surface. For: slime, mud, ketchup, paint or a pie splattering onto a screen or character.
+- `cartoon-sprout` 0.17 s, sync 0.000 s (meets the moment it happens): A snappy, cheerful upward cartoon sprout-pop, like a plant, bump or exclamation springing out. For: A flower, sprout, cartoon lump or speech icon springing suddenly into view.
+- `cartoon-squeaky-toy` 0.45 s, sync 0.013 s (meets the moment it happens): A classic rubber dog-toy / clown-nose squeak with a crisp double squeeze-and-release chirp. For: clown noses, rubber chickens, dog toys or squishy characters being poked.
 - `cartoon-toaster-rise` 0.49 s, sync 0.345 s (meets the arrival): A quick, playful cartoon upward slide that pops straight up like toast from a toaster. For: something popping up suddenly from below frame.
+- `cartoon-toy-button` 0.24 s, sync 0.000 s (meets the moment it happens): A bouncy, playful cartoon toy button boing-press with a cute rubbery spring rebound. For: A colourful cartoon button, toy switch or kids-game control being pressed.
+- `cartoon-whistle-dizzy` 0.85 s, sync 0.006 s (meets the start of the action): A classic wobbling up-and-down cartoon slide whistle for a dizzy spin or crazy double-take. For: A cartoon character getting dizzy, seeing stars or doing a wild double-take.
+- `cartoon-whistle-up-quick` 0.47 s, sync 0.000 s (meets the start of the action): A brisk, crisp acoustic slide whistle zipping smoothly upward in under half a second. For: quick upward cartoon pops, eyebrow raises or sudden launches.
+- `cartoon-whistle-up-slide` 1.20 s, sync 0.015 s (meets the start of the action): A full, expressive acoustic swanee slide whistle gliding cleanly upward across a full second. For: A character floating, stretching, growing tall or rising into the air.
+
+## Retro and arcade
+
+<a id="retro-and-arcade"></a>8-bit and chiptune game jumps, lasers, bubble shots, drops, cute creatures, game-over fails and retro UFO cues. 13 sounds in `sounds/retro-and-arcade/`.
+
+- `retro-bird-chirp` 0.14 s, sync 0.038 s (meets the moment it happens): A tiny, bright 8-bit chiptune bird chirp that darts quickly upward. For: A cute pixel bird, pet or mascot appearing or chirping.
+- `retro-bubble-shot` 0.15 s, sync 0.005 s (meets the moment it happens): A fuller, bouncy 8-bit bubbly projectile shot with a retro arcade pop. For: firing a bubble, orb or playful projectile in a retro game or animation.
+- `retro-bubble-shot-short` 0.09 s, sync 0.004 s (meets the moment it happens): A super-short, snappy 8-bit bubble blip fired in under a tenth of a second. For: rapid-fire retro bubble shots and quick arcade taps.
+- `retro-creature-chirp` 0.20 s, sync 0.038 s (meets the moment it happens): A bright, high-pitched 8-bit creature squeak-chirp full of playful pixel charm. For: A cute pixel creature, slime or sidekick reacting or speaking.
+- `retro-death` 0.70 s, sync 0.000 s (meets the start of the action): A classic falling 8-bit game-over / character-defeat synth tumble. For: A game character losing a life, falling or getting knocked out.
+- `retro-droid-warble` 0.89 s, sync 0.002 s (meets the start of the action): A quirky, bubbly 8-bit sci-fi warble like a retro robot, gadget or alien transmission. For: A retro robot, droid or sci-fi gadget activating or chattering.
+- `retro-drop-long` 1.19 s, sync 0.000 s (meets the start of the action): A long descending 8-bit arcade fall whistle, like a bomb, crate or character plummeting from high up. For: An item, crate, anvil or character falling from a height in a game or cartoon.
+- `retro-drop-short` 0.69 s, sync 0.000 s (meets the start of the action): A brisk, classic 8-bit descending drop sweep for a quick fall or incoming projectile. For: A quick cartoon or arcade drop, falling box or incoming power-up.
+- `retro-jump` 0.23 s, sync 0.000 s (meets the start of the action): A crisp, classic 8-bit platformer jump sweeping cleanly upward in pitch. For: classic 8-bit platformer jumps, hops and bounces.
+- `retro-jump-legendary` 0.28 s, sync 0.000 s (meets the start of the action): An energetic, supercharged 8-bit platformer leap with extra upward punch and flair. For: A power jump, double-jump, spring pad or heroic platformer leap.
+- `retro-laser-shot` 0.11 s, sync 0.000 s (meets the moment it happens): A razor-sharp, classic 8-bit arcade laser pew lasting a tenth of a second. For: retro space-shooter lasers, blasters and arcade zaps.
+- `retro-ufo-fly-away` 1.48 s, sync 0.006 s (meets the start of the action): A cheesy, classic sci-fi flying-saucer warble accelerating upward and zooming off into space. For: A UFO, spaceship or cartoon character blasting off and flying away.
+- `retro-vampire-awake` 1.43 s, sync 0.007 s (meets the start of the action): A spooky, shimmering 8-bit gothic synth apparition cue, like a classic castle boss or vampire appearing. For: A retro villain, vampire, ghost or boss materialising on screen.

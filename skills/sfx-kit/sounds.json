@@ -1,7 +1,7 @@
 {
   "$schema": "./sounds.schema.json",
   "name": "SFX Kit",
-  "version": "1.2.0",
+  "version": "1.4.0",
   "description": "349 CC0 sound effects for videos, animations and interfaces, with the data an AI tool needs to choose, place and mix each one.",
   "homepage": "https://github.com/wyzowl/sfx-kit",
   "license": "CC0-1.0",
@@ -30,7 +30,7 @@
       "title": "Whooshes",
       "description": "Movement, sliding, flying and transitions",
       "folder": "sounds/whooshes",
-      "count": 9,
+      "count": 10,
       "dimensions": {
         "speed": [
           "fast",
@@ -40,16 +40,17 @@
         "intensity": [
           "soft",
           "medium",
-          "hard"
+          "hard",
+          "spin"
         ]
       }
     },
     {
       "id": "swishes-and-zips",
       "title": "Swishes and zips",
-      "description": "Quick, sharp movement: flicks, cuts, and things zipping in or out",
+      "description": "Quick, sharp movement: flicks, whip-swishes, air whiffs, multi-swishes, cuts, and things zipping in or out",
       "folder": "sounds/swishes-and-zips",
-      "count": 9,
+      "count": 17,
       "dimensions": {
         "kind": [
           "swish",
@@ -60,12 +61,30 @@
           "soft",
           "medium",
           "hard"
+        ],
+        "style": [
+          "quick",
+          "crisp",
+          "whip",
+          "whiff-light",
+          "whiff-deep",
+          "double",
+          "multiple",
+          "throw-whip"
         ]
       },
       "labels": {
         "swish": "Swish",
         "zip-in": "Zip in",
-        "zip-out": "Zip out"
+        "zip-out": "Zip out",
+        "quick": "Quick",
+        "crisp": "Crisp",
+        "whip": "Whip",
+        "whiff-light": "Whiff, light",
+        "whiff-deep": "Whiff, deep",
+        "double": "Double",
+        "multiple": "Multiple",
+        "throw-whip": "Throw whip"
       }
     },
     {
@@ -158,7 +177,7 @@
       "title": "Impacts",
       "description": "Objects landing, colliding and hitting",
       "folder": "sounds/impacts",
-      "count": 12,
+      "count": 13,
       "dimensions": {
         "weight": [
           "light",
@@ -169,7 +188,8 @@
         "surface": [
           "soft",
           "firm",
-          "hard"
+          "hard",
+          "punch"
         ]
       }
     },
@@ -415,7 +435,7 @@
       "title": "Mechanical",
       "description": "Locks, latches, switches, shutters and other mechanisms",
       "folder": "sounds/mechanical",
-      "count": 12,
+      "count": 13,
       "dimensions": {
         "mechanism": [
           "latch",
@@ -428,7 +448,13 @@
         "weight": [
           "light",
           "heavy"
+        ],
+        "style": [
+          "dslr"
         ]
+      },
+      "labels": {
+        "dslr": "DSLR"
       }
     },
     {
@@ -784,9 +810,9 @@
     {
       "id": "comedy-and-memes",
       "title": "Comedy and memes",
-      "description": "Joke stings, cartoon reactions, groans, laughs, censor bleeps, slaps and meme fail sounds",
+      "description": "Joke stings, cartoon reactions, groans, laughs, slide and wolf whistles, censor bleeps, slaps and meme fail sounds",
       "folder": "sounds/comedy-and-memes",
-      "count": 10,
+      "count": 12,
       "dimensions": {
         "item": [
           "ba-dum-tss",
@@ -798,7 +824,9 @@
           "whistle-up",
           "crowd-groan",
           "laugh",
-          "burp"
+          "burp",
+          "whistle-sad",
+          "wolf-whistle"
         ]
       },
       "labels": {
@@ -808,7 +836,9 @@
         "censor-beep": "Censor beep",
         "slap": "Slap",
         "monkey": "Monkey",
-        "whistle-up": "Slide whistle up"
+        "whistle-up": "Slide whistle up",
+        "whistle-sad": "Sad slide whistle",
+        "wolf-whistle": "Wolf whistle"
       }
     },
     {
@@ -839,9 +869,9 @@
     {
       "id": "cartoon-and-anime",
       "title": "Cartoon and anime",
-      "description": "Playful cartoon pops, jumps, swooshes, twangs, bites, magic chimes, licks, kisses and anime reaction cues",
+      "description": "Playful cartoon pops, jumps, swooshes, twangs, boings, whistles, punches, splats, bites, squeaks, magic chimes, licks, kisses and anime reaction cues",
       "folder": "sounds/cartoon-and-anime",
-      "count": 18,
+      "count": 38,
       "dimensions": {
         "item": [
           "anime-pitch-bend",
@@ -861,7 +891,51 @@
           "magic-spell",
           "lick-big",
           "lick-small",
-          "kiss"
+          "kiss",
+          "boing-harp",
+          "bubble-pop",
+          "bubbles-drown",
+          "celesta-gliss",
+          "crank",
+          "gulp",
+          "pop-distorted",
+          "pop-drip",
+          "popup-zip-1",
+          "popup-zip-2",
+          "punch",
+          "ricochet",
+          "smooch",
+          "splat",
+          "sprout",
+          "squeaky-toy",
+          "toy-button",
+          "whistle-dizzy",
+          "whistle-up-quick",
+          "whistle-up-slide"
+        ]
+      }
+    },
+    {
+      "id": "retro-and-arcade",
+      "title": "Retro and arcade",
+      "description": "8-bit and chiptune game jumps, lasers, bubble shots, drops, cute creatures, game-over fails and retro UFO cues",
+      "folder": "sounds/retro-and-arcade",
+      "count": 13,
+      "dimensions": {
+        "item": [
+          "bird-chirp",
+          "bubble-shot",
+          "bubble-shot-short",
+          "creature-chirp",
+          "death",
+          "droid-warble",
+          "drop-long",
+          "drop-short",
+          "jump",
+          "jump-legendary",
+          "laser-shot",
+          "ufo-fly-away",
+          "vampire-awake"
         ]
       }
     }
@@ -1570,6 +1644,251 @@
       "sha256": "9eadf61f7476f2ca0a6d6acd95a7be26a2ac57ed6c0ea7e76473051a926a2baa"
     },
     {
+      "id": "whoosh-throw-spin",
+      "name": "Whoosh, spinning throw",
+      "category": "whooshes",
+      "file": "sounds/whooshes/whoosh-throw-spin.wav",
+      "variant": {
+        "speed": "slow",
+        "intensity": "spin"
+      },
+      "description": "A rhythmic series of tumbling, spinning air whooshes, like a boomerang, blade or baton flying through the air.",
+      "use_for": [
+        "A spinning object, boomerang, hammer or card tumbling across the screen",
+        "Extended comic throws and airborne spinning props",
+        "Multi-turn graphic spins moving through space"
+      ],
+      "avoid_for": [
+        "Simple single straight slides (use whoosh-medium-medium)"
+      ],
+      "tags": [
+        "whoosh",
+        "throw",
+        "toss",
+        "spin",
+        "tumbling",
+        "boomerang",
+        "flying",
+        "air",
+        "action",
+        "movement"
+      ],
+      "duration": 1.575,
+      "channels": 1,
+      "sync": {
+        "at": 0.014,
+        "meets": "action-start",
+        "how": "Start on the frame the spinning object is thrown."
+      },
+      "timing": {
+        "audible_start": 0.014,
+        "onset": 0.026,
+        "peak": 0.039,
+        "body_end": 1.37,
+        "audible_end": 1.444
+      },
+      "span_seconds": 1.43,
+      "fits_seconds": [
+        1.14,
+        1.79
+      ],
+      "level": {
+        "lufs": -20.5,
+        "true_peak_dbtp": -7.5,
+        "tier": "medium"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.25
+        ],
+        "notes": "Adjust rate to match the spin cadence, or trim cleanly between whoosh pulses with a 30 ms fade out for a shorter flight."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "End the flight on impact-medium-hard or cartoon-splat when the object hits."
+        }
+      ],
+      "character": "rhythmic, spinning throw whoosh",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "709599__alexcoover__throw-woosh.wav (\"Throw Woosh\")",
+        "author": "AlexCoover",
+        "url": "https://freesound.org/people/AlexCoover/sounds/709599/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "8068e2ee448a745d2f355aa32fa121aa218080006078d9d1f642744d84090b33"
+    },
+    {
+      "id": "swish-crisp",
+      "name": "Swish, crisp",
+      "category": "swishes-and-zips",
+      "file": "sounds/swishes-and-zips/swish-crisp.wav",
+      "variant": {
+        "kind": "swish",
+        "style": "crisp"
+      },
+      "description": "A crisp, focused organic swish cutting cleanly through the air.",
+      "use_for": [
+        "Fast motion graphics, cards or arrows snapping across frame",
+        "Quick cuts, whip transitions and kinetic typography",
+        "A swing, flick or swipe of a physical prop"
+      ],
+      "avoid_for": [
+        "Slow, gentle glides (use a slow whoosh)"
+      ],
+      "tags": [
+        "swish",
+        "swoosh",
+        "whoosh",
+        "crisp",
+        "single",
+        "movement",
+        "air",
+        "quick",
+        "flick",
+        "cut",
+        "natural"
+      ],
+      "duration": 0.203,
+      "channels": 1,
+      "sync": {
+        "at": 0.047,
+        "meets": "move-peak",
+        "how": "Put the sync point where the move is fastest: the middle of an ease-in-out move."
+      },
+      "timing": {
+        "audible_start": 0.006,
+        "onset": 0.011,
+        "peak": 0.047,
+        "body_end": 0.106,
+        "audible_end": 0.165
+      },
+      "level": {
+        "lufs": -21.0,
+        "true_peak_dbtp": -12.4,
+        "tier": "medium"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Speed up for a tighter, brighter flick or slow down for a fuller sweep; for longer moves use a whoosh."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "Something flicked in and appearing: the swish, then a small pop as it lands."
+        },
+        {
+          "category": "impacts",
+          "how": "A fast swing landing: the swish on the move peak and a light impact on arrival."
+        }
+      ],
+      "character": "crisp, focused swish",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "393811__deleted_user_6479820__swish-single-4.wav (\"Swish Single 4\")",
+        "author": "deleted_user_6479820",
+        "url": "https://freesound.org/people/deleted_user_6479820/sounds/393811/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "803f303aa8b50b5b2639786446627b52eba1b8f4d50bb2cec99c4a8e5b296bf3"
+    },
+    {
+      "id": "swish-double",
+      "name": "Swish, double",
+      "category": "swishes-and-zips",
+      "file": "sounds/swishes-and-zips/swish-double.wav",
+      "variant": {
+        "kind": "swish",
+        "style": "double"
+      },
+      "description": "Two rapid back-and-forth swishes: a punchy primary flick followed by a lighter return swoosh.",
+      "use_for": [
+        "A quick back-and-forth gesture, double swipe or two-step reveal",
+        "Two cards or badges flicking in rapid succession",
+        "Fast weapon swings, head shakes or comic double-takes"
+      ],
+      "avoid_for": [
+        "Single isolated transitions (use swish-crisp or swish-quick)"
+      ],
+      "tags": [
+        "swish",
+        "swoosh",
+        "swosh",
+        "whoosh",
+        "multiple",
+        "double",
+        "rapid",
+        "back-and-forth",
+        "flick",
+        "movement",
+        "air"
+      ],
+      "duration": 0.56,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start on the first frame of the double-swish gesture; peaks hit at 0.063 s and 0.315 s."
+      },
+      "parts": [
+        {
+          "what": "first swish",
+          "at": 0.063
+        },
+        {
+          "what": "second return swish",
+          "at": 0.315
+        }
+      ],
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.024,
+        "peak": 0.063,
+        "body_end": 0.324,
+        "audible_end": 0.527
+      },
+      "span_seconds": 0.53,
+      "fits_seconds": [
+        0.42,
+        0.66
+      ],
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -11.1,
+        "tier": "medium"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.25
+        ],
+        "notes": "Change rate within 0.8–1.25x to match the cadence of the two moves; trim before 0.25 s with a 30 ms fade out to keep only the first swish."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "Two items flicking in: start the double swish with the gesture and place a soft pop after the second beat."
+        }
+      ],
+      "character": "quick, double swish",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "395418__deleted_user_6479820__multiple-swish.mp3 (\"Multiple Swish\")",
+        "author": "deleted_user_6479820",
+        "url": "https://freesound.org/people/deleted_user_6479820/sounds/395418/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "f4a755934fa0e9c3da5780da1c4471b415521d2ebf31ba2564a019910202875e"
+    },
+    {
       "id": "swish-hard",
       "name": "Swish, hard",
       "category": "swishes-and-zips",
@@ -1694,6 +2013,177 @@
       "sha256": "41a97a849f311cdb0da2de185386fc88e74db2df54d214bc8d9ff931b5e83c9c"
     },
     {
+      "id": "swish-multiple",
+      "name": "Swish, multiple",
+      "category": "swishes-and-zips",
+      "file": "sounds/swishes-and-zips/swish-multiple.wav",
+      "variant": {
+        "kind": "swish",
+        "style": "multiple"
+      },
+      "description": "A rapid flurry of four organic swishes cutting back and forth through the air.",
+      "use_for": [
+        "A rapid flurry of cards, icons or items flying across screen",
+        "Fast martial-arts, sword or stick swings and action combos",
+        "Energetic montage cuts, frantic waving or rapid list sweeps"
+      ],
+      "avoid_for": [
+        "Calm, minimalist edits or single transitions"
+      ],
+      "tags": [
+        "swish",
+        "swoosh",
+        "whoosh",
+        "multiple",
+        "flurry",
+        "rapid",
+        "combo",
+        "swings",
+        "action",
+        "movement",
+        "air"
+      ],
+      "duration": 0.932,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start on the first frame of the swish flurry; the four peaks land at 0.074 s, 0.340 s, 0.425 s and 0.785 s."
+      },
+      "parts": [
+        {
+          "what": "first swish",
+          "at": 0.074
+        },
+        {
+          "what": "second swish",
+          "at": 0.34
+        },
+        {
+          "what": "third swish",
+          "at": 0.425
+        },
+        {
+          "what": "fourth swish",
+          "at": 0.785
+        }
+      ],
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.013,
+        "peak": 0.074,
+        "body_end": 0.865,
+        "audible_end": 0.906
+      },
+      "span_seconds": 0.91,
+      "fits_seconds": [
+        0.73,
+        1.14
+      ],
+      "level": {
+        "lufs": -21.0,
+        "true_peak_dbtp": -12.5,
+        "tier": "medium"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.25
+        ],
+        "notes": "Adjust rate to match the flurry tempo, or trim cleanly in the quieter gaps around 0.25 s or 0.52 s with a 30 ms fade out for fewer swishes."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "An action combo finishing on a hit: the multiple swishes leading straight into an impact-medium-hard."
+        }
+      ],
+      "character": "energetic, rapid flurry",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "394100__deleted_user_6479820__multiple-swishes.mp3 (\"Multiple Swishes\")",
+        "author": "deleted_user_6479820",
+        "url": "https://freesound.org/people/deleted_user_6479820/sounds/394100/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "432a08df972d5f2aa5c5563f83c6c29682ff24086210c4327f72c18e82539cad"
+    },
+    {
+      "id": "swish-quick",
+      "name": "Swish, quick",
+      "category": "swishes-and-zips",
+      "file": "sounds/swishes-and-zips/swish-quick.wav",
+      "variant": {
+        "kind": "swish",
+        "style": "quick"
+      },
+      "description": "An ultra-quick, bright, snappy swish with a crisp high-mid edge.",
+      "use_for": [
+        "Ultra-fast UI flicks, cursor darts and snap cuts",
+        "Small labels, arrows or callouts zipping sharply across",
+        "Fast comic blinks, dodges or quick hand flicks"
+      ],
+      "avoid_for": [
+        "Heavy objects or slow camera moves (use a whoosh)"
+      ],
+      "tags": [
+        "swish",
+        "swash",
+        "swosh",
+        "whoosh",
+        "quick",
+        "fast",
+        "snappy",
+        "bright",
+        "flick",
+        "movement",
+        "air"
+      ],
+      "duration": 0.186,
+      "channels": 1,
+      "sync": {
+        "at": 0.034,
+        "meets": "move-peak",
+        "how": "Put the sync point where the move is fastest: the middle of an ease-in-out move."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.004,
+        "peak": 0.034,
+        "body_end": 0.101,
+        "audible_end": 0.161
+      },
+      "level": {
+        "lufs": -21.0,
+        "true_peak_dbtp": -12.6,
+        "tier": "medium"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Small rate changes tune the brightness and length; for a softer, lower-pitched flick use swish-whiff-light."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "Something flicked in and appearing: the swish, then a small pop as it lands."
+        }
+      ],
+      "character": "snappy, bright and quick",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "388004__deleted_user_6479820__quick-swish.mp3 (\"Quick Swish\")",
+        "author": "deleted_user_6479820",
+        "url": "https://freesound.org/people/deleted_user_6479820/sounds/388004/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "c16171161a132862e0652621a5bf97fa75668c3b8ac799f92da4e075d0917eff"
+    },
+    {
       "id": "swish-soft",
       "name": "Swish, soft",
       "category": "swishes-and-zips",
@@ -1754,6 +2244,302 @@
       ],
       "character": "soft, thin and quick",
       "sha256": "c18c581c43ac848b10c946e2a3c402b79370d99b057c2399b832d39f9d9236ab"
+    },
+    {
+      "id": "swish-throw-whip",
+      "name": "Swish, throw whip",
+      "category": "swishes-and-zips",
+      "file": "sounds/swishes-and-zips/swish-throw-whip.wav",
+      "variant": {
+        "kind": "swish",
+        "style": "throw-whip"
+      },
+      "description": "A snappy, airy arm-throw whip swish that peaks sharply and tapers cleanly.",
+      "use_for": [
+        "Throwing an object, tossing a card or whipping a graphic across frame",
+        "Fast arm swings, punch wind-ups and whip-pan cuts",
+        "Energetic slide-ins and quick exits"
+      ],
+      "avoid_for": [
+        "Slow gentle glides (use whoosh-slow-soft)"
+      ],
+      "tags": [
+        "swish",
+        "throw",
+        "whip",
+        "whoosh",
+        "arm",
+        "swing",
+        "toss",
+        "flick",
+        "action",
+        "movement",
+        "air"
+      ],
+      "duration": 0.304,
+      "channels": 1,
+      "sync": {
+        "at": 0.108,
+        "meets": "move-peak",
+        "how": "Put the sync point at the fastest point of the throw or whip move."
+      },
+      "timing": {
+        "audible_start": 0.027,
+        "onset": 0.096,
+        "peak": 0.108,
+        "body_end": 0.147,
+        "audible_end": 0.238
+      },
+      "level": {
+        "lufs": -20.5,
+        "true_peak_dbtp": -7.9,
+        "tier": "medium"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Speed up slightly for a lighter flick, or slow down for a heavier throw."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "Follow with impact-punch or impact-medium-hard when the thrown object lands."
+        }
+      ],
+      "character": "snappy, airy throw whip",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "346373__denao270__throwing-whip-effect.wav (\"Throwing / Whip Effect\")",
+        "author": "denao270",
+        "url": "https://freesound.org/people/denao270/sounds/346373/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "e7926d2da0d0c46cab0c68a5a464a7077a619400430a6bc792e74b4844915783"
+    },
+    {
+      "id": "swish-whiff-deep",
+      "name": "Whiff, deep",
+      "category": "swishes-and-zips",
+      "file": "sounds/swishes-and-zips/swish-whiff-deep.wav",
+      "variant": {
+        "kind": "swish",
+        "style": "whiff-deep"
+      },
+      "description": "A deeper, fuller air whiff with warm low-mid body, like a heavy swing missing its target.",
+      "use_for": [
+        "A heavy punch, swing or strike missing through thin air",
+        "Bold, weightier icons or panels flicked past",
+        "Cartoon or game dodge and whiff moments"
+      ],
+      "avoid_for": [
+        "Thin, high-pitched sparkle moves (use swish-quick)"
+      ],
+      "tags": [
+        "swish",
+        "whiff",
+        "whip",
+        "whoosh",
+        "deep",
+        "swing",
+        "miss",
+        "dodge",
+        "air",
+        "movement",
+        "cartoon"
+      ],
+      "duration": 0.23,
+      "channels": 1,
+      "sync": {
+        "at": 0.078,
+        "meets": "move-peak",
+        "how": "Put the sync point at the fastest point of the swing or pass."
+      },
+      "timing": {
+        "audible_start": 0.003,
+        "onset": 0.023,
+        "peak": 0.078,
+        "body_end": 0.164,
+        "audible_end": 0.205
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -8.9,
+        "tier": "medium"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Slow down slightly for an even heavier swing, or speed up to tighten into a quick dodge whiff."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "A comic swing-and-miss: swish-whiff-deep on the swing, followed by a subtle reaction cue."
+        }
+      ],
+      "character": "deep, airy whiff",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "353048__deleted_user_6479820__g_whiff_3.mp3 (\"G Whiff 3\")",
+        "author": "deleted_user_6479820",
+        "url": "https://freesound.org/people/deleted_user_6479820/sounds/353048/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "81f4f74dc84dd2c3a9ac19a4f633f9ca7fbfdcc0db9198e5699d46df5ddb981c"
+    },
+    {
+      "id": "swish-whiff-light",
+      "name": "Whiff, light",
+      "category": "swishes-and-zips",
+      "file": "sounds/swishes-and-zips/swish-whiff-light.wav",
+      "variant": {
+        "kind": "swish",
+        "style": "whiff-light"
+      },
+      "description": "A light, compact puff of air: a quick, soft whiff past the ear.",
+      "use_for": [
+        "Subtle hand waves, light dodges or a small swing missing",
+        "Small text, stickers or icons whisked past gently",
+        "Understated transitions under voiceover"
+      ],
+      "avoid_for": [
+        "Big, dramatic whip transitions (use swish-whip or swish-hard)"
+      ],
+      "tags": [
+        "swish",
+        "swoosh",
+        "whiff",
+        "whip",
+        "whoosh",
+        "light",
+        "soft",
+        "subtle",
+        "air",
+        "miss",
+        "movement"
+      ],
+      "duration": 0.204,
+      "channels": 1,
+      "sync": {
+        "at": 0.044,
+        "meets": "move-peak",
+        "how": "Put the sync point where the move is fastest: the middle of an ease-in-out move."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.009,
+        "peak": 0.044,
+        "body_end": 0.081,
+        "audible_end": 0.175
+      },
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -10.1,
+        "tier": "soft"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Speed up slightly for an even lighter flick, or use swish-whiff-deep for more weight."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "Light element whisked into view: swish-whiff-light into a soft pop."
+        }
+      ],
+      "character": "light, airy whiff",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "353046__deleted_user_6479820__g_whiff_2.mp3 (\"G Whiff 2\")",
+        "author": "deleted_user_6479820",
+        "url": "https://freesound.org/people/deleted_user_6479820/sounds/353046/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "03cd85101c892800d1afadf75af7a8605ab6294a7cb10cb12792003e3e57d70c"
+    },
+    {
+      "id": "swish-whip",
+      "name": "Swish, whip",
+      "category": "swishes-and-zips",
+      "file": "sounds/swishes-and-zips/swish-whip.wav",
+      "variant": {
+        "kind": "swish",
+        "style": "whip"
+      },
+      "description": "A punchy, resonant single whip-swish with full mid-range air cutting cleanly across.",
+      "use_for": [
+        "Bold whip-pan cuts, fast swings and energetic element entrances",
+        "Stick, whip or weapon swings in animation and action edits",
+        "High-energy reel transitions and graphic wipes"
+      ],
+      "avoid_for": [
+        "Quiet, calm corporate explainers (use swish-soft or swish-whiff-light)"
+      ],
+      "tags": [
+        "swish",
+        "swoosh",
+        "swosh",
+        "whoosh",
+        "swing",
+        "whip",
+        "punchy",
+        "action",
+        "transition",
+        "movement",
+        "air"
+      ],
+      "duration": 0.226,
+      "channels": 1,
+      "sync": {
+        "at": 0.045,
+        "meets": "move-peak",
+        "how": "Put the sync point where the move is fastest: the middle of an ease-in-out move."
+      },
+      "timing": {
+        "audible_start": 0.004,
+        "onset": 0.027,
+        "peak": 0.045,
+        "body_end": 0.109,
+        "audible_end": 0.19
+      },
+      "level": {
+        "lufs": -20.0,
+        "true_peak_dbtp": -10.7,
+        "tier": "hard"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Speed up slightly for a sharper whip crack feel, or slow down for a heavier swing."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "A bold whip-in that slams into place: swish-whip on the move peak and impact-medium-hard on arrival."
+        }
+      ],
+      "character": "punchy, swinging whip",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "393814__deleted_user_6479820__swish-single-1.mp3 (\"Swish Single 1\")",
+        "author": "deleted_user_6479820",
+        "url": "https://freesound.org/people/deleted_user_6479820/sounds/393814/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "4ed6dbc3e12e764797fa213fd3da99a234a806cd78a7917cac5297dbb8311edb"
     },
     {
       "id": "zip-in-hard",
@@ -5141,6 +5927,80 @@
       ],
       "character": "deep, muffled",
       "sha256": "88fa4920ffef8f6295df929e9f0d671fafdfb6f9d5a7f82840b755adf9fb7d7f"
+    },
+    {
+      "id": "impact-punch",
+      "name": "Impact, punch",
+      "category": "impacts",
+      "file": "sounds/impacts/impact-punch.wav",
+      "variant": {
+        "weight": "heavy",
+        "surface": "punch"
+      },
+      "description": "A crisp, weighty action punch impact: sharp slap-crack on top with a solid low thud underneath.",
+      "use_for": [
+        "Action punches, melee hits and combat strikes in games or edits",
+        "Hard kinetic text slams and aggressive cut accents",
+        "High-energy sports or fight highlights"
+      ],
+      "avoid_for": [
+        "Gentle UI landings (use impact-light-firm)",
+        "Goofy slapstick (use cartoon-punch)"
+      ],
+      "tags": [
+        "impact",
+        "punch",
+        "hit",
+        "attack",
+        "fight",
+        "strike",
+        "slam",
+        "action",
+        "heavy",
+        "hard"
+      ],
+      "duration": 0.31,
+      "channels": 1,
+      "sync": {
+        "at": 0.101,
+        "meets": "instant",
+        "how": "Put the sync point on the exact frame the punch or slam connects."
+      },
+      "timing": {
+        "audible_start": 0.046,
+        "onset": 0.084,
+        "peak": 0.101,
+        "body_end": 0.225,
+        "audible_end": 0.292
+      },
+      "level": {
+        "lufs": -19.5,
+        "true_peak_dbtp": -6.5,
+        "tier": "heavy"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.88,
+          1.15
+        ],
+        "notes": "Slow down slightly for a heavier knockout blow, or pair with swish-whip on the swing."
+      },
+      "pairs_with": [
+        {
+          "category": "swishes-and-zips",
+          "how": "Lead into impact-punch with swish-throw-whip or swish-whip on the strike motion."
+        }
+      ],
+      "character": "crisp, weighty action punch",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "464502__elynch0901__attack-punch-2.wav (\"Attack - Punch 2\")",
+        "author": "elynch0901",
+        "url": "https://freesound.org/people/elynch0901/sounds/464502/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "3a8992fb643c63e05dd78d10c2546a1a598b9324a5a7ca62e042efd9bbd5e313"
     },
     {
       "id": "cinematic-drum-big",
@@ -13595,6 +14455,99 @@
       ],
       "character": "light, clicks",
       "sha256": "f29795c9e691320214b33fb0be1952a840569548dab3e43b6d7ebd41d7b599b3"
+    },
+    {
+      "id": "mechanical-shutter-dslr",
+      "name": "Shutter, DSLR camera",
+      "category": "mechanical",
+      "file": "sounds/mechanical/mechanical-shutter-dslr.wav",
+      "variant": {
+        "mechanism": "shutter",
+        "style": "dslr"
+      },
+      "description": "A real Canon DSLR camera taking a photo: a crisp mirror flip and shutter click followed by a mechanical release.",
+      "use_for": [
+        "A real photo, DSLR snapshot or freeze-frame being captured",
+        "Camera viewfinder scenes, photo-dump transitions and Polaroid reveals",
+        "Screenshots and photography moments needing authentic mechanical detail"
+      ],
+      "avoid_for": [
+        "Tiny, subtle UI clicks (use mechanical-shutter-light)"
+      ],
+      "tags": [
+        "mechanical",
+        "shutter",
+        "camera",
+        "photo",
+        "dslr",
+        "canon",
+        "release",
+        "snapshot",
+        "screenshot",
+        "click",
+        "physical",
+        "natural"
+      ],
+      "duration": 0.387,
+      "channels": 1,
+      "sync": {
+        "at": 0.016,
+        "meets": "instant",
+        "how": "Sync point on the flash or the frame freezing."
+      },
+      "parts": [
+        {
+          "what": "shutter press and mirror flip",
+          "at": 0.016
+        },
+        {
+          "what": "shutter curtain",
+          "at": 0.09
+        },
+        {
+          "what": "mirror return and release",
+          "at": 0.265
+        }
+      ],
+      "timing": {
+        "audible_start": 0.008,
+        "onset": 0.011,
+        "peak": 0.016,
+        "body_end": 0.289,
+        "audible_end": 0.337
+      },
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -7.2,
+        "tier": "heavy"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.12
+        ],
+        "notes": "Faster sounds like a lighter compact SLR, slower like a heavier medium-format body; trim before 0.24 s with a 20 ms fade out for a single-click shutter."
+      },
+      "pairs_with": [
+        {
+          "category": "shimmers",
+          "how": "A bright photo flash reveal: the shutter at its sync point with shimmer-short-soft at −6 dB."
+        },
+        {
+          "category": "foley",
+          "how": "A printed photo or polaroid sliding in: the shutter on the freeze-frame, then foley-card-slide."
+        }
+      ],
+      "character": "crisp, mechanical DSLR",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "537314__ristooooo1__camera-take-photo.wav (\"Camera Take Photo\")",
+        "author": "ristooooo1",
+        "url": "https://freesound.org/people/ristooooo1/sounds/537314/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "338046de9c7f2ca4494b7eb834adcc5987e2671461c1eee923c7c1177a0b7644"
     },
     {
       "id": "mechanical-shutter-heavy",
@@ -24714,6 +25667,83 @@
       "sha256": "31e01d43643fdeef29fc871f23a0fbc27fc7abedb5057164740805c14046e7d0"
     },
     {
+      "id": "comedy-whistle-sad",
+      "name": "Sad slide whistle down",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-whistle-sad.wav",
+      "variant": {
+        "item": "whistle-sad"
+      },
+      "description": "A classic downward cartoon slide whistle drooping slowly in pitch: a deflated, sad fail.",
+      "use_for": [
+        "Comedic fails, shrinking confidence, sinking charts or deflating moments",
+        "Something dropping, sagging or losing energy on screen",
+        "Lighter cartoon alternative to comedy-sad-trombone"
+      ],
+      "avoid_for": [
+        "Serious tragedy or subtle corporate errors"
+      ],
+      "tags": [
+        "comedy",
+        "meme",
+        "whistle",
+        "slide-whistle",
+        "sad",
+        "down",
+        "fail",
+        "lose",
+        "deflate",
+        "cartoon"
+      ],
+      "duration": 0.863,
+      "channels": 1,
+      "sync": {
+        "at": 0.021,
+        "meets": "action-start",
+        "how": "Start on the frame the fail, droop or downward slide begins."
+      },
+      "timing": {
+        "audible_start": 0.021,
+        "onset": 0.032,
+        "peak": 0.083,
+        "body_end": 0.71,
+        "audible_end": 0.839
+      },
+      "span_seconds": 0.818,
+      "fits_seconds": [
+        0.68,
+        0.96
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -16.8,
+        "tier": "whistle-sad"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Slow down slightly for a more pathetic droop, or speed up for a quicker drop."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "End with cartoon-splat or impact-light-soft when something hits the floor."
+        }
+      ],
+      "character": "droopy, sad falling whistle",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "84327__splashdust__sadwhisle-wav.wav (\"sadWhisle.wav\")",
+        "author": "Splashdust",
+        "url": "https://freesound.org/people/Splashdust/sounds/84327/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "4cdec1dedcc21ea3da9474235f395ce1b8b39f3d616c5b6f0ec6e8fa10602fc4"
+    },
+    {
       "id": "comedy-whistle-up",
       "name": "Slide whistle up",
       "category": "comedy-and-memes",
@@ -24872,6 +25902,78 @@
         "license": "CC0-1.0"
       },
       "sha256": "26f3f960d456d52b2a818ea2a7d563e4eb8107d24291a5575ecd8332f8cb5428"
+    },
+    {
+      "id": "comedy-wolf-whistle",
+      "name": "Wolf whistle",
+      "category": "comedy-and-memes",
+      "file": "sounds/comedy-and-memes/comedy-wolf-whistle.wav",
+      "variant": {
+        "item": "wolf-whistle"
+      },
+      "description": "The iconic two-part comedic wolf whistle: a quick rising note followed by a sweeping up-and-down 'whee-wheew!'.",
+      "use_for": [
+        "Playful 'looking sharp!' reveals, glow-ups, sleek car or outfit showcases",
+        "Classic cartoon impressed reaction beats and cheeky meme edits",
+        "Exaggerated admiration gags"
+      ],
+      "avoid_for": [
+        "On top of speech: distinct human whistling clashes with dialogue",
+        "Formal corporate videos"
+      ],
+      "tags": [
+        "comedy",
+        "meme",
+        "whistle",
+        "wolf-whistle",
+        "catcall",
+        "impressed",
+        "glow-up",
+        "cartoon",
+        "reaction"
+      ],
+      "duration": 1.016,
+      "channels": 1,
+      "sync": {
+        "at": 0.185,
+        "meets": "instant",
+        "how": "Start on the frame the impressive reveal or cheeky reaction hits."
+      },
+      "timing": {
+        "audible_start": 0.107,
+        "onset": 0.185,
+        "peak": 0.21,
+        "body_end": 0.91,
+        "audible_end": 0.93
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -18.2,
+        "tier": "wolf-whistle"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.92,
+          1.1
+        ],
+        "notes": "Keep rate close to 1.0 so the natural human whistle stays convincing."
+      },
+      "pairs_with": [
+        {
+          "category": "shimmers",
+          "how": "Pair with shimmer-short-bright on a cheeky sparkle/glow-up reveal."
+        }
+      ],
+      "character": "cheeky, classic wolf whistle",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "320150__owlstorm__wolf-whistle.wav (\"Wolf Whistle\")",
+        "author": "OwlStorm",
+        "url": "https://freesound.org/people/OwlStorm/sounds/320150/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "f364f427aea64ae818d8bd76b016d3d42035e19424e7e773d8279ec285c1f77f"
     },
     {
       "id": "dark-alien-signal",
@@ -25594,6 +26696,78 @@
       "sha256": "682d9af7d3b3d91b5e8a6af44cd46e7f491b78b76fd0d36f4c39f89aa2d175f2"
     },
     {
+      "id": "cartoon-boing-harp",
+      "name": "Cartoon jaw harp boing",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-boing-harp.wav",
+      "variant": {
+        "item": "boing-harp"
+      },
+      "description": "A rich, twangy real jaw harp boing with classic cartoon coil-spring wobble and long resonance.",
+      "use_for": [
+        "A character or object springing, bouncing or wobbling in classic cartoon style",
+        "Elastic pop-ups, bouncy logos and rubbery comedic reactions",
+        "Silly head-bonks or coiled spring releases"
+      ],
+      "avoid_for": [
+        "Sleek corporate explainers (use move-spring or pop-medium-in)"
+      ],
+      "tags": [
+        "cartoon",
+        "boing",
+        "spring",
+        "jaw-harp",
+        "twang",
+        "bounce",
+        "comedy",
+        "wobble",
+        "funny",
+        "elastic"
+      ],
+      "duration": 1.122,
+      "channels": 1,
+      "sync": {
+        "at": 0.035,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the spring releases or the object bounces."
+      },
+      "timing": {
+        "audible_start": 0.008,
+        "onset": 0.011,
+        "peak": 0.035,
+        "body_end": 0.465,
+        "audible_end": 0.843
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -15.0,
+        "tier": "boing-harp"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Speed up for a smaller, tighter spring or slow down for a heavier, deeper twang."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Follow with cartoon-sprout or cartoon-poink for stacked comic bounces."
+        }
+      ],
+      "character": "twangy, classic cartoon boing",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "518645__c_v__jews-harp-boing-wav.wav (\"jews_harp_boing.wav\")",
+        "author": "C-V",
+        "url": "https://freesound.org/people/C-V/sounds/518645/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "53c21ae82644d4942ac7111f581ea165856c2980578e780d1a90a41468c2218f"
+    },
+    {
       "id": "cartoon-bounce-jump",
       "name": "Cute bounce jump",
       "category": "cartoon-and-anime",
@@ -25669,6 +26843,155 @@
         "license": "CC0-1.0"
       },
       "sha256": "342e3678d6e74a1ed06f99c390b94b39043189a5f27acf168547fcfb6a0f2c67"
+    },
+    {
+      "id": "cartoon-bubble-pop",
+      "name": "Cartoon bubble pop",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-bubble-pop.wav",
+      "variant": {
+        "item": "bubble-pop"
+      },
+      "description": "A round, hollow cartoon water bubble blooping up and popping cleanly.",
+      "use_for": [
+        "A single cartoon bubble rising or popping",
+        "Speech bubbles, thought bubbles and cute icons popping onto screen",
+        "Underwater animation accents and light liquid gags"
+      ],
+      "avoid_for": [
+        "Serious UI clicks (use pop-small-in)"
+      ],
+      "tags": [
+        "cartoon",
+        "bubble",
+        "pop",
+        "bloop",
+        "water",
+        "underwater",
+        "cute",
+        "comic",
+        "icon"
+      ],
+      "duration": 0.421,
+      "channels": 1,
+      "sync": {
+        "at": 0.082,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the bubble pops or appears."
+      },
+      "timing": {
+        "audible_start": 0.009,
+        "onset": 0.025,
+        "peak": 0.082,
+        "body_end": 0.399,
+        "audible_end": 0.417
+      },
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -12.8,
+        "tier": "bubble-pop"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.3
+        ],
+        "notes": "Shift rate freely across 0.8–1.3x to create bubbles of different sizes."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Combine with cartoon-bubbles-sink or cartoon-pop-drip for playful water sequences."
+        }
+      ],
+      "character": "hollow, bubbly bloop",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "96125__bmaczero__bubbles-single2-wav.wav (\"Bubbles_Single2.wav\")",
+        "author": "BMacZero",
+        "url": "https://freesound.org/people/BMacZero/sounds/96125/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "6c09e3d6b1781d6bd29aa4be948b8d7eb582d09612826fc2633499746f39e043"
+    },
+    {
+      "id": "cartoon-bubbles-drown",
+      "name": "Cartoon bubbles drowning, long",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-bubbles-drown.wav",
+      "variant": {
+        "item": "bubbles-drown"
+      },
+      "description": "An extended three-second cascade of comical cartoon bubbles and glugs sinking steadily underwater.",
+      "use_for": [
+        "A cartoon character sinking slowly underwater or comically drowning",
+        "Extended underwater bubbling gags, potion cauldrons or sinking boats",
+        "Long playful liquid fail sequences"
+      ],
+      "avoid_for": [
+        "On top of speech: continuous bubbling competes with dialogue",
+        "Short underwater blips (use cartoon-bubbles-sink)"
+      ],
+      "tags": [
+        "cartoon",
+        "bubbles",
+        "drowning",
+        "underwater",
+        "sink",
+        "glug",
+        "water",
+        "comedy",
+        "game",
+        "long"
+      ],
+      "duration": 3.307,
+      "channels": 1,
+      "sync": {
+        "at": 0.001,
+        "meets": "action-start",
+        "how": "Start on the frame the character or object submerges."
+      },
+      "timing": {
+        "audible_start": 0.001,
+        "onset": 0.013,
+        "peak": 0.138,
+        "body_end": 3.165,
+        "audible_end": 3.292
+      },
+      "span_seconds": 3.291,
+      "fits_seconds": [
+        2.74,
+        3.87
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -17.6,
+        "tier": "bubbles-drown"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Trim early with a 40 ms fade out to fit a shorter sinking animation, or use cartoon-bubbles-sink for a 0.77 s version."
+      },
+      "pairs_with": [
+        {
+          "category": "everyday-props",
+          "how": "Start with props-splash as the character hits the water, then cartoon-bubbles-drown."
+        }
+      ],
+      "character": "long, comical bubbling cascade",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "702804__lilmati__cartoon-drowning-03-wav.wav (\"Cartoon, Drowning 03.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/702804/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "5bd336d44fc3031cbd99108e681acffc981b1d113871f9d0084dd8358e20b5cb"
     },
     {
       "id": "cartoon-bubbles-sink",
@@ -25748,6 +27071,83 @@
       "sha256": "b88949d1fa21e117b2c45a4ca083c4378fbc6ae6da952b8e4dc536bc4599f48a"
     },
     {
+      "id": "cartoon-celesta-gliss",
+      "name": "Cartoon celesta glissando",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-celesta-gliss.wav",
+      "variant": {
+        "item": "celesta-gliss"
+      },
+      "description": "A sparkling, dreamy upward celesta glissando cascading through bright bell-like notes.",
+      "use_for": [
+        "A magical idea, fairytale reveal, daydream transition or sparkle moment",
+        "Classic cartoon twinkling eyes, wish granted or transformation cues",
+        "Whimsical title card entrances"
+      ],
+      "avoid_for": [
+        "On top of speech: bright cascading chimes draw focus away from voiceover"
+      ],
+      "tags": [
+        "cartoon",
+        "celesta",
+        "glissando",
+        "bell",
+        "chime",
+        "magic",
+        "sparkle",
+        "dream",
+        "fairytale",
+        "twinkle"
+      ],
+      "duration": 1.438,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start on the frame the magical glissando or sparkle begins."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.253,
+        "body_end": 1.084,
+        "audible_end": 1.33
+      },
+      "span_seconds": 1.33,
+      "fits_seconds": [
+        1.33,
+        1.33
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -19.4,
+        "tier": "celesta-gliss"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          1,
+          1
+        ],
+        "notes": "Tuned acoustic celesta run: keep rate at 1.0 so the pitch stays natural."
+      },
+      "pairs_with": [
+        {
+          "category": "shimmers",
+          "how": "Layer with shimmer-short-sparkle at the top of the glissando for extra fairy-dust glitter."
+        }
+      ],
+      "character": "sparkling, fairytale celesta run",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "823181__happypizzabread__glissando-celesta.wav (\"glissando_celesta\")",
+        "author": "HappyPizzaBread",
+        "url": "https://freesound.org/people/HappyPizzaBread/sounds/823181/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "40c4893b9431fa9cd6567584beef91e6870c62037a2b56f8132516f014ce901e"
+    },
+    {
       "id": "cartoon-cork-pop",
       "name": "Vintage cork pop",
       "category": "cartoon-and-anime",
@@ -25820,6 +27220,77 @@
       "sha256": "82341f6f9356b480d5ececa81ff57f40a868dd87235736bd87fdf44f9d0db671"
     },
     {
+      "id": "cartoon-crank",
+      "name": "Cartoon crank / snap",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-crank.wav",
+      "variant": {
+        "item": "crank"
+      },
+      "description": "A short, snappy cartoon jaw-snap or mechanical crank click with crisp wooden bite.",
+      "use_for": [
+        "A cartoon crocodile snap, quick chomp or mechanical wind-up notch",
+        "Snappy puppet movements, clacking gears or jack-in-the-box turns",
+        "Crisp comic mechanical beats"
+      ],
+      "avoid_for": [
+        "Soft UI taps (use click-tap-soft)"
+      ],
+      "tags": [
+        "cartoon",
+        "crank",
+        "snap",
+        "bite",
+        "crocodile",
+        "click",
+        "wood",
+        "mechanism",
+        "short"
+      ],
+      "duration": 0.162,
+      "channels": 1,
+      "sync": {
+        "at": 0.041,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the crank clicks or jaws snap."
+      },
+      "timing": {
+        "audible_start": 0.006,
+        "onset": 0.011,
+        "peak": 0.041,
+        "body_end": 0.132,
+        "audible_end": 0.153
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -6.1,
+        "tier": "crank"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Repeat at even intervals (slightly varying rate) to build a cartoon wind-up crank."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Repeat 3–4 cranks, then launch cartoon-toaster-rise or cartoon-boing-harp."
+        }
+      ],
+      "character": "crisp, snappy crank click",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "195139__misato__crank-wav.wav (\"Crank.wav\")",
+        "author": "misato",
+        "url": "https://freesound.org/people/misato/sounds/195139/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "a0bc99e2135f7e0d6135e97e87fb162ed54b641d782de024b0964470ca49aa19"
+    },
+    {
       "id": "cartoon-fwump",
       "name": "Cartoon suction fwump",
       "category": "cartoon-and-anime",
@@ -25890,6 +27361,78 @@
         "license": "CC0-1.0"
       },
       "sha256": "95c0b1cf465f022e7de3445ac43c3eb266be32178582d313ea41d55646e21992"
+    },
+    {
+      "id": "cartoon-gulp",
+      "name": "Cartoon gulp",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-gulp.wav",
+      "variant": {
+        "item": "gulp"
+      },
+      "description": "A classic, exaggerated cartoon nervous swallow: a clear, comedic 'gulp!' with throat resonance.",
+      "use_for": [
+        "A character nervously swallowing in fear, dread or awkward silence",
+        "Cartoon eating or drinking a big bite in one swallow",
+        "Comedic 'uh-oh' reaction beats before trouble hits"
+      ],
+      "avoid_for": [
+        "Subtle realistic drinking foley"
+      ],
+      "tags": [
+        "cartoon",
+        "gulp",
+        "swallow",
+        "nervous",
+        "scared",
+        "uh-oh",
+        "reaction",
+        "comedy",
+        "eat",
+        "drink"
+      ],
+      "duration": 1.111,
+      "channels": 1,
+      "sync": {
+        "at": 0.658,
+        "meets": "instant",
+        "how": "Put the sync point on the main throat swallow motion."
+      },
+      "timing": {
+        "audible_start": 0.019,
+        "onset": 0.036,
+        "peak": 0.658,
+        "body_end": 0.993,
+        "audible_end": 1.042
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -15.9,
+        "tier": "gulp"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.88,
+          1.15
+        ],
+        "notes": "Keep rate changes small so the vocal swallow character stays natural."
+      },
+      "pairs_with": [
+        {
+          "category": "comedy-and-memes",
+          "how": "Follow with comedy-whomp-whomp or anime-ear-twitch for classic reaction timing."
+        }
+      ],
+      "character": "nervous, comedic gulp",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "450624__breviceps__cartoon-gulp.wav (\"Cartoon - Gulp!\")",
+        "author": "Breviceps",
+        "url": "https://freesound.org/people/Breviceps/sounds/450624/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "299ce44cd9c9180981ddb6c570c75f40ca9ec99a491d43ce7dbbd899b65aef56"
     },
     {
       "id": "cartoon-jump",
@@ -26448,6 +27991,450 @@
       "sha256": "c7f211cc2e0ad2f5a98838b034fd36beb3e1e2c35852d8a1d804a5165ca3e50c"
     },
     {
+      "id": "cartoon-pop-distorted",
+      "name": "Cartoon pop, punchy",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-pop-distorted.wav",
+      "variant": {
+        "item": "pop-distorted"
+      },
+      "description": "A loud, bold, slightly overdriven mouth-pop with extra punch and comedic attitude.",
+      "use_for": [
+        "Meme-style bold pop-ins, sticker slams and chaotic cartoon reveals",
+        "Exaggerated cheek-pops or cork-like comic bursts",
+        "High-energy YouTube / Shorts visual gags"
+      ],
+      "avoid_for": [
+        "Clean corporate UI pops (use pop-small-in or pop-medium-in)"
+      ],
+      "tags": [
+        "cartoon",
+        "pop",
+        "distorted",
+        "punchy",
+        "meme",
+        "mouth",
+        "lips",
+        "comedy",
+        "bold",
+        "burst"
+      ],
+      "duration": 0.16,
+      "channels": 1,
+      "sync": {
+        "at": 0.009,
+        "meets": "instant",
+        "how": "Put the sync point on the exact frame the object pops in."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.002,
+        "peak": 0.009,
+        "body_end": 0.057,
+        "audible_end": 0.127
+      },
+      "level": {
+        "lufs": -21.0,
+        "true_peak_dbtp": -14.5,
+        "tier": "pop-distorted"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Speed up for a sharper, higher meme pop or slow down for a thicker splat-pop."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Pair with cartoon-sprout or cartoon-poink for rapid multi-item meme pop-ins."
+        }
+      ],
+      "character": "bold, punchy meme pop",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "245646__unfa__cartoon-pop-distorted.flac (\"Cartoon Pop (Distorted)\")",
+        "author": "unfa",
+        "url": "https://freesound.org/people/unfa/sounds/245646/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "827cb566b78d180adea42462082e77928edf99dd5f4a12212b5bcf06e0ecd236"
+    },
+    {
+      "id": "cartoon-pop-drip",
+      "name": "Cartoon pop / drip",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-pop-drip.wav",
+      "variant": {
+        "item": "pop-drip"
+      },
+      "description": "A tiny, cute, glassy cartoon lip-pop that doubles cleanly as a playful water droplet.",
+      "use_for": [
+        "Cute icons, notifications, stickers or tiny cartoon bubbles popping in",
+        "Playful faucet drips, sweat drops or cute anime blink/poke cues",
+        "Lighthearted checklist ticks"
+      ],
+      "avoid_for": [
+        "Heavy impacts or big screen reveals"
+      ],
+      "tags": [
+        "cartoon",
+        "pop",
+        "drip",
+        "droplet",
+        "water",
+        "bubble",
+        "cute",
+        "poke",
+        "tiny",
+        "clean"
+      ],
+      "duration": 0.142,
+      "channels": 1,
+      "sync": {
+        "at": 0.029,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the icon pops or the drop hits."
+      },
+      "timing": {
+        "audible_start": 0.015,
+        "onset": 0.022,
+        "peak": 0.029,
+        "body_end": 0.098,
+        "audible_end": 0.116
+      },
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -12.1,
+        "tier": "pop-drip"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.3
+        ],
+        "notes": "Vary rate subtly across a sequence of bubbles or droplets."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Sequence with cartoon-bubble-pop for cute liquid animations."
+        }
+      ],
+      "character": "tiny, cute glassy pop",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "221091__alaskarobotics__cartoon-pop-or-drip.wav (\"cartoon pop or drip\")",
+        "author": "AlaskaRobotics",
+        "url": "https://freesound.org/people/AlaskaRobotics/sounds/221091/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "af5a5581c2648980ae8110b4f9f187a3faab28e8daedb36a6dbb7c93c69fb0f4"
+    },
+    {
+      "id": "cartoon-popup-zip-1",
+      "name": "Cartoon pop-up zip 1",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-popup-zip-1.wav",
+      "variant": {
+        "item": "popup-zip-1"
+      },
+      "description": "A cute, chirpy cartoon whistle-zip popping playfully upward into view.",
+      "use_for": [
+        "A cute cartoon icon, character or sticker zipping playfully up into frame",
+        "Whimsical animation entrances and playful pop-up titles",
+        "Lighthearted comedy reveal beats"
+      ],
+      "avoid_for": [
+        "Serious corporate presentations"
+      ],
+      "tags": [
+        "cartoon",
+        "popup",
+        "appear",
+        "zip",
+        "whistle",
+        "cute",
+        "playful",
+        "pop",
+        "comedy"
+      ],
+      "duration": 0.457,
+      "channels": 1,
+      "sync": {
+        "at": 0.01,
+        "meets": "action-start",
+        "how": "Start on the frame the cartoon element zips up into view."
+      },
+      "timing": {
+        "audible_start": 0.01,
+        "onset": 0.015,
+        "peak": 0.213,
+        "body_end": 0.375,
+        "audible_end": 0.423
+      },
+      "span_seconds": 0.413,
+      "fits_seconds": [
+        0.34,
+        0.49
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -14.7,
+        "tier": "popup-zip-1"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "See cartoon-popup-zip-2 for a slightly longer, bouncier alternate variation."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "Finish with pop-small-in on the element settling."
+        }
+      ],
+      "character": "cute, chirpy pop-up zip",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "19284__martian__cartoon-poppyup-appearances-0001-aiff.aiff (\"cartoon poppyup appearances -0001.aiff\")",
+        "author": "martian",
+        "url": "https://freesound.org/people/martian/sounds/19284/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "1ec4a1ebbfb136f5871a475acae7ab80eb5afb0e01ae9c66a3d4b2fd5b548586"
+    },
+    {
+      "id": "cartoon-popup-zip-2",
+      "name": "Cartoon pop-up zip 2",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-popup-zip-2.wav",
+      "variant": {
+        "item": "popup-zip-2"
+      },
+      "description": "A slightly longer, bouncy variation of a cute cartoon whistle-zip popping playfully onto screen.",
+      "use_for": [
+        "A cartoon character, eye-pop or prop springing playfully into frame",
+        "Playful character entrances and whimsical animation beats",
+        "Alternate variation alongside cartoon-popup-zip-1"
+      ],
+      "avoid_for": [
+        "Minimalist corporate graphics or serious drama"
+      ],
+      "tags": [
+        "cartoon",
+        "popup",
+        "appear",
+        "zip",
+        "whistle",
+        "cute",
+        "playful",
+        "bouncy",
+        "pop"
+      ],
+      "duration": 0.616,
+      "channels": 1,
+      "sync": {
+        "at": 0.009,
+        "meets": "action-start",
+        "how": "Start on the frame the pop-up motion begins."
+      },
+      "timing": {
+        "audible_start": 0.009,
+        "onset": 0.011,
+        "peak": 0.023,
+        "body_end": 0.57,
+        "audible_end": 0.593
+      },
+      "span_seconds": 0.584,
+      "fits_seconds": [
+        0.49,
+        0.69
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -14.2,
+        "tier": "popup-zip-2"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Alternate with cartoon-popup-zip-1 so repeated pop-up gags stay varied."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Alternate with cartoon-popup-zip-1 so repeated pop-up gags stay fresh."
+        }
+      ],
+      "character": "lively, bouncy pop-up zip",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "19285__martian__cartoon-poppyup-appearances-0002-aiff.aiff (\"cartoon poppyup appearances -0002.aiff\")",
+        "author": "martian",
+        "url": "https://freesound.org/people/martian/sounds/19285/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "ad2b0085592928b561b7c70c59c66c11513a4213af48a262b90d0e60f921ca0b"
+    },
+    {
+      "id": "cartoon-punch",
+      "name": "Cartoon punch",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-punch.wav",
+      "variant": {
+        "item": "punch"
+      },
+      "description": "An exaggerated, theatrical slapstick cartoon punch with a snappy whip-crack and punchy follow-through.",
+      "use_for": [
+        "Slapstick cartoon fights, comic knockouts and meme punchlines",
+        "Exaggerated animated hits, bonks and POW-style graphics",
+        "Playful action beats in YouTube and gaming edits"
+      ],
+      "avoid_for": [
+        "Realistic cinematic fight scenes (use impact-punch)"
+      ],
+      "tags": [
+        "cartoon",
+        "punch",
+        "hit",
+        "slapstick",
+        "fight",
+        "comic",
+        "knockout",
+        "action",
+        "meme",
+        "impact"
+      ],
+      "duration": 0.454,
+      "channels": 1,
+      "sync": {
+        "at": 0.149,
+        "meets": "instant",
+        "how": "Put the sync point on the exact frame the punch connects."
+      },
+      "timing": {
+        "audible_start": 0.01,
+        "onset": 0.028,
+        "peak": 0.149,
+        "body_end": 0.306,
+        "audible_end": 0.417
+      },
+      "level": {
+        "lufs": -20.0,
+        "true_peak_dbtp": -9.2,
+        "tier": "punch"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.88,
+          1.15
+        ],
+        "notes": "Play slightly slower for a heavier giant punch, or pair with swish-whip just before impact."
+      },
+      "pairs_with": [
+        {
+          "category": "swishes-and-zips",
+          "how": "Put swish-whip on the wind-up swing right before cartoon-punch lands."
+        },
+        {
+          "category": "cartoon-and-anime",
+          "how": "Follow with cartoon-whistle-dizzy if the character gets dazed."
+        }
+      ],
+      "character": "slapstick, theatrical punch",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "563356__nicholasdaryl__cartoonpunch-wav.wav (\"CartoonPunch.wav\")",
+        "author": "nicholasdaryl",
+        "url": "https://freesound.org/people/nicholasdaryl/sounds/563356/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "fe198f279160ad422bb74161d6a6cfc2ac4786180e4cbf2cfda445d9f4e30937"
+    },
+    {
+      "id": "cartoon-ricochet",
+      "name": "Cartoon ricochet",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-ricochet.wav",
+      "variant": {
+        "item": "ricochet"
+      },
+      "description": "A sharp, twangy metallic bullet ricochet whining away across pitch, classic Western and cartoon style.",
+      "use_for": [
+        "Bullets, arrows, coins or objects bouncing wildly off metal or stone",
+        "Comic deflections, rejections or something flying off in another direction",
+        "Classic Western or cartoon action gags"
+      ],
+      "avoid_for": [
+        "Soft UI bounces (use move-bounce)"
+      ],
+      "tags": [
+        "cartoon",
+        "ricochet",
+        "bullet",
+        "ping",
+        "deflect",
+        "bounce",
+        "metal",
+        "western",
+        "action",
+        "whine"
+      ],
+      "duration": 0.473,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Put the sync point on the exact frame the object strikes and deflects."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.008,
+        "body_end": 0.13,
+        "audible_end": 0.394
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -16.5,
+        "tier": "ricochet"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Rate shifts change the whine pitch nicely for multiple ricochets in a row."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "Layer with impact-light-hard on the strike frame for extra metallic bite."
+        }
+      ],
+      "character": "twangy, metallic ricochet whine",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "392975__morganpurkis__ricochet-2-wav.wav (\"Ricochet 2.wav\")",
+        "author": "morganpurkis",
+        "url": "https://freesound.org/people/morganpurkis/sounds/392975/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "340255456c5b8acea16bef98549da5707fa47a9d980411dd8897a81f94c11e5c"
+    },
+    {
       "id": "cartoon-ruler-twang",
       "name": "Plastic ruler twang",
       "category": "cartoon-and-anime",
@@ -26678,6 +28665,296 @@
       "sha256": "ab33400e27f7761b6d915429d5dca2a8a6937299bd1be1ef5553865c333bd0fc"
     },
     {
+      "id": "cartoon-smooch",
+      "name": "Cartoon smooch",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-smooch.wav",
+      "variant": {
+        "item": "smooch"
+      },
+      "description": "A single big, exaggerated, wet suction-pop cartoon smooch.",
+      "use_for": [
+        "A single big cartoon kiss, blowing a kiss or lipstick-stamp reveal",
+        "Playful affectionate meme edits and chef's-kiss gags",
+        "Comedic suction-cup or plunger-pull beats"
+      ],
+      "avoid_for": [
+        "Multiple rapid cheek pecks (use cartoon-kiss)"
+      ],
+      "tags": [
+        "cartoon",
+        "smooch",
+        "kiss",
+        "lips",
+        "suction",
+        "pop",
+        "affection",
+        "comedy",
+        "meme",
+        "funny"
+      ],
+      "duration": 0.451,
+      "channels": 1,
+      "sync": {
+        "at": 0.294,
+        "meets": "instant",
+        "how": "Put the sync point on the exact frame the kiss pops off."
+      },
+      "timing": {
+        "audible_start": 0.005,
+        "onset": 0.007,
+        "peak": 0.294,
+        "body_end": 0.371,
+        "audible_end": 0.409
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -15.3,
+        "tier": "smooch"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.88,
+          1.15
+        ],
+        "notes": "Shorter single-kiss alternative to the multi-peck cartoon-kiss."
+      },
+      "pairs_with": [
+        {
+          "category": "shimmers",
+          "how": "Pair with shimmer-short-sparkle when floating hearts appear."
+        }
+      ],
+      "character": "big, juicy suction smooch",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "444493__breviceps__cartoon-smooch.wav (\"Cartoon Smooch\")",
+        "author": "Breviceps",
+        "url": "https://freesound.org/people/Breviceps/sounds/444493/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "b2b4e0ac0a911fc6d7f559a216c82f7dd8a8599b501b6eb321b42f562fc532bc"
+    },
+    {
+      "id": "cartoon-splat",
+      "name": "Cartoon splat",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-splat.wav",
+      "variant": {
+        "item": "splat"
+      },
+      "description": "A wet, squishy, comical cartoon splat like slime, mud, paint or a pie hitting a surface.",
+      "use_for": [
+        "Slime, mud, ketchup, paint or a pie splattering onto a screen or character",
+        "Comedic messy falls, squished bugs or gooey game impacts",
+        "Gross-out or slapstick meme transitions"
+      ],
+      "avoid_for": [
+        "Clean dry landings (use impact-medium-firm)"
+      ],
+      "tags": [
+        "cartoon",
+        "splat",
+        "slime",
+        "squish",
+        "mud",
+        "paint",
+        "pie",
+        "goo",
+        "wet",
+        "comedy",
+        "impact"
+      ],
+      "duration": 0.529,
+      "channels": 1,
+      "sync": {
+        "at": 0.102,
+        "meets": "instant",
+        "how": "Put the sync point on the exact frame the messy object hits and splatters."
+      },
+      "timing": {
+        "audible_start": 0.005,
+        "onset": 0.007,
+        "peak": 0.102,
+        "body_end": 0.485,
+        "audible_end": 0.521
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -10.1,
+        "tier": "splat"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Slow down for heavier mud or speed up for a smaller paint/slime splash."
+      },
+      "pairs_with": [
+        {
+          "category": "retro-and-arcade",
+          "how": "Follow retro-drop-short or retro-drop-long with cartoon-splat at landing."
+        }
+      ],
+      "character": "wet, squishy comic splat",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "445117__breviceps__cartoon-splat.wav (\"Cartoon Splat\")",
+        "author": "Breviceps",
+        "url": "https://freesound.org/people/Breviceps/sounds/445117/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "54dcf58f6759f05172202b6aaa61d2eb6be28305d3bc9a8bb1b747712069e959"
+    },
+    {
+      "id": "cartoon-sprout",
+      "name": "Cartoon comical sprout",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-sprout.wav",
+      "variant": {
+        "item": "sprout"
+      },
+      "description": "A snappy, cheerful upward cartoon sprout-pop, like a plant, bump or exclamation springing out.",
+      "use_for": [
+        "A flower, sprout, cartoon lump or speech icon springing suddenly into view",
+        "Fast bouncy pop-ups and cheerful micro-reveals",
+        "Playful game collectibles appearing"
+      ],
+      "avoid_for": [
+        "Slow organic growth (use transform-grow)"
+      ],
+      "tags": [
+        "cartoon",
+        "sprout",
+        "pop",
+        "grow",
+        "boing",
+        "spring",
+        "comical",
+        "fast",
+        "funny",
+        "cute"
+      ],
+      "duration": 0.174,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the object springs out."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.043,
+        "body_end": 0.157,
+        "audible_end": 0.159
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -20.4,
+        "tier": "sprout"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Vary rate slightly when several sprouts or icons spring up one after another."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Stack with cartoon-pop-drip for lively garden or sticker animations."
+        }
+      ],
+      "character": "snappy, cheerful sprout-pop",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "364692__jofae__comical-sprout.mp3 (\"Comical Sprout\")",
+        "author": "Jofae",
+        "url": "https://freesound.org/people/Jofae/sounds/364692/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "678a7be6cad801171ac19e788ccbe456aa4b49b8f2853d903295f754697acd5f"
+    },
+    {
+      "id": "cartoon-squeaky-toy",
+      "name": "Cartoon squeaky toy",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-squeaky-toy.wav",
+      "variant": {
+        "item": "squeaky-toy"
+      },
+      "description": "A classic rubber dog-toy / clown-nose squeak with a crisp double squeeze-and-release chirp.",
+      "use_for": [
+        "Clown noses, rubber chickens, dog toys or squishy characters being poked",
+        "Cute harmless comic bonks instead of a painful hit",
+        "Silly meme reactions and playful poke gags"
+      ],
+      "avoid_for": [
+        "Serious edits or subtle UI buttons"
+      ],
+      "tags": [
+        "cartoon",
+        "squeak",
+        "squeaky",
+        "toy",
+        "rubber",
+        "clown",
+        "dog",
+        "honk",
+        "cute",
+        "comedy",
+        "meme"
+      ],
+      "duration": 0.446,
+      "channels": 1,
+      "sync": {
+        "at": 0.013,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the toy is squeezed or poked."
+      },
+      "timing": {
+        "audible_start": 0.001,
+        "onset": 0.013,
+        "peak": 0.066,
+        "body_end": 0.403,
+        "audible_end": 0.441
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -20.8,
+        "tier": "squeaky-toy"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Speed up for a tinier plush squeak or slow down for a rubber chicken honk."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Use instead of cartoon-punch for a harmless, adorable comic bonk."
+        }
+      ],
+      "character": "classic, rubbery toy squeak",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "468443__breviceps__squeaky-toy-1.wav (\"Squeaky Toy #1\")",
+        "author": "Breviceps",
+        "url": "https://freesound.org/people/Breviceps/sounds/468443/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "8570d93db701a822b7b4dbbcdfb20e28e1c44a4c26c77ab572afbc977ec6927a"
+    },
+    {
       "id": "cartoon-toaster-rise",
       "name": "Cartoon toaster rise",
       "category": "cartoon-and-anime",
@@ -26753,6 +29030,1286 @@
         "license": "CC0-1.0"
       },
       "sha256": "2f89643768c36b2953ff527c111c7ac5d4faccf90ad2b0827ec584f9522ab53a"
+    },
+    {
+      "id": "cartoon-toy-button",
+      "name": "Cartoon toy button",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-toy-button.wav",
+      "variant": {
+        "item": "toy-button"
+      },
+      "description": "A bouncy, playful cartoon toy button boing-press with a cute rubbery spring rebound.",
+      "use_for": [
+        "A colourful cartoon button, toy switch or kids-game control being pressed",
+        "Bouncy playful UI interactions and fun quiz selections",
+        "Cute game hops or bouncy pop-ups"
+      ],
+      "avoid_for": [
+        "Sleek corporate apps (use click-button-medium)"
+      ],
+      "tags": [
+        "cartoon",
+        "toy",
+        "button",
+        "press",
+        "boing",
+        "bouncy",
+        "playful",
+        "game",
+        "cute",
+        "ui"
+      ],
+      "duration": 0.244,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the button is pressed."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.016,
+        "body_end": 0.165,
+        "audible_end": 0.205
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -15.0,
+        "tier": "toy-button"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Trim after 0.35 s with a 30 ms fade out if you want a tighter single bounce."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "Pair with pop-medium-in when the button triggers a colourful card."
+        }
+      ],
+      "character": "bouncy, playful toy press",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "191590__leszek_szary__toy-button.wav (\"toy button\")",
+        "author": "Leszek_Szary",
+        "url": "https://freesound.org/people/Leszek_Szary/sounds/191590/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "0b7880551073972112ffd69d33ce952cb9befd219fbfd797f543a73cceb33c68"
+    },
+    {
+      "id": "cartoon-whistle-dizzy",
+      "name": "Cartoon dizzy slide whistle",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-whistle-dizzy.wav",
+      "variant": {
+        "item": "whistle-dizzy"
+      },
+      "description": "A classic wobbling up-and-down cartoon slide whistle for a dizzy spin or crazy double-take.",
+      "use_for": [
+        "A cartoon character getting dizzy, seeing stars or doing a wild double-take",
+        "Wobbly, confused or chaotic comedic moments",
+        "Spinning eyes, head shakes and goofy slip-ups"
+      ],
+      "avoid_for": [
+        "On top of speech: its expressive sliding pitch competes with dialogue"
+      ],
+      "tags": [
+        "cartoon",
+        "whistle",
+        "slide-whistle",
+        "dizzy",
+        "crazy",
+        "wobble",
+        "double-take",
+        "comedy",
+        "funny"
+      ],
+      "duration": 0.855,
+      "channels": 1,
+      "sync": {
+        "at": 0.006,
+        "meets": "action-start",
+        "how": "Start on the frame the dizzy spin or double-take begins."
+      },
+      "timing": {
+        "audible_start": 0.006,
+        "onset": 0.038,
+        "peak": 0.599,
+        "body_end": 0.744,
+        "audible_end": 0.814
+      },
+      "span_seconds": 0.808,
+      "fits_seconds": [
+        0.67,
+        0.95
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -19.4,
+        "tier": "whistle-dizzy"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Speed up slightly for a more frantic double-take."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Place right after cartoon-punch when the character wobbles dizzily."
+        }
+      ],
+      "character": "wobbly, classic dizzy whistle",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "403002__martian__classic-dizzy-take-slide-whistle-wav.wav (\"classic dizzy take slide whistle.wav\")",
+        "author": "martian",
+        "url": "https://freesound.org/people/martian/sounds/403002/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "faa9e61136a618516d876d4f757e6c26137818eeb4f99fa628f32c5029afaed8"
+    },
+    {
+      "id": "cartoon-whistle-up-quick",
+      "name": "Cartoon slide whistle up, quick",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-whistle-up-quick.wav",
+      "variant": {
+        "item": "whistle-up-quick"
+      },
+      "description": "A brisk, crisp acoustic slide whistle zipping smoothly upward in under half a second.",
+      "use_for": [
+        "Quick upward cartoon pops, eyebrow raises or sudden launches",
+        "Snappy object ascents, flying hats or surprise appearances",
+        "Faster organic alternative to cartoon-whistle-up-slide"
+      ],
+      "avoid_for": [
+        "Long, slow upward glides (use cartoon-whistle-up-slide)"
+      ],
+      "tags": [
+        "cartoon",
+        "whistle",
+        "slide-whistle",
+        "up",
+        "rise",
+        "quick",
+        "zip",
+        "comedy",
+        "foley"
+      ],
+      "duration": 0.473,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start on the frame the upward move begins."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.034,
+        "peak": 0.378,
+        "body_end": 0.434,
+        "audible_end": 0.464
+      },
+      "span_seconds": 0.464,
+      "fits_seconds": [
+        0.37,
+        0.55
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -17.7,
+        "tier": "whistle-up-quick"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Use cartoon-whistle-up-slide for a fuller, longer one-second upward glide."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "Cap the top of the whistle with pop-small-in as the element locks into place."
+        }
+      ],
+      "character": "brisk, rising slide whistle",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "441600__danielajq__3-2-sol-wav.wav (\"3.2-sol.wav\")",
+        "author": "Danielajq",
+        "url": "https://freesound.org/people/Danielajq/sounds/441600/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "c2ea9a73aca4aeb3247fb1467d6ef1b500c78ccb16a4b9276678cd56c9f72a9d"
+    },
+    {
+      "id": "cartoon-whistle-up-slide",
+      "name": "Cartoon swanee whistle up",
+      "category": "cartoon-and-anime",
+      "file": "sounds/cartoon-and-anime/cartoon-whistle-up-slide.wav",
+      "variant": {
+        "item": "whistle-up-slide"
+      },
+      "description": "A full, expressive acoustic swanee slide whistle gliding cleanly upward across a full second.",
+      "use_for": [
+        "A character floating, stretching, growing tall or rising into the air",
+        "Comedic dramatic reveals, charts shooting upward or playful anticipation",
+        "Classic vintage cartoon upward motion"
+      ],
+      "avoid_for": [
+        "Quick sub-half-second flicks (use cartoon-whistle-up-quick or comedy-whistle-up)"
+      ],
+      "tags": [
+        "cartoon",
+        "whistle",
+        "swanee",
+        "slide-whistle",
+        "up",
+        "rise",
+        "glide",
+        "comedy",
+        "vintage"
+      ],
+      "duration": 1.2,
+      "channels": 1,
+      "sync": {
+        "at": 0.015,
+        "meets": "action-start",
+        "how": "Start on the frame the upward rise begins."
+      },
+      "timing": {
+        "audible_start": 0.015,
+        "onset": 0.072,
+        "peak": 1.074,
+        "body_end": 1.153,
+        "audible_end": 1.186
+      },
+      "span_seconds": 1.171,
+      "fits_seconds": [
+        0.94,
+        1.46
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -18.3,
+        "tier": "whistle-up-slide"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.25
+        ],
+        "notes": "Scale rate to match the exact duration of a rising animation."
+      },
+      "pairs_with": [
+        {
+          "category": "shimmers",
+          "how": "Land the top of the glide on tone-ding-high or shimmer-short-bright."
+        }
+      ],
+      "character": "smooth, vintage rising whistle",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "497092__v0idation__fx-swanee-whistle-up-wav.wav (\"FX swanee whistle up.wav\")",
+        "author": "v0idation",
+        "url": "https://freesound.org/people/v0idation/sounds/497092/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "0ab9063c21c61d619ee828471980cbc99b240f7d95e65199fbce3e6a584a3ee1"
+    },
+    {
+      "id": "retro-bird-chirp",
+      "name": "Retro bird chirp",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-bird-chirp.wav",
+      "variant": {
+        "item": "bird-chirp"
+      },
+      "description": "A tiny, bright 8-bit chiptune bird chirp that darts quickly upward.",
+      "use_for": [
+        "A cute pixel bird, pet or mascot appearing or chirping",
+        "Playful retro UI callouts, tiny alerts and friendly game prompts",
+        "Quick pixelated 'hey!' or attention cues"
+      ],
+      "avoid_for": [
+        "Realistic nature scenes or serious corporate edits"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "arcade",
+        "game",
+        "bird",
+        "chirp",
+        "cute",
+        "pixel",
+        "alert"
+      ],
+      "duration": 0.137,
+      "channels": 1,
+      "sync": {
+        "at": 0.038,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the character chirps or pops in."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.001,
+        "peak": 0.038,
+        "body_end": 0.084,
+        "audible_end": 0.108
+      },
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -16.9,
+        "tier": "bird-chirp"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Pitch up for a tinier chick or down for a deeper retro blip."
+      },
+      "pairs_with": [
+        {
+          "category": "retro-and-arcade",
+          "how": "Follow with retro-jump or retro-creature-chirp for playful pixel dialogue."
+        }
+      ],
+      "character": "cute, tiny 8-bit chirp",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "455198__lilmati__retro-bird-03-wav.wav (\"Retro, Bird 03.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/455198/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "f80ce6dc0a25b3e75e5a5e32865c1750dbc6a9fcc109917944ffac4d4f283b2e"
+    },
+    {
+      "id": "retro-bubble-shot",
+      "name": "Retro bubble shot",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-bubble-shot.wav",
+      "variant": {
+        "item": "bubble-shot"
+      },
+      "description": "A fuller, bouncy 8-bit bubbly projectile shot with a retro arcade pop.",
+      "use_for": [
+        "Firing a bubble, orb or playful projectile in a retro game or animation",
+        "Bouncy arcade UI buttons and energetic pop-ins",
+        "Cute sci-fi or cartoon blaster shots"
+      ],
+      "avoid_for": [
+        "Realistic gunfire or calm minimalist UI"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "arcade",
+        "bubble",
+        "shot",
+        "shoot",
+        "projectile",
+        "game",
+        "pop"
+      ],
+      "duration": 0.153,
+      "channels": 1,
+      "sync": {
+        "at": 0.005,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the shot fires."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.005,
+        "peak": 0.067,
+        "body_end": 0.09,
+        "audible_end": 0.113
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -15.8,
+        "tier": "bubble-shot"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Use retro-bubble-shot-short for faster rapid-fire bursts."
+      },
+      "pairs_with": [
+        {
+          "category": "pops",
+          "how": "Pair with pop-small-in when the bubble lands or bursts."
+        }
+      ],
+      "character": "bouncy, 8-bit bubble shot",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "703887__lilmati__retro-bubble-shot-02-wav.wav (\"Retro, Bubble Shot 02.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/703887/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "79f0ef3c0285ce2be6f4259850b98297392caeccbbf861f19f95e96ddd861093"
+    },
+    {
+      "id": "retro-bubble-shot-short",
+      "name": "Retro bubble shot, short",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-bubble-shot-short.wav",
+      "variant": {
+        "item": "bubble-shot-short"
+      },
+      "description": "A super-short, snappy 8-bit bubble blip fired in under a tenth of a second.",
+      "use_for": [
+        "Rapid-fire retro bubble shots and quick arcade taps",
+        "Tiny pixel projectiles, pellets or menu blips",
+        "Fast cartoon pops in sequence"
+      ],
+      "avoid_for": [
+        "Heavy weapon blasts or slow transitions"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "arcade",
+        "bubble",
+        "shot",
+        "short",
+        "blip",
+        "rapid",
+        "game"
+      ],
+      "duration": 0.093,
+      "channels": 1,
+      "sync": {
+        "at": 0.004,
+        "meets": "instant",
+        "how": "Put the sync point on the frame the projectile leaves or the button is pressed."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.004,
+        "peak": 0.068,
+        "body_end": 0.078,
+        "audible_end": 0.086
+      },
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -13.7,
+        "tier": "bubble-shot-short"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Great repeated in rapid bursts with tiny rate offsets (±5%) for variety."
+      },
+      "pairs_with": [
+        {
+          "category": "retro-and-arcade",
+          "how": "Alternate with retro-bubble-shot for varied rapid fire."
+        }
+      ],
+      "character": "snappy, tiny bubble blip",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "458906__lilmati__retro-bubble-shot-01-wav.wav (\"Retro, Bubble Shot 01.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/458906/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "d91d96670e15740a2cee6cd966becfe6484c9623decf062c2785fa02f2817e26"
+    },
+    {
+      "id": "retro-creature-chirp",
+      "name": "Retro cute creature chirp",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-creature-chirp.wav",
+      "variant": {
+        "item": "creature-chirp"
+      },
+      "description": "A bright, high-pitched 8-bit creature squeak-chirp full of playful pixel charm.",
+      "use_for": [
+        "A cute pixel creature, slime or sidekick reacting or speaking",
+        "Playful game dialogue blips and retro pet interactions",
+        "Quirky cute notifications in gaming edits"
+      ],
+      "avoid_for": [
+        "Serious narration or realistic wildlife scenes"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "creature",
+        "cute",
+        "chirp",
+        "beep",
+        "mascot",
+        "game",
+        "cartoon"
+      ],
+      "duration": 0.204,
+      "channels": 1,
+      "sync": {
+        "at": 0.038,
+        "meets": "instant",
+        "how": "Start on the frame the creature reacts or speaks."
+      },
+      "timing": {
+        "audible_start": 0.004,
+        "onset": 0.038,
+        "peak": 0.119,
+        "body_end": 0.128,
+        "audible_end": 0.18
+      },
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -11.5,
+        "tier": "creature-chirp"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Slight rate shifts let you build short 8-bit creature vocal lines."
+      },
+      "pairs_with": [
+        {
+          "category": "cartoon-and-anime",
+          "how": "Pair with anime-ear-twitch for cute mascot reactions."
+        }
+      ],
+      "character": "bright, cute 8-bit squeak",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "658270__lilmati__retro-spare-or-eat-cute-creature-wav.wav (\"Retro, Spare Or Eat Cute Creature.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/658270/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "26c96fa5054777c3324e50e301935143761944660d06a34cf2743dbf8821dcad"
+    },
+    {
+      "id": "retro-death",
+      "name": "Retro death / fail",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-death.wav",
+      "variant": {
+        "item": "death"
+      },
+      "description": "A classic falling 8-bit game-over / character-defeat synth tumble.",
+      "use_for": [
+        "A game character losing a life, falling or getting knocked out",
+        "Retro fail moments, blunder edits and comedic defeats",
+        "Pixel game-over cards and error animations"
+      ],
+      "avoid_for": [
+        "Subtle form validation errors (use notification-error-soft)"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "arcade",
+        "death",
+        "game-over",
+        "fail",
+        "lose",
+        "fall",
+        "down"
+      ],
+      "duration": 0.697,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start on the frame the character is hit or the fail moment begins."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.007,
+        "body_end": 0.676,
+        "audible_end": 0.681
+      },
+      "span_seconds": 0.681,
+      "fits_seconds": [
+        0.59,
+        0.8
+      ],
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -21.9,
+        "tier": "death"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.15
+        ],
+        "notes": "Keep rate changes modest so the descending retro synth tone stays recognisable."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "Place impact-punch or cartoon-punch on the hit just before retro-death."
+        }
+      ],
+      "character": "classic, falling 8-bit fail",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "495541__lilmati__retro-death.wav (\"Retro, Death\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/495541/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "006d72aeb4af811386e4c69f0776ca131190d4ea2226c4f38a414f5929023ae7"
+    },
+    {
+      "id": "retro-droid-warble",
+      "name": "Retro droid warble",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-droid-warble.wav",
+      "variant": {
+        "item": "droid-warble"
+      },
+      "description": "A quirky, bubbly 8-bit sci-fi warble like a retro robot, gadget or alien transmission.",
+      "use_for": [
+        "A retro robot, droid or sci-fi gadget activating or chattering",
+        "Quirky alien appearances, teleportation or weird space moments",
+        "Playful tech glitches in gaming or cartoon videos"
+      ],
+      "avoid_for": [
+        "Sleek modern SaaS UI (use digital-scan-subtle)"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "droid",
+        "robot",
+        "alien",
+        "sci-fi",
+        "gadget",
+        "warble",
+        "space"
+      ],
+      "duration": 0.888,
+      "channels": 1,
+      "sync": {
+        "at": 0.002,
+        "meets": "action-start",
+        "how": "Start on the frame the droid speaks or the sci-fi gadget activates."
+      },
+      "timing": {
+        "audible_start": 0.002,
+        "onset": 0.027,
+        "peak": 0.368,
+        "body_end": 0.376,
+        "audible_end": 0.827
+      },
+      "span_seconds": 0.825,
+      "fits_seconds": [
+        0.69,
+        0.97
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -14.1,
+        "tier": "droid-warble"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Adjust rate slightly to make the droid sound smaller/higher or bigger/deeper."
+      },
+      "pairs_with": [
+        {
+          "category": "digital",
+          "how": "Layer quietly behind digital-blip-clear for retro-futuristic terminals."
+        }
+      ],
+      "character": "quirky, bubbly retro sci-fi",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "658267__lilmati__retro-out-of-this-world-wav.wav (\"Retro, Out Of This World.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/658267/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "085a232ab5a8936001442dd38d71c9d0c01caedaa78f06918de57b6cce74319d"
+    },
+    {
+      "id": "retro-drop-long",
+      "name": "Retro drop, long",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-drop-long.wav",
+      "variant": {
+        "item": "drop-long"
+      },
+      "description": "A long descending 8-bit arcade fall whistle, like a bomb, crate or character plummeting from high up.",
+      "use_for": [
+        "An item, crate, anvil or character falling from a height in a game or cartoon",
+        "A dramatic downward drop leading into a crash or splat",
+        "Long descending graphic animations in retro style"
+      ],
+      "avoid_for": [
+        "Short quick drops (use retro-drop-short)"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "arcade",
+        "drop",
+        "fall",
+        "bomb",
+        "crate",
+        "descending",
+        "cartoon"
+      ],
+      "duration": 1.191,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start on the frame the object starts falling; pair its end with an impact."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.152,
+        "body_end": 1.092,
+        "audible_end": 1.179
+      },
+      "span_seconds": 1.179,
+      "fits_seconds": [
+        0.94,
+        1.47
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -24.2,
+        "tier": "drop-long"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.25
+        ],
+        "notes": "Scale rate within 0.8–1.25x to match the fall duration, or trim the start with a 15 ms fade in."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "Land the fall on impact-heavy-hard or cartoon-splat as the drop finishes."
+        }
+      ],
+      "character": "long, falling 8-bit whistle",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "415990__lilmati__retro-drop-02-wav.wav (\"Retro, Drop 02.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/415990/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "e6aa8ba768843c892808e9da647d5d05b0c3e49e3c6af229b10bdddc94a4954f"
+    },
+    {
+      "id": "retro-drop-short",
+      "name": "Retro drop, short",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-drop-short.wav",
+      "variant": {
+        "item": "drop-short"
+      },
+      "description": "A brisk, classic 8-bit descending drop sweep for a quick fall or incoming projectile.",
+      "use_for": [
+        "A quick cartoon or arcade drop, falling box or incoming power-up",
+        "Fast downward graphic slides with retro flair",
+        "Short character slips or pit falls"
+      ],
+      "avoid_for": [
+        "Slow, sustained falls (use retro-drop-long)"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "arcade",
+        "drop",
+        "fall",
+        "short",
+        "bomb",
+        "descending",
+        "game"
+      ],
+      "duration": 0.692,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start on the frame the object begins dropping."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.152,
+        "body_end": 0.64,
+        "audible_end": 0.684
+      },
+      "span_seconds": 0.684,
+      "fits_seconds": [
+        0.55,
+        0.85
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -24.2,
+        "tier": "drop-short"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.8,
+          1.25
+        ],
+        "notes": "Adjust rate to match the drop duration; pair with a landing impact at the end."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "Place impact-medium-firm right as the drop lands."
+        }
+      ],
+      "character": "brisk, falling 8-bit drop",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "415991__lilmati__retro-drop-01-wav.wav (\"Retro, Drop 01.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/415991/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "92e8aad43f115bb7249398a47ac52211329195032bd135dbe5c7b1354963ff6e"
+    },
+    {
+      "id": "retro-jump",
+      "name": "Retro jump",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-jump.wav",
+      "variant": {
+        "item": "jump"
+      },
+      "description": "A crisp, classic 8-bit platformer jump sweeping cleanly upward in pitch.",
+      "use_for": [
+        "Classic 8-bit platformer jumps, hops and bounces",
+        "Playful icons or text popping upward in gaming edits",
+        "Retro arcade button launches"
+      ],
+      "avoid_for": [
+        "Realistic footstep jumps or formal corporate explainers"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "arcade",
+        "jump",
+        "hop",
+        "bounce",
+        "platformer",
+        "game",
+        "up"
+      ],
+      "duration": 0.234,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start on the exact frame the jump leaves the ground."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.019,
+        "body_end": 0.221,
+        "audible_end": 0.23
+      },
+      "span_seconds": 0.23,
+      "fits_seconds": [
+        0.19,
+        0.27
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -20.2,
+        "tier": "jump"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Use retro-jump-legendary for a bigger, higher-energy double-jump or power leap."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "Pair with impact-light-firm when the character lands."
+        }
+      ],
+      "character": "crisp, classic 8-bit hop",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "458258__lilmati__retro-jump-01-wav.wav (\"Retro Jump 01.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/458258/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "74d29cb6e4e62782cf605790a8c1fe8a7dfaf9ddc1b9691d15349a5ecd5d738f"
+    },
+    {
+      "id": "retro-jump-legendary",
+      "name": "Retro jump, legendary",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-jump-legendary.wav",
+      "variant": {
+        "item": "jump-legendary"
+      },
+      "description": "An energetic, supercharged 8-bit platformer leap with extra upward punch and flair.",
+      "use_for": [
+        "A power jump, double-jump, spring pad or heroic platformer leap",
+        "Energetic level-start launches and celebratory gaming pop-ups",
+        "Exaggerated comic hops in retro style"
+      ],
+      "avoid_for": [
+        "Subtle small hops (use retro-jump)"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "arcade",
+        "jump",
+        "leap",
+        "power",
+        "legendary",
+        "bounce",
+        "game"
+      ],
+      "duration": 0.276,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "action-start",
+        "how": "Start on the frame the power jump launches."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.098,
+        "body_end": 0.252,
+        "audible_end": 0.27
+      },
+      "span_seconds": 0.27,
+      "fits_seconds": [
+        0.23,
+        0.32
+      ],
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -21.6,
+        "tier": "jump-legendary"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Play slightly faster for a snappier spring-board boost."
+      },
+      "pairs_with": [
+        {
+          "category": "celebration",
+          "how": "Follow with celebration-level-up or money-retro-coin when grabbing a reward mid-air."
+        }
+      ],
+      "character": "punchy, heroic 8-bit leap",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "523771__lilmati__retro-legendary-jump-wav.wav (\"Retro, Legendary Jump.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/523771/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "d3d854867c5a9db015801033fe24be9b721c289410fc92a70150834ea95e5d58"
+    },
+    {
+      "id": "retro-laser-shot",
+      "name": "Retro laser shot",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-laser-shot.wav",
+      "variant": {
+        "item": "laser-shot"
+      },
+      "description": "A razor-sharp, classic 8-bit arcade laser pew lasting a tenth of a second.",
+      "use_for": [
+        "Retro space-shooter lasers, blasters and arcade zaps",
+        "Fast sci-fi graphic strikes, bullet points zapping in or quick cuts",
+        "Playful gaming highlight accents"
+      ],
+      "avoid_for": [
+        "Cinematic realistic sci-fi cannons or calm explainers"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "arcade",
+        "laser",
+        "shot",
+        "pew",
+        "zap",
+        "sci-fi",
+        "space",
+        "game"
+      ],
+      "duration": 0.111,
+      "channels": 1,
+      "sync": {
+        "at": 0.0,
+        "meets": "instant",
+        "how": "Put the sync point on the exact frame the laser fires."
+      },
+      "timing": {
+        "audible_start": 0.0,
+        "onset": 0.0,
+        "peak": 0.006,
+        "body_end": 0.1,
+        "audible_end": 0.107
+      },
+      "level": {
+        "lufs": -21.5,
+        "true_peak_dbtp": -17.0,
+        "tier": "laser-shot"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.25
+        ],
+        "notes": "Shift rate slightly (±10%) when firing multiple shots in quick succession."
+      },
+      "pairs_with": [
+        {
+          "category": "cinematic-hits",
+          "how": "Pair with cinematic-explosion or retro-death when the shot hits its target."
+        }
+      ],
+      "character": "sharp, classic 8-bit pew",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "414888__lilmati__retro-laser-shot-04-wav.wav (\"Retro, Laser Shot 04.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/414888/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "e623821e8bf6b318792dc1f25d8211da179107e40c6d610fc38f3cb71523b152"
+    },
+    {
+      "id": "retro-ufo-fly-away",
+      "name": "Retro UFO fly away",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-ufo-fly-away.wav",
+      "variant": {
+        "item": "ufo-fly-away"
+      },
+      "description": "A cheesy, classic sci-fi flying-saucer warble accelerating upward and zooming off into space.",
+      "use_for": [
+        "A UFO, spaceship or cartoon character blasting off and flying away",
+        "Playful sci-fi transitions, alien gags and retro space animations",
+        "Comedic 'beam me up' or sudden departure beats"
+      ],
+      "avoid_for": [
+        "On top of speech: its dense warbling synth competes with dialogue",
+        "Serious sci-fi trailers (use dark-alien-signal)"
+      ],
+      "tags": [
+        "retro",
+        "ufo",
+        "alien",
+        "sci-fi",
+        "space",
+        "cartoon",
+        "anime",
+        "fly",
+        "warble",
+        "cheesy",
+        "zip"
+      ],
+      "duration": 1.477,
+      "channels": 1,
+      "sync": {
+        "at": 0.006,
+        "meets": "action-start",
+        "how": "Start on the frame the UFO lifts off or starts zipping away."
+      },
+      "timing": {
+        "audible_start": 0.006,
+        "onset": 0.013,
+        "peak": 0.19,
+        "body_end": 1.211,
+        "audible_end": 1.418
+      },
+      "span_seconds": 1.412,
+      "fits_seconds": [
+        1.18,
+        1.66
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -17.8,
+        "tier": "ufo-fly-away"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Adjust rate to match the flight duration, or fade out early if it leaves frame sooner."
+      },
+      "pairs_with": [
+        {
+          "category": "shimmers",
+          "how": "End with shimmer-short-sparkle as the UFO twinkles out of sight."
+        }
+      ],
+      "character": "cheesy, warbling sci-fi UFO",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "395500__plasterbrain__ufo-flies-away.flac (\"UFO Flies Away\")",
+        "author": "plasterbrain",
+        "url": "https://freesound.org/people/plasterbrain/sounds/395500/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "8813947630bfeeef1eb96fb38e45b6644058a06b94fe5aeb33e6daef198a4d91"
+    },
+    {
+      "id": "retro-vampire-awake",
+      "name": "Retro vampire awakening",
+      "category": "retro-and-arcade",
+      "file": "sounds/retro-and-arcade/retro-vampire-awake.wav",
+      "variant": {
+        "item": "vampire-awake"
+      },
+      "description": "A spooky, shimmering 8-bit gothic synth apparition cue, like a classic castle boss or vampire appearing.",
+      "use_for": [
+        "A retro villain, vampire, ghost or boss materialising on screen",
+        "Spooky pixel-art reveals, Halloween gaming edits and magic entrances",
+        "Playful gothic or mystery stings"
+      ],
+      "avoid_for": [
+        "On top of speech: sustained shimmering retro tone competes with voiceover"
+      ],
+      "tags": [
+        "retro",
+        "8-bit",
+        "chiptune",
+        "vampire",
+        "spooky",
+        "ghost",
+        "apparition",
+        "boss",
+        "horror",
+        "magic",
+        "game"
+      ],
+      "duration": 1.429,
+      "channels": 1,
+      "sync": {
+        "at": 0.007,
+        "meets": "action-start",
+        "how": "Start on the frame the apparition begins materialising."
+      },
+      "timing": {
+        "audible_start": 0.007,
+        "onset": 0.074,
+        "peak": 1.138,
+        "body_end": 1.415,
+        "audible_end": 1.424
+      },
+      "span_seconds": 1.417,
+      "fits_seconds": [
+        1.23,
+        1.67
+      ],
+      "level": {
+        "lufs": -22.0,
+        "true_peak_dbtp": -20.0,
+        "tier": "vampire-awake"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.15
+        ],
+        "notes": "Keep rate near 1.0 to preserve the eerie retro vibrato."
+      },
+      "pairs_with": [
+        {
+          "category": "dark-and-eerie",
+          "how": "Layer quietly with dark-ghost-wind for a retro haunted-castle reveal."
+        }
+      ],
+      "character": "spooky, gothic 8-bit reveal",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "657937__lilmati__retro-vampire-apparition-or-vampire-awakening-wav.wav (\"Retro, Vampire Apparition, or Vampire Awakening.wav\")",
+        "author": "LilMati",
+        "url": "https://freesound.org/people/LilMati/sounds/657937/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "57c39667001515aa27b860c2d060bcaf485ad85f7be6c3ad2dec97269655a167"
     }
   ]
 }
