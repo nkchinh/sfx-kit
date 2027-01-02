@@ -1,6 +1,6 @@
 # SFX Kit catalogue
 
-Every sound in SFX Kit 1.5.2, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
+Every sound in SFX Kit 1.5.3, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
 
 ## Whooshes
 
@@ -291,14 +291,18 @@ Every sound in SFX Kit 1.5.2, one line each: its id (also its file name), length
 
 ## Foley
 
-<a id="foley"></a>Paper, card, fabric, plastic, glass, wood, metal and ice. 15 sounds in `sounds/foley/`.
+<a id="foley"></a>Paper, card, fabric, plastic, glass, wood, metal, ice and liquid. 19 sounds in `sounds/foley/`.
 
 - `foley-card-slide` 0.36 s, sync 0.000 s (meets the start of the action): A card slid across a table: a smooth little zip. For: cards dealt or placed.
 - `foley-card-touch` 0.05 s, sync 0.010 s (meets the moment it happens): A stiff card set down: a short, crisp tack. For: cards dealt or placed.
+- `foley-drink-gulp` 0.68 s, sync 0.506 s (meets the moment it happens): Clear, resonant realistic gulp of drinking water, moving from a brief sip intake into a full throat swallow. For: audible single drink or big gulp of water in video, vlogs and character animation.
+- `foley-drink-gulps` 2.42 s, sync 0.039 s (meets the start of the action): Continuous realistic water-drinking sequence: a quick liquid swish followed by four rhythmic gulps. For: drinking a full glass, bottle or beverage continuously over two seconds.
 - `foley-fabric-slide` 0.44 s, sync 0.006 s (meets the start of the action): A cloth swish, soft and airy. For: clothing, bags and soft products.
 - `foley-fabric-touch` 0.27 s, sync 0.022 s (meets the moment it happens): A soft pat and rustle of fabric. For: clothing, bags and soft products.
 - `foley-glass-slide` 0.65 s, sync 0.002 s (meets the start of the action): Glass gliding on a surface, faintly singing. For: glasses and bottles.
 - `foley-glass-touch` 0.47 s, sync 0.011 s (meets the moment it happens): A glass clink that rings out. For: glasses and bottles.
+- `foley-gulp-hard` 0.55 s, sync 0.276 s (meets the moment it happens): Close-mic, deep realistic throat swallow: a pronounced hard gulp while drinking hot liquid. For: realistic drinking, swallowing coffee, tea or water in live-action or grounded animation.
+- `foley-gulp-water` 0.17 s, sync 0.092 s (meets the moment it happens): Very short, crisp single water gulp with a light wet pop. For: quick sip or single water swallow in fast-paced edits and animations.
 - `foley-ice-freeze` 1.28 s, sync 0.000 s (meets the start of the action): Crisp, organic crackling frost and crystallising ice spreading quickly over a surface. For: frost spreading across a window, screen, logo or character freezing solid.
 - `foley-metal-scrape` 1.82 s, sync 0.055 s (meets the start of the action): Gritty, metallic rasping strokes like a saw scraping across rusty metal pipe, ending with a faint wet clink. For: metal scraping, sawing into metal pipe or rusty hardware grinding.
 - `foley-paper-slide` 0.49 s, sync 0.006 s (meets the start of the action): Paper sliding across a desk: a soft, dry hiss. For: documents, letters and invoices appearing.

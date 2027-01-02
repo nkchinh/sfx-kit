@@ -1,7 +1,7 @@
 {
   "$schema": "./sounds.schema.json",
   "name": "SFX Kit",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "description": "349 CC0 sound effects for videos, animations and interfaces, with the data an AI tool needs to choose, place and mix each one.",
   "homepage": "https://github.com/wyzowl/sfx-kit",
   "license": "CC0-1.0",
@@ -461,9 +461,9 @@
     {
       "id": "foley",
       "title": "Foley",
-      "description": "Paper, card, fabric, plastic, glass, wood, metal and ice",
+      "description": "Paper, card, fabric, plastic, glass, wood, metal, ice and liquid",
       "folder": "sounds/foley",
-      "count": 15,
+      "count": 19,
       "dimensions": {
         "material": [
           "paper",
@@ -473,14 +473,19 @@
           "glass",
           "wood",
           "ice",
-          "metal"
+          "metal",
+          "liquid"
         ],
         "action": [
           "touch",
           "slide",
           "freeze",
           "scrape",
-          "saw"
+          "saw",
+          "swallow",
+          "gulp-short",
+          "gulp",
+          "drink"
         ]
       }
     },
@@ -15169,6 +15174,185 @@
       "sha256": "cf5e73c852c459bec22bcf6e2ba3c950957b36d2db6663679e47cd36e43bed01"
     },
     {
+      "id": "foley-drink-gulp",
+      "name": "Drink, loud gulp",
+      "category": "foley",
+      "file": "sounds/foley/foley-drink-gulp.wav",
+      "variant": {
+        "material": "liquid",
+        "action": "gulp"
+      },
+      "description": "Clear, resonant realistic gulp of drinking water, moving from a brief sip intake into a full throat swallow.",
+      "use_for": [
+        "Audible single drink or big gulp of water in video, vlogs and character animation",
+        "Refreshing beverage reveal, thirst-quenching moment or drinking cue",
+        "Game healing potion or stamina drink sound effect"
+      ],
+      "avoid_for": [
+        "Exaggerated cartoon nervous swallow (use cartoon-gulp)"
+      ],
+      "tags": [
+        "foley",
+        "drink",
+        "drinking",
+        "gulp",
+        "swallow",
+        "water",
+        "liquid",
+        "sip",
+        "loud",
+        "beverage",
+        "refreshing",
+        "human"
+      ],
+      "duration": 0.68,
+      "channels": 1,
+      "sync": {
+        "at": 0.506,
+        "meets": "instant",
+        "how": "Put the sync point on the main audible swallow peak."
+      },
+      "timing": {
+        "audible_start": 0.004,
+        "onset": 0.3,
+        "peak": 0.506,
+        "body_end": 0.584,
+        "audible_end": 0.616
+      },
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -5.8,
+        "tier": "slide"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.88,
+          1.15
+        ],
+        "notes": "Trim the brief leading intake (first 0.25 s) with a 15 ms fade-in if you only want the swallow itself."
+      },
+      "pairs_with": [
+        {
+          "category": "foley",
+          "how": "Follow with foley-glass-touch when the glass returns to the table."
+        }
+      ],
+      "character": "clear, resonant drinking gulp",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "880847__starsoundzzz__gulp-drink.m4a (\"Gulp drink\")",
+        "author": "StarSoundzzz",
+        "url": "https://freesound.org/people/StarSoundzzz/sounds/880847/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "86ce47c4157e8101748e8303eaf557979db2845c3e52a0563117ecdea908557c"
+    },
+    {
+      "id": "foley-drink-gulps",
+      "name": "Drink, multiple gulps",
+      "category": "foley",
+      "file": "sounds/foley/foley-drink-gulps.wav",
+      "variant": {
+        "material": "liquid",
+        "action": "drink"
+      },
+      "description": "Continuous realistic water-drinking sequence: a quick liquid swish followed by four rhythmic gulps.",
+      "use_for": [
+        "Drinking a full glass, bottle or beverage continuously over two seconds",
+        "Thirsty chugging, hydration scenes and character drinking animations",
+        "Beverage commercials, health explainers and comedic chugging moments"
+      ],
+      "avoid_for": [
+        "Single quick swallow (use foley-gulp-water or foley-gulp-hard)"
+      ],
+      "tags": [
+        "foley",
+        "drink",
+        "drinking",
+        "gulp",
+        "gulps",
+        "gulping",
+        "swallow",
+        "water",
+        "liquid",
+        "beverage",
+        "sip",
+        "thirsty",
+        "chug",
+        "human"
+      ],
+      "duration": 2.42,
+      "channels": 1,
+      "sync": {
+        "at": 0.039,
+        "meets": "action-start",
+        "how": "Start on the frame the character begins drinking; the four gulps follow in rhythm."
+      },
+      "parts": [
+        {
+          "what": "initial liquid swish/sip",
+          "at": 0.108
+        },
+        {
+          "what": "first gulp",
+          "at": 0.493
+        },
+        {
+          "what": "second gulp",
+          "at": 1.026
+        },
+        {
+          "what": "third gulp",
+          "at": 1.6
+        },
+        {
+          "what": "fourth gulp",
+          "at": 2.224
+        }
+      ],
+      "timing": {
+        "audible_start": 0.039,
+        "onset": 0.08,
+        "peak": 2.229,
+        "body_end": 2.335,
+        "audible_end": 2.382
+      },
+      "span_seconds": 2.343,
+      "fits_seconds": [
+        1.95,
+        2.76
+      ],
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -12.6,
+        "tier": "slide"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Cut cleanly between gulps (see parts) with a 30 ms fade-out to shorten to one, two or three gulps."
+      },
+      "pairs_with": [
+        {
+          "category": "foley",
+          "how": "Follow with foley-glass-touch or foley-plastic-touch when setting the bottle or cup down."
+        }
+      ],
+      "character": "rhythmic, wet drinking gulps",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "521585__boyscontentclub__drinking-liquid-sound.wav (\"Drinking Liquid Sound.wav\")",
+        "author": "boyscontentclub",
+        "url": "https://freesound.org/people/boyscontentclub/sounds/521585/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "b2083c00b4ca36ae57bc8e2015316c553d8bff3b0accd407aad6079035a3940a"
+    },
+    {
       "id": "foley-fabric-slide",
       "name": "Fabric slide",
       "category": "foley",
@@ -15442,6 +15626,157 @@
       ],
       "character": "glass, touch",
       "sha256": "cf673adf193ee40cceefed956b500212b312397b43cfb18257584d42c8694953"
+    },
+    {
+      "id": "foley-gulp-hard",
+      "name": "Gulp, hard swallow",
+      "category": "foley",
+      "file": "sounds/foley/foley-gulp-hard.wav",
+      "variant": {
+        "material": "liquid",
+        "action": "swallow"
+      },
+      "description": "Close-mic, deep realistic throat swallow: a pronounced hard gulp while drinking hot liquid.",
+      "use_for": [
+        "Realistic drinking, swallowing coffee, tea or water in live-action or grounded animation",
+        "Close-up tense or nervous hard swallow without cartoonish exaggeration",
+        "Character eating or taking a big swallow in dialogue and narration scenes"
+      ],
+      "avoid_for": [
+        "Exaggerated comedic cartoon gulp (use cartoon-gulp)"
+      ],
+      "tags": [
+        "foley",
+        "gulp",
+        "swallow",
+        "drink",
+        "drinking",
+        "throat",
+        "coffee",
+        "hot",
+        "liquid",
+        "water",
+        "hard",
+        "realistic",
+        "human"
+      ],
+      "duration": 0.546,
+      "channels": 1,
+      "sync": {
+        "at": 0.276,
+        "meets": "instant",
+        "how": "Put the sync point on the main throat swallow motion."
+      },
+      "timing": {
+        "audible_start": 0.035,
+        "onset": 0.152,
+        "peak": 0.276,
+        "body_end": 0.512,
+        "audible_end": 0.519
+      },
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -12.5,
+        "tier": "touch"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.88,
+          1.15
+        ],
+        "notes": "Keep rate changes modest so the natural throat resonance stays believable."
+      },
+      "pairs_with": [
+        {
+          "category": "foley",
+          "how": "Follow with foley-glass-touch when setting a mug or cup back down."
+        }
+      ],
+      "character": "deep, close-mic hard swallow",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "531755__magnuswaker__gulp-hard-swallow.wav (\"Gulp - Hard Swallow\")",
+        "author": "magnuswaker",
+        "url": "https://freesound.org/people/magnuswaker/sounds/531755/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "34e6ce1c4180ecfb3f9ab07c036154496bfd8be9adbc248e922cda044dbf70a3"
+    },
+    {
+      "id": "foley-gulp-water",
+      "name": "Gulp, quick water",
+      "category": "foley",
+      "file": "sounds/foley/foley-gulp-water.wav",
+      "variant": {
+        "material": "liquid",
+        "action": "gulp-short"
+      },
+      "description": "Very short, crisp single water gulp with a light wet pop.",
+      "use_for": [
+        "Quick sip or single water swallow in fast-paced edits and animations",
+        "Subtle drinking cue, potion sip or hydration reminder icon",
+        "Light swallow beat between lines or during quick character reactions"
+      ],
+      "avoid_for": [
+        "Long multi-gulp drinking sequences (use foley-drink-gulps)",
+        "Comedic cartoon swallow (use cartoon-gulp)"
+      ],
+      "tags": [
+        "foley",
+        "gulp",
+        "swallow",
+        "water",
+        "sip",
+        "drink",
+        "liquid",
+        "quick",
+        "short",
+        "wet",
+        "natural"
+      ],
+      "duration": 0.165,
+      "channels": 1,
+      "sync": {
+        "at": 0.092,
+        "meets": "instant",
+        "how": "Put the sync point on the quick swallow beat."
+      },
+      "timing": {
+        "audible_start": 0.007,
+        "onset": 0.018,
+        "peak": 0.092,
+        "body_end": 0.127,
+        "audible_end": 0.151
+      },
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -10.3,
+        "tier": "touch"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.2
+        ],
+        "notes": "Short enough to trigger repeatedly with slight rate variation for multiple quick sips."
+      },
+      "pairs_with": [
+        {
+          "category": "everyday-props",
+          "how": "Pair with props-splash or props-drip for water and beverage moments."
+        }
+      ],
+      "character": "short, crisp water gulp",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "56271__q-k__water-gulp.wav (\"Water_Gulp.wav\")",
+        "author": "Q.K.",
+        "url": "https://freesound.org/people/Q.K./sounds/56271/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "7205b884be369afdbbf3800dd907ce8eecb45f9f08128fbaf5e3487641d6f966"
     },
     {
       "id": "foley-ice-freeze",

@@ -2,7 +2,7 @@
 
 Also on Hugging Face: [huggingface.co/datasets/wyzowl/sfx-kit](https://huggingface.co/datasets/wyzowl/sfx-kit).
 
-422 CC0 sound effects for videos, animations and interfaces, made to be as easy for AI tools to use as for
+426 CC0 sound effects for videos, animations and interfaces, made to be as easy for AI tools to use as for
 people. Every sound comes with the data needed to choose it, place it in time and mix it: what it is, when to use it
 and when not to, its length, its sync point and its level.
 
@@ -29,7 +29,7 @@ Free for any use, commercial or not: [CC0](LICENSE), no credit required.
 | [Writing and drawing](skills/sfx-kit/catalogue.md#writing-and-drawing) | 16 | Pens, pencils, markers and chalk: writing, drawing and ticking, erasing and highlighting |
 | [Phone](skills/sfx-kit/catalogue.md#phone) | 5 | Phones vibrating, ringing and dialling |
 | [Mechanical](skills/sfx-kit/catalogue.md#mechanical) | 13 | Locks, latches, switches, shutters and other mechanisms |
-| [Foley](skills/sfx-kit/catalogue.md#foley) | 15 | Paper, card, fabric, plastic, glass, wood, metal and ice |
+| [Foley](skills/sfx-kit/catalogue.md#foley) | 19 | Paper, card, fabric, plastic, glass, wood, metal, ice and liquid |
 | [Everyday props](skills/sfx-kit/catalogue.md#everyday-props) | 10 | Pages, books, scissors, tape, boxes, zips, bells and water |
 | [Notifications](skills/sfx-kit/catalogue.md#notifications) | 30 | Success and failure, errors, alerts, buzzers, sirens, messages and attention |
 | [Tones](skills/sfx-kit/catalogue.md#tones) | 10 | Single notes and tones: dings, beeps, kalimba plucks, and steps that rise as text or list items appear |
@@ -60,7 +60,7 @@ npx skills add nkchinh/sfx-kit -a claude-code   # for one agent only
 npx skills add nkchinh/sfx-kit --list           # see what's in the repo without installing
 ```
 
-The skill is about 85 MB, as it carries all 422 WAVs. Then just ask, for example: *"add sound effects to
+The skill is about 85 MB, as it carries all 426 WAVs. Then just ask, for example: *"add sound effects to
 `promo.mp4`: the logo lands at 0.8 s, three bullet points pop in at 2, 2.5 and 3 s, voiceover from 1 to 6 s"*.
 Rendering a finished mix needs `ffmpeg` and `python3`; choosing and placing sounds needs neither.
 
@@ -150,7 +150,7 @@ in [`sounds.json`](skills/sfx-kit/sounds.json):
 | `dark-horror-sting` | `horror-sting.wav` | [Slap Alert](https://slapalert.com/sounds/horror-sting) | CC0 1.0 |
 | `dark-pulse` | `dark-pulse.wav` | [Slap Alert](https://slapalert.com/sounds/dark-pulse) | CC0 1.0 |
 
-A further 73 CC0 sound effects (cartoon, anime, comedy, retro 8-bit/arcade, organic swishes/whiffs, punches, ice/freeze effects, metal & wood foley and a Canon DSLR camera shutter) were curated directly from [Freesound](https://freesound.org/),
+A further 77 CC0 sound effects (cartoon, anime, comedy, retro 8-bit/arcade, organic swishes/whiffs, punches, ice/freeze effects, metal, wood & drinking foley and a Canon DSLR camera shutter) were curated directly from [Freesound](https://freesound.org/),
 normalised, trimmed and loudness-matched to the same 48 kHz / 24-bit WAV standard:
 
 | Sound ID | Original file | Source & author | Licence |
@@ -228,6 +228,10 @@ normalised, trimmed and loudness-matched to the same 48 kHz / 24-bit WAV standar
 | `cartoon-teeth-chattering` | `238258__childproof_food__teeth-chattering-wav.wav` | "Teeth chattering.wav" by [ChildProof_Food](https://freesound.org/people/ChildProof_Food/sounds/238258/) | CC0 1.0 |
 | `foley-metal-scrape` | `223051__productionnow__rasping-saw-on-metal-wav.wav` | "Rasping Saw on Metal.wav" by [ProductionNow](https://freesound.org/people/ProductionNow/sounds/223051/) | CC0 1.0 |
 | `foley-wood-saw` | `501316__jappehallunken__sawing-wood.flac` | "Sawing wood" by [JappeHallunken](https://freesound.org/people/JappeHallunken/sounds/501316/) | CC0 1.0 |
+| `foley-gulp-hard` | `531755__magnuswaker__gulp-hard-swallow.wav` | "Gulp - Hard Swallow" by [magnuswaker](https://freesound.org/people/magnuswaker/sounds/531755/) | CC0 1.0 |
+| `foley-gulp-water` | `56271__q-k__water-gulp.wav` | "Water_Gulp.wav" by [Q.K.](https://freesound.org/people/Q.K./sounds/56271/) | CC0 1.0 |
+| `foley-drink-gulp` | `880847__starsoundzzz__gulp-drink.m4a` | "Gulp drink" by [StarSoundzzz](https://freesound.org/people/StarSoundzzz/sounds/880847/) | CC0 1.0 |
+| `foley-drink-gulps` | `521585__boyscontentclub__drinking-liquid-sound.wav` | "Drinking Liquid Sound.wav" by [boyscontentclub](https://freesound.org/people/boyscontentclub/sounds/521585/) | CC0 1.0 |
 
 ## Licence
 
@@ -235,4 +239,4 @@ normalised, trimmed and loudness-matched to the same 48 kHz / 24-bit WAV standar
 them, and share them, with no need to ask or credit. If you'd like to give credit, though, it's welcome: "SFX Kit by
 Wyzowl".
 
-Version 1.5.2.
+Version 1.5.3.
