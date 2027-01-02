@@ -1,6 +1,6 @@
 # SFX Kit catalogue
 
-Every sound in SFX Kit 1.5.3, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
+Every sound in SFX Kit 1.5.4, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
 
 ## Whooshes
 
@@ -315,7 +315,7 @@ Every sound in SFX Kit 1.5.3, one line each: its id (also its file name), length
 
 ## Everyday props
 
-<a id="everyday-props"></a>Pages, books, scissors, tape, boxes, zips, bells and water. 10 sounds in `sounds/everyday-props/`.
+<a id="everyday-props"></a>Pages, books, scissors, tape, boxes, zips, bells and water. 11 sounds in `sounds/everyday-props/`.
 
 - `props-book-close` 0.20 s, sync 0.052 s (meets the moment it happens): A book closing: a puff of air and a thud of its cover. For: closing a chapter or a case.
 - `props-box-open` 0.69 s, sync 0.000 s (meets the start of the action): A cardboard box opening: two flaps scraping and thumping open. For: unboxing a product.
@@ -326,6 +326,7 @@ Every sound in SFX Kit 1.5.3, one line each: its id (also its file name), length
 - `props-shop-bell` 1.42 s, sync 0.000 s (meets the moment it happens): A shop door bell: a small brass bell jingling on its spring. For: A customer walking into a shop.
 - `props-splash` 0.67 s, sync 0.013 s (meets the moment it happens): Something dropping into water: a plop, a splash and drops falling back. For: something dropping into water.
 - `props-tape` 0.61 s, sync 0.000 s (meets the start of the action): Sticky tape peeled off its roll in a quick, rising rip. For: packing and sealing a parcel.
+- `props-water-running` 4.39 s, sync 0.042 s (meets the start of the action): Steady, gentle running water with soft gurgling and splashing flow, calm and continuous. For: running tap, pouring water, kitchen sink or bathroom water scenes.
 - `props-zip` 0.61 s, sync 0.000 s (meets the start of the action): A zip pulled: its teeth clicking by, faster and faster. For: packing a bag, zipping up.
 
 ## Notifications

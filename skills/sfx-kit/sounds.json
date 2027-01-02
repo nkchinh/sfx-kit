@@ -1,7 +1,7 @@
 {
   "$schema": "./sounds.schema.json",
   "name": "SFX Kit",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "description": "349 CC0 sound effects for videos, animations and interfaces, with the data an AI tool needs to choose, place and mix each one.",
   "homepage": "https://github.com/wyzowl/sfx-kit",
   "license": "CC0-1.0",
@@ -494,7 +494,7 @@
       "title": "Everyday props",
       "description": "Pages, books, scissors, tape, boxes, zips, bells and water",
       "folder": "sounds/everyday-props",
-      "count": 10,
+      "count": 11,
       "dimensions": {
         "item": [
           "page-turn",
@@ -506,7 +506,8 @@
           "shop-bell",
           "doorbell",
           "splash",
-          "drip"
+          "drip",
+          "water-running"
         ]
       },
       "labels": {
@@ -16997,6 +16998,92 @@
       ],
       "character": "peeling rip",
       "sha256": "a647eb6cfbf9debca0a5ce58d41601f73083cdc432c74e0ddd9730b2d5cf5587"
+    },
+    {
+      "id": "props-water-running",
+      "name": "Running water",
+      "category": "everyday-props",
+      "file": "sounds/everyday-props/props-water-running.wav",
+      "variant": {
+        "item": "water-running"
+      },
+      "description": "Steady, gentle running water with soft gurgling and splashing flow, calm and continuous.",
+      "use_for": [
+        "Running tap, pouring water, kitchen sink or bathroom water scenes",
+        "Calm, relaxing stream or fountain ambiance in lifestyle, wellness and nature videos",
+        "Hydration, eco, sustainability and water-themed motion graphics"
+      ],
+      "avoid_for": [
+        "A single quick drop or splash impact (use props-drip or props-splash)"
+      ],
+      "tags": [
+        "props",
+        "water",
+        "running",
+        "tap",
+        "faucet",
+        "stream",
+        "pour",
+        "pouring",
+        "flow",
+        "liquid",
+        "calm",
+        "relaxing",
+        "ambient",
+        "nature",
+        "foley"
+      ],
+      "duration": 4.395,
+      "channels": 1,
+      "sync": {
+        "at": 0.042,
+        "meets": "action-start",
+        "how": "Start on the frame the running water begins, or fade in smoothly under a calm scene."
+      },
+      "timing": {
+        "audible_start": 0.042,
+        "onset": 0.044,
+        "peak": 2.267,
+        "body_end": 4.37,
+        "audible_end": 4.387
+      },
+      "span_seconds": 4.345,
+      "fits_seconds": [
+        3.78,
+        5.11
+      ],
+      "level": {
+        "lufs": -25.0,
+        "true_peak_dbtp": -15.2,
+        "tier": "water-running"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.85,
+          1.15
+        ],
+        "notes": "Loops cleanly from its middle with a 150-300 ms crossfade for longer beds, or trim with a 50-100 ms fade-out for shorter shots."
+      },
+      "pairs_with": [
+        {
+          "category": "everyday-props",
+          "how": "Pair with props-splash or props-drip when water starts or stops."
+        },
+        {
+          "category": "foley",
+          "how": "Pair with foley-drink-gulp or foley-glass-touch for pouring and drinking scenes."
+        }
+      ],
+      "character": "calm, steady running water",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "508422__pipagb__water.m4a (\"Water.m4a\")",
+        "author": "Pipagb",
+        "url": "https://freesound.org/people/Pipagb/sounds/508422/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "3645573c7c744ec8d6dd2cea98c71e13a500f8e8a03997bc619b53bea1968fff"
     },
     {
       "id": "props-zip",

@@ -1,6 +1,6 @@
 {
   "name": "SFX Kit",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "about": "Every sound's detailed measurements, from the finished files: loudness, spectrum and stereo image. Its timing, and the sync point to place it by, are in sounds.json.",
   "sounds": {
     "whoosh-fast-hard": {
@@ -8734,6 +8734,44 @@
           "high": -19.7,
           "air": -49.3,
           "ultra": -82.5
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
+    "props-water-running": {
+      "loudness": {
+        "short_150ms_max_lufs": -25.0,
+        "momentary_400ms_max_lufs": -25.9,
+        "integrated_lufs": -30.2,
+        "body_rms_dbfs": -32.7,
+        "sample_peak_dbfs": -15.2,
+        "true_peak_dbtp": -15.2,
+        "crest_factor_db": 17.5,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "calm, steady running water",
+        "centroid_hz": 5752,
+        "centroid_at_peak_hz": 1332,
+        "centroid_start_hz": 5263,
+        "centroid_end_hz": 8387,
+        "rolloff_85_hz": 12375,
+        "flatness": 0.005,
+        "tonality_db": 8.2,
+        "bands_db": {
+          "sub": -31.2,
+          "low": -14.0,
+          "lowMid": -9.1,
+          "mid": -9.8,
+          "presence": -6.0,
+          "high": -6.2,
+          "air": -6.3,
+          "ultra": -45.2
         }
       },
       "stereo": {

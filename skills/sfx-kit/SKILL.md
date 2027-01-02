@@ -1,7 +1,7 @@
 ---
 name: sfx-kit
 description: >-
-  A bundled library of 426 CC0 sound effects (WAV, 48 kHz/24-bit) with data to choose, time-sync and mix
+  A bundled library of 427 CC0 sound effects (WAV, 48 kHz/24-bit) with data to choose, time-sync and mix
   each one: whooshes, pops, impacts, cinematic hits, explosions, risers, UI clicks, keyboard typing, notifications,
   buzzers, sirens, logo stings, celebrations, comedy/meme stings, cartoon & anime SFX, retro 8-bit/arcade SFX,
   dark/eerie suspense, count-ups, glitches, foley and more. Use this skill whenever the user wants to add sound effects, SFX, sound design,
@@ -14,7 +14,7 @@ description: >-
 
 # SFX Kit
 
-426 CC0 sound effects that ship inside this skill folder, each with the data an agent needs to pick it, put
+427 CC0 sound effects that ship inside this skill folder, each with the data an agent needs to pick it, put
 it at the right instant and set its level. Free for any use (CC0), no credit required.
 
 Everything below is relative to this skill's folder (the directory containing this `SKILL.md`); resolve it to an
