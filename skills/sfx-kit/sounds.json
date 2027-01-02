@@ -1,7 +1,7 @@
 {
   "$schema": "./sounds.schema.json",
   "name": "SFX Kit",
-  "version": "1.5.4",
+  "version": "1.5.5",
   "description": "349 CC0 sound effects for videos, animations and interfaces, with the data an AI tool needs to choose, place and mix each one.",
   "homepage": "https://github.com/wyzowl/sfx-kit",
   "license": "CC0-1.0",
@@ -461,9 +461,9 @@
     {
       "id": "foley",
       "title": "Foley",
-      "description": "Paper, card, fabric, plastic, glass, wood, metal, ice and liquid",
+      "description": "Paper, card, fabric, plastic, glass, wood, metal, ice, drinking and breath",
       "folder": "sounds/foley",
-      "count": 19,
+      "count": 26,
       "dimensions": {
         "material": [
           "paper",
@@ -474,7 +474,8 @@
           "wood",
           "ice",
           "metal",
-          "liquid"
+          "liquid",
+          "breath"
         ],
         "action": [
           "touch",
@@ -485,7 +486,14 @@
           "swallow",
           "gulp-short",
           "gulp",
-          "drink"
+          "drink",
+          "exhale-heavy",
+          "exhale-short",
+          "sigh-deep",
+          "sigh-long",
+          "sigh-soft",
+          "panting",
+          "breath-calm"
         ]
       }
     },
@@ -15038,6 +15046,183 @@
       "sha256": "84efeec4a0cf157aa78169a55fc272b9a1d473932358c0db68d676ac03f6b5f9"
     },
     {
+      "id": "foley-breath-calm",
+      "name": "Breath, calm single",
+      "category": "foley",
+      "file": "sounds/foley/foley-breath-calm.wav",
+      "variant": {
+        "material": "breath",
+        "action": "breath-calm"
+      },
+      "description": "Short, calm natural human breath — a soft, steady inhale and gentle exhale in one second.",
+      "use_for": [
+        "Calm, natural breathing cue in wellness, mindfulness or quiet character beats",
+        "Subtle human breath before speaking, starting a task or focusing",
+        "Gentle ambient breath layer for intimate close-up shots"
+      ],
+      "avoid_for": [
+        "Exhausted panting or dramatic wheeze (use foley-breath-panting or foley-exhale-heavy)"
+      ],
+      "tags": [
+        "foley",
+        "breath",
+        "breathing",
+        "calm",
+        "soft",
+        "gentle",
+        "inhale",
+        "exhale",
+        "relax",
+        "natural",
+        "human",
+        "vocal"
+      ],
+      "duration": 1.01,
+      "channels": 1,
+      "sync": {
+        "at": 0.005,
+        "meets": "action-start",
+        "how": "Start on the frame the breath or sigh begins."
+      },
+      "timing": {
+        "audible_start": 0.005,
+        "onset": 0.155,
+        "peak": 0.223,
+        "body_end": 0.993,
+        "audible_end": 1.001
+      },
+      "span_seconds": 0.996,
+      "fits_seconds": [
+        0.89,
+        1.13
+      ],
+      "level": {
+        "lufs": -24.0,
+        "true_peak_dbtp": -16.8,
+        "tier": "touch"
+      },
+      "under_voiceover_db": -2,
+      "adapt": {
+        "rate": [
+          0.88,
+          1.12
+        ],
+        "notes": "Space repeated triggers 1.5-2.5 s apart for steady calm breathing."
+      },
+      "pairs_with": [
+        {
+          "category": "everyday-props",
+          "how": "Sits gently alongside props-water-running in calm lifestyle videos."
+        }
+      ],
+      "character": "calm, soft single breath",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "430627__juandamb__breath.wav (\"breath\")",
+        "author": "Juandamb",
+        "url": "https://freesound.org/people/Juandamb/sounds/430627/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "acf34b21591e9c578bd40625587683d888ab0bbc892a4942ee8589dde236ac7e"
+    },
+    {
+      "id": "foley-breath-panting",
+      "name": "Breath, heavy panting",
+      "category": "foley",
+      "file": "sounds/foley/foley-breath-panting.wav",
+      "variant": {
+        "material": "breath",
+        "action": "panting"
+      },
+      "description": "Rapid, strained heavy breathing: three intense gasping inhales and exhales in sequence.",
+      "use_for": [
+        "Running, chasing, workout exhaustion or out-of-breath action scenes",
+        "Panic, fear, horror suspense or high-adrenaline thriller moments",
+        "Character catching their breath after a tense escape"
+      ],
+      "avoid_for": [
+        "Calm meditation or relaxed breathing (use foley-breath-calm or foley-sigh-long)"
+      ],
+      "tags": [
+        "foley",
+        "breath",
+        "breathing",
+        "panting",
+        "gasp",
+        "heavy",
+        "inhale",
+        "exhale",
+        "running",
+        "tired",
+        "panic",
+        "suspense",
+        "horror",
+        "human",
+        "vocal"
+      ],
+      "duration": 3.61,
+      "channels": 1,
+      "sync": {
+        "at": 0.039,
+        "meets": "action-start",
+        "how": "Start on the frame the breath or sigh begins."
+      },
+      "parts": [
+        {
+          "what": "first breath",
+          "at": 0.18
+        },
+        {
+          "what": "second breath",
+          "at": 1.639
+        },
+        {
+          "what": "third breath",
+          "at": 3.006
+        }
+      ],
+      "timing": {
+        "audible_start": 0.039,
+        "onset": 0.08,
+        "peak": 0.186,
+        "body_end": 3.267,
+        "audible_end": 3.564
+      },
+      "span_seconds": 3.525,
+      "fits_seconds": [
+        2.99,
+        4.01
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -12.7,
+        "tier": "slide"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.88,
+          1.18
+        ],
+        "notes": "Loop cleanly or slice individual breaths at the part markers with 25 ms fades."
+      },
+      "pairs_with": [
+        {
+          "category": "dark-and-eerie",
+          "how": "Layer with dark-pulse or dark-ghost-wind for tense horror suspense."
+        }
+      ],
+      "character": "urgent, strained heavy panting",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "676298__saha213131__breath.wav (\"breath.wav\")",
+        "author": "saha213131",
+        "url": "https://freesound.org/people/saha213131/sounds/676298/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "35df1a015d424954d802fe4d2bec597d96dc19eb1b44ecaf8dce392d3cd518de"
+    },
+    {
       "id": "foley-card-slide",
       "name": "Card slide",
       "category": "foley",
@@ -15352,6 +15537,164 @@
         "license": "CC0-1.0"
       },
       "sha256": "b2083c00b4ca36ae57bc8e2015316c553d8bff3b0accd407aad6079035a3940a"
+    },
+    {
+      "id": "foley-exhale-heavy",
+      "name": "Breath, heavy exhale",
+      "category": "foley",
+      "file": "sounds/foley/foley-exhale-heavy.wav",
+      "variant": {
+        "material": "breath",
+        "action": "exhale-heavy"
+      },
+      "description": "Sharp, forceful exhalation with a breathy wheeze, like blowing out pent-up air or catching breath after exertion.",
+      "use_for": [
+        "Dramatic exhale of relief, exhaustion or being winded after impact or effort",
+        "Character blowing out air, puffing steam or recovering in intense scenes",
+        "Suspenseful or horror close-up breath release"
+      ],
+      "avoid_for": [
+        "Calm, gentle breathing or relaxation scenes (use foley-breath-calm or foley-sigh-soft)"
+      ],
+      "tags": [
+        "foley",
+        "breath",
+        "breathing",
+        "exhale",
+        "heavy",
+        "extreme",
+        "wheeze",
+        "air",
+        "winded",
+        "human",
+        "vocal",
+        "exhausted"
+      ],
+      "duration": 1.24,
+      "channels": 1,
+      "sync": {
+        "at": 0.041,
+        "meets": "action-start",
+        "how": "Start on the frame the breath or sigh begins."
+      },
+      "timing": {
+        "audible_start": 0.041,
+        "onset": 0.064,
+        "peak": 0.308,
+        "body_end": 0.804,
+        "audible_end": 1.092
+      },
+      "span_seconds": 1.051,
+      "fits_seconds": [
+        0.91,
+        1.19
+      ],
+      "level": {
+        "lufs": -22.5,
+        "true_peak_dbtp": -15.8,
+        "tier": "slide"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.88,
+          1.15
+        ],
+        "notes": "Keep rate shifts small so the vocal breath texture stays natural."
+      },
+      "pairs_with": [
+        {
+          "category": "impacts",
+          "how": "Place just after impact-punch or impact-medium-firm for a winded reaction."
+        }
+      ],
+      "character": "forceful, wheezing exhale",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "762654__bronoh__extreme-exhale.aiff (\"Extreme Exhale\")",
+        "author": "Bronoh",
+        "url": "https://freesound.org/people/Bronoh/sounds/762654/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "9f8165b16c1f7843adc554d975b63949bb313271feb02c275f4dbabbf78176e9"
+    },
+    {
+      "id": "foley-exhale-short",
+      "name": "Breath, short exhale",
+      "category": "foley",
+      "file": "sounds/foley/foley-exhale-short.wav",
+      "variant": {
+        "material": "breath",
+        "action": "exhale-short"
+      },
+      "description": "Short, close-mic single male breath exhale — a quick, crisp puff of air out.",
+      "use_for": [
+        "Brief, subtle exhale beat after effort, focus or a close call",
+        "Short breath puff in character animation, gaming or dialogue pacing",
+        "Quick scoff, huff or release of tension under one second"
+      ],
+      "avoid_for": [
+        "Long full inhale-and-exhale sigh (use foley-sigh-long)"
+      ],
+      "tags": [
+        "foley",
+        "breath",
+        "exhale",
+        "short",
+        "quick",
+        "puff",
+        "huff",
+        "male",
+        "human",
+        "vocal"
+      ],
+      "duration": 0.916,
+      "channels": 1,
+      "sync": {
+        "at": 0.001,
+        "meets": "action-start",
+        "how": "Start on the frame the breath or sigh begins."
+      },
+      "timing": {
+        "audible_start": 0.001,
+        "onset": 0.038,
+        "peak": 0.506,
+        "body_end": 0.891,
+        "audible_end": 0.905
+      },
+      "span_seconds": 0.904,
+      "fits_seconds": [
+        0.79,
+        1.03
+      ],
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -12.6,
+        "tier": "touch"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.88,
+          1.15
+        ],
+        "notes": "Short enough to drop cleanly into tight gaps between dialogue or actions."
+      },
+      "pairs_with": [
+        {
+          "category": "foley",
+          "how": "Combine with foley-gulp-hard for tense character close-ups."
+        }
+      ],
+      "character": "short, crisp breath exhale",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "345961__hkkit__breath.mp3 (\"breath.mp3\")",
+        "author": "HKKIT",
+        "url": "https://freesound.org/people/HKKIT/sounds/345961/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "717f150241554ef5ec180d4757f4bfc1acedc63f0678fc0ee046b4659c14e268"
     },
     {
       "id": "foley-fabric-slide",
@@ -16214,6 +16557,281 @@
       ],
       "character": "plastic, touch",
       "sha256": "c61e0be4b1f150b55f4efc7088991b137d73562b0f75302061348291091482f4"
+    },
+    {
+      "id": "foley-sigh-deep",
+      "name": "Sigh, deep weary",
+      "category": "foley",
+      "file": "sounds/foley/foley-sigh-deep.wav",
+      "variant": {
+        "material": "breath",
+        "action": "sigh-deep"
+      },
+      "description": "Expressive weary sigh: a quick inhale followed by a heavy, exasperated exhale.",
+      "use_for": [
+        "Tired, exasperated or 'here we go again' character reactions",
+        "Relatable frustration, work stress or everyday annoyance beats",
+        "Comedic or dramatic pause before tackling a tedious task"
+      ],
+      "avoid_for": [
+        "Long, calm meditative exhale (use foley-sigh-long)"
+      ],
+      "tags": [
+        "foley",
+        "sigh",
+        "exhale",
+        "inhale",
+        "breath",
+        "deep",
+        "tired",
+        "weary",
+        "exasperated",
+        "frustrated",
+        "female",
+        "human",
+        "vocal",
+        "reaction"
+      ],
+      "duration": 1.75,
+      "channels": 1,
+      "sync": {
+        "at": 0.009,
+        "meets": "action-start",
+        "how": "Start on the frame the breath or sigh begins."
+      },
+      "parts": [
+        {
+          "what": "inhale",
+          "at": 0.348
+        },
+        {
+          "what": "deep exhale sigh",
+          "at": 1.113
+        }
+      ],
+      "timing": {
+        "audible_start": 0.009,
+        "onset": 0.137,
+        "peak": 1.082,
+        "body_end": 1.429,
+        "audible_end": 1.654
+      },
+      "span_seconds": 1.645,
+      "fits_seconds": [
+        1.47,
+        1.83
+      ],
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -16.9,
+        "tier": "slide"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.12
+        ],
+        "notes": "Cut before 0.80 s with a 20 ms fade-in if you only want the exhale sigh without the leading inhale."
+      },
+      "pairs_with": [
+        {
+          "category": "comedy-and-memes",
+          "how": "Pair with comedy-whomp-whomp or subtle beats in relatable sketch edits."
+        }
+      ],
+      "character": "weary, exasperated sigh",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "351160__reitanna__deep-sigh-and-exhale.wav (\"deep sigh and exhale.wav\")",
+        "author": "Reitanna",
+        "url": "https://freesound.org/people/Reitanna/sounds/351160/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "c5e450eec81e456980b532d8101bb561e7d0b3a929b9f752f71ded608ea085d1"
+    },
+    {
+      "id": "foley-sigh-long",
+      "name": "Sigh, long inhale and exhale",
+      "category": "foley",
+      "file": "sounds/foley/foley-sigh-long.wav",
+      "variant": {
+        "material": "breath",
+        "action": "sigh-long"
+      },
+      "description": "Full, deep male inhale followed by a brief pause and a long, drawn-out exhale sigh of relief or resignation.",
+      "use_for": [
+        "Deep breath in and long sigh out for relief, mindfulness or emotional release",
+        "Calm reset moment, meditation prompt or breathing exercise cue",
+        "Character pausing to collect themselves before speaking or acting"
+      ],
+      "avoid_for": [
+        "Quick reaction sigh under 1.5 s (use foley-sigh-deep or foley-exhale-short)"
+      ],
+      "tags": [
+        "foley",
+        "sigh",
+        "breath",
+        "breathe",
+        "inhale",
+        "exhale",
+        "long",
+        "deep",
+        "relief",
+        "calm",
+        "meditation",
+        "male",
+        "human",
+        "vocal"
+      ],
+      "duration": 3.67,
+      "channels": 1,
+      "sync": {
+        "at": 0.201,
+        "meets": "action-start",
+        "how": "Start on the frame the breath or sigh begins."
+      },
+      "parts": [
+        {
+          "what": "full inhale",
+          "at": 0.669
+        },
+        {
+          "what": "long exhale sigh",
+          "at": 1.955
+        }
+      ],
+      "timing": {
+        "audible_start": 0.201,
+        "onset": 0.62,
+        "peak": 1.921,
+        "body_end": 2.895,
+        "audible_end": 3.461
+      },
+      "span_seconds": 3.26,
+      "fits_seconds": [
+        2.83,
+        3.7
+      ],
+      "level": {
+        "lufs": -23.0,
+        "true_peak_dbtp": -16.3,
+        "tier": "slide"
+      },
+      "under_voiceover_db": -4,
+      "adapt": {
+        "rate": [
+          0.88,
+          1.15
+        ],
+        "notes": "Start at 1.55 s with a 20 ms fade-in if you only need the long exhale portion."
+      },
+      "pairs_with": [
+        {
+          "category": "everyday-props",
+          "how": "Layers naturally with props-water-running in wellness and relaxation scenes."
+        }
+      ],
+      "character": "deep, relieved long sigh",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "146769__elle-trudgett__sigh1.wav (\"Sigh1.wav\")",
+        "author": "elle-trudgett",
+        "url": "https://freesound.org/people/elle-trudgett/sounds/146769/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "76d4ab346d03b88f846fffaef2e0ed0eaa06b864a0ec4a634cb1ce0190cba0b4"
+    },
+    {
+      "id": "foley-sigh-soft",
+      "name": "Sigh, soft resigned",
+      "category": "foley",
+      "file": "sounds/foley/foley-sigh-soft.wav",
+      "variant": {
+        "material": "breath",
+        "action": "sigh-soft"
+      },
+      "description": "Soft, quiet inhale followed by a gentle, breathy sigh of sadness, resignation or quiet relief.",
+      "use_for": [
+        "Quiet, melancholic or resigned sigh in emotional storytelling and drama",
+        "Subtle 'breathe in, breathe out' cue without loud vocal emphasis",
+        "Gentle human presence in calm or reflective scenes"
+      ],
+      "avoid_for": [
+        "Loud comedic or dramatic wheeze (use foley-exhale-heavy or foley-sigh-deep)"
+      ],
+      "tags": [
+        "foley",
+        "sigh",
+        "breath",
+        "breathe",
+        "breathing",
+        "inhale",
+        "exhale",
+        "soft",
+        "gentle",
+        "sad",
+        "quiet",
+        "human",
+        "vocal"
+      ],
+      "duration": 2.06,
+      "channels": 1,
+      "sync": {
+        "at": 0.013,
+        "meets": "action-start",
+        "how": "Start on the frame the breath or sigh begins."
+      },
+      "parts": [
+        {
+          "what": "soft inhale",
+          "at": 0.334
+        },
+        {
+          "what": "soft exhale sigh",
+          "at": 1.302
+        }
+      ],
+      "timing": {
+        "audible_start": 0.013,
+        "onset": 0.094,
+        "peak": 1.261,
+        "body_end": 1.788,
+        "audible_end": 2.018
+      },
+      "span_seconds": 2.005,
+      "fits_seconds": [
+        1.79,
+        2.23
+      ],
+      "level": {
+        "lufs": -23.5,
+        "true_peak_dbtp": -16.2,
+        "tier": "touch"
+      },
+      "under_voiceover_db": -3,
+      "adapt": {
+        "rate": [
+          0.9,
+          1.12
+        ],
+        "notes": "Keep pitch close to original for natural breath realism."
+      },
+      "pairs_with": [
+        {
+          "category": "foley",
+          "how": "Pair with subtle foley-fabric-slide for quiet, intimate character movement."
+        }
+      ],
+      "character": "soft, gentle resigned sigh",
+      "source": {
+        "origin": "Freesound",
+        "original_file": "399291__chestnutjam__breathe-in-breathe-out.wav (\"breathe in, breathe out\")",
+        "author": "chestnutjam",
+        "url": "https://freesound.org/people/chestnutjam/sounds/399291/",
+        "license": "CC0-1.0"
+      },
+      "sha256": "fe1eb358aa6a3ceb0aecf4f2764ae31b034ba8919f51b40dbf52e36fee1d973f"
     },
     {
       "id": "foley-wood-saw",

@@ -1,6 +1,6 @@
 # SFX Kit catalogue
 
-Every sound in SFX Kit 1.5.4, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
+Every sound in SFX Kit 1.5.5, one line each: its id (also its file name), length, sync point (start it at the moment it should meet minus this) and the kind of moment that is, what it sounds like, and its main use. The full data for each is in [sounds.json](sounds.json); how to find, place and fit them is in [GUIDE.md](GUIDE.md).
 
 ## Whooshes
 
@@ -291,12 +291,16 @@ Every sound in SFX Kit 1.5.4, one line each: its id (also its file name), length
 
 ## Foley
 
-<a id="foley"></a>Paper, card, fabric, plastic, glass, wood, metal, ice and liquid. 19 sounds in `sounds/foley/`.
+<a id="foley"></a>Paper, card, fabric, plastic, glass, wood, metal, ice, drinking and breath. 26 sounds in `sounds/foley/`.
 
+- `foley-breath-calm` 1.01 s, sync 0.005 s (meets the start of the action): Short, calm natural human breath — a soft, steady inhale and gentle exhale in one second. For: calm, natural breathing cue in wellness, mindfulness or quiet character beats.
+- `foley-breath-panting` 3.61 s, sync 0.039 s (meets the start of the action): Rapid, strained heavy breathing: three intense gasping inhales and exhales in sequence. For: running, chasing, workout exhaustion or out-of-breath action scenes.
 - `foley-card-slide` 0.36 s, sync 0.000 s (meets the start of the action): A card slid across a table: a smooth little zip. For: cards dealt or placed.
 - `foley-card-touch` 0.05 s, sync 0.010 s (meets the moment it happens): A stiff card set down: a short, crisp tack. For: cards dealt or placed.
 - `foley-drink-gulp` 0.68 s, sync 0.506 s (meets the moment it happens): Clear, resonant realistic gulp of drinking water, moving from a brief sip intake into a full throat swallow. For: audible single drink or big gulp of water in video, vlogs and character animation.
 - `foley-drink-gulps` 2.42 s, sync 0.039 s (meets the start of the action): Continuous realistic water-drinking sequence: a quick liquid swish followed by four rhythmic gulps. For: drinking a full glass, bottle or beverage continuously over two seconds.
+- `foley-exhale-heavy` 1.24 s, sync 0.041 s (meets the start of the action): Sharp, forceful exhalation with a breathy wheeze, like blowing out pent-up air or catching breath after exertion. For: dramatic exhale of relief, exhaustion or being winded after impact or effort.
+- `foley-exhale-short` 0.92 s, sync 0.001 s (meets the start of the action): Short, close-mic single male breath exhale — a quick, crisp puff of air out. For: brief, subtle exhale beat after effort, focus or a close call.
 - `foley-fabric-slide` 0.44 s, sync 0.006 s (meets the start of the action): A cloth swish, soft and airy. For: clothing, bags and soft products.
 - `foley-fabric-touch` 0.27 s, sync 0.022 s (meets the moment it happens): A soft pat and rustle of fabric. For: clothing, bags and soft products.
 - `foley-glass-slide` 0.65 s, sync 0.002 s (meets the start of the action): Glass gliding on a surface, faintly singing. For: glasses and bottles.
@@ -309,6 +313,9 @@ Every sound in SFX Kit 1.5.4, one line each: its id (also its file name), length
 - `foley-paper-touch` 0.31 s, sync 0.022 s (meets the moment it happens): A sheet of paper handled: a quick crinkle and rustle. For: documents, letters and invoices appearing.
 - `foley-plastic-slide` 0.41 s, sync 0.006 s (meets the start of the action): Plastic sliding: a bright, light scrape. For: plastic products and packaging.
 - `foley-plastic-touch` 0.08 s, sync 0.010 s (meets the moment it happens): A hollow tap on plastic. For: plastic products and packaging.
+- `foley-sigh-deep` 1.75 s, sync 0.009 s (meets the start of the action): Expressive weary sigh: a quick inhale followed by a heavy, exasperated exhale. For: tired, exasperated or 'here we go again' character reactions.
+- `foley-sigh-long` 3.67 s, sync 0.201 s (meets the start of the action): Full, deep male inhale followed by a brief pause and a long, drawn-out exhale sigh of relief or resignation. For: deep breath in and long sigh out for relief, mindfulness or emotional release.
+- `foley-sigh-soft` 2.06 s, sync 0.013 s (meets the start of the action): Soft, quiet inhale followed by a gentle, breathy sigh of sadness, resignation or quiet relief. For: quiet, melancholic or resigned sigh in emotional storytelling and drama.
 - `foley-wood-saw` 0.94 s, sync 0.000 s (meets the start of the action): Crisp, rhythmic hand-saw strokes cutting back and forth through solid wood. For: sawing wood, carpentry, DIY building and craft montage scenes.
 - `foley-wood-slide` 0.58 s, sync 0.010 s (meets the start of the action): Wood sliding on wood: a grainy rub. For: wooden objects and furniture.
 - `foley-wood-touch` 0.13 s, sync 0.012 s (meets the moment it happens): A knuckle knock on wood. For: wooden objects and furniture.

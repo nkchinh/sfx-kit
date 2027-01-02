@@ -1,6 +1,6 @@
 {
   "name": "SFX Kit",
-  "version": "1.5.4",
+  "version": "1.5.5",
   "about": "Every sound's detailed measurements, from the finished files: loudness, spectrum and stereo image. Its timing, and the sync point to place it by, are in sounds.json.",
   "sounds": {
     "whoosh-fast-hard": {
@@ -7679,6 +7679,82 @@
         "panning": "mono: centred"
       }
     },
+    "foley-breath-calm": {
+      "loudness": {
+        "short_150ms_max_lufs": -24.0,
+        "momentary_400ms_max_lufs": -27.5,
+        "integrated_lufs": -32.8,
+        "body_rms_dbfs": -30.6,
+        "sample_peak_dbfs": -16.8,
+        "true_peak_dbtp": -16.8,
+        "crest_factor_db": 13.8,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "calm, soft single breath",
+        "centroid_hz": 216,
+        "centroid_at_peak_hz": 250,
+        "centroid_start_hz": 197,
+        "centroid_end_hz": 188,
+        "rolloff_85_hz": 188,
+        "flatness": 0.001,
+        "tonality_db": 18.5,
+        "bands_db": {
+          "sub": -11.5,
+          "low": -1.0,
+          "lowMid": -12.3,
+          "mid": -11.4,
+          "presence": -20.9,
+          "high": -25.2,
+          "air": -37.2,
+          "ultra": -48.0
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
+    "foley-breath-panting": {
+      "loudness": {
+        "short_150ms_max_lufs": -22.5,
+        "momentary_400ms_max_lufs": -25.2,
+        "integrated_lufs": -34.2,
+        "body_rms_dbfs": -34.7,
+        "sample_peak_dbfs": -12.8,
+        "true_peak_dbtp": -12.7,
+        "crest_factor_db": 21.9,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "urgent, strained heavy panting",
+        "centroid_hz": 667,
+        "centroid_at_peak_hz": 524,
+        "centroid_start_hz": 923,
+        "centroid_end_hz": 416,
+        "rolloff_85_hz": 961,
+        "flatness": 0.007,
+        "tonality_db": 14.5,
+        "bands_db": {
+          "sub": -19.1,
+          "low": -4.0,
+          "lowMid": -8.3,
+          "mid": -4.1,
+          "presence": -14.0,
+          "high": -18.2,
+          "air": -25.9,
+          "ultra": -37.5
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
     "foley-card-slide": {
       "loudness": {
         "short_150ms_max_lufs": -25,
@@ -7822,6 +7898,82 @@
           "high": -58.4,
           "air": -76.3,
           "ultra": -85.4
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
+    "foley-exhale-heavy": {
+      "loudness": {
+        "short_150ms_max_lufs": -22.5,
+        "momentary_400ms_max_lufs": -24.4,
+        "integrated_lufs": -29.5,
+        "body_rms_dbfs": -31.0,
+        "sample_peak_dbfs": -15.8,
+        "true_peak_dbtp": -15.8,
+        "crest_factor_db": 15.2,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "forceful, wheezing exhale",
+        "centroid_hz": 1586,
+        "centroid_at_peak_hz": 1510,
+        "centroid_start_hz": 1321,
+        "centroid_end_hz": 1834,
+        "rolloff_85_hz": 1641,
+        "flatness": 0.0,
+        "tonality_db": 15.2,
+        "bands_db": {
+          "sub": -54.2,
+          "low": -42.3,
+          "lowMid": -17.4,
+          "mid": -0.3,
+          "presence": -16.1,
+          "high": -16.5,
+          "air": -30.9,
+          "ultra": -87.6
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
+    "foley-exhale-short": {
+      "loudness": {
+        "short_150ms_max_lufs": -23.0,
+        "momentary_400ms_max_lufs": -26.1,
+        "integrated_lufs": null,
+        "body_rms_dbfs": -31.2,
+        "sample_peak_dbfs": -12.6,
+        "true_peak_dbtp": -12.6,
+        "crest_factor_db": 18.6,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "short, crisp breath exhale",
+        "centroid_hz": 990,
+        "centroid_at_peak_hz": 581,
+        "centroid_start_hz": 944,
+        "centroid_end_hz": 1191,
+        "rolloff_85_hz": 1922,
+        "flatness": 0.0,
+        "tonality_db": 14.4,
+        "bands_db": {
+          "sub": -20.2,
+          "low": -6.5,
+          "lowMid": -5.5,
+          "mid": -4.7,
+          "presence": -8.9,
+          "high": -17.4,
+          "air": -107.6,
+          "ultra": -109.1
         }
       },
       "stereo": {
@@ -8278,6 +8430,120 @@
           "high": -27.9,
           "air": -61.5,
           "ultra": -93.8
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
+    "foley-sigh-deep": {
+      "loudness": {
+        "short_150ms_max_lufs": -23.0,
+        "momentary_400ms_max_lufs": -26.2,
+        "integrated_lufs": -33.2,
+        "body_rms_dbfs": -36.0,
+        "sample_peak_dbfs": -16.9,
+        "true_peak_dbtp": -16.9,
+        "crest_factor_db": 19.1,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "weary, exasperated sigh",
+        "centroid_hz": 2961,
+        "centroid_at_peak_hz": 2786,
+        "centroid_start_hz": 3845,
+        "centroid_end_hz": 2021,
+        "rolloff_85_hz": 3938,
+        "flatness": 0.015,
+        "tonality_db": 9.6,
+        "bands_db": {
+          "sub": -30.8,
+          "low": -27.7,
+          "lowMid": -23.5,
+          "mid": -4.7,
+          "presence": -2.4,
+          "high": -12.4,
+          "air": -17.2,
+          "ultra": -39.7
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
+    "foley-sigh-long": {
+      "loudness": {
+        "short_150ms_max_lufs": -23.0,
+        "momentary_400ms_max_lufs": -25.1,
+        "integrated_lufs": -32.8,
+        "body_rms_dbfs": -36.6,
+        "sample_peak_dbfs": -16.3,
+        "true_peak_dbtp": -16.3,
+        "crest_factor_db": 20.3,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "deep, relieved long sigh",
+        "centroid_hz": 1908,
+        "centroid_at_peak_hz": 1882,
+        "centroid_start_hz": 2065,
+        "centroid_end_hz": 1770,
+        "rolloff_85_hz": 2672,
+        "flatness": 0.005,
+        "tonality_db": 11.8,
+        "bands_db": {
+          "sub": -41.5,
+          "low": -32.2,
+          "lowMid": -14.1,
+          "mid": -2.5,
+          "presence": -4.2,
+          "high": -18.4,
+          "air": -27.8,
+          "ultra": -40.5
+        }
+      },
+      "stereo": {
+        "correlation": 1,
+        "mono_fold_down_db": 0,
+        "side_db": null,
+        "panning": "mono: centred"
+      }
+    },
+    "foley-sigh-soft": {
+      "loudness": {
+        "short_150ms_max_lufs": -23.5,
+        "momentary_400ms_max_lufs": -25.5,
+        "integrated_lufs": -33.0,
+        "body_rms_dbfs": -34.7,
+        "sample_peak_dbfs": -16.4,
+        "true_peak_dbtp": -16.2,
+        "crest_factor_db": 18.3,
+        "limited_db": 0
+      },
+      "spectrum": {
+        "character": "soft, gentle resigned sigh",
+        "centroid_hz": 1349,
+        "centroid_at_peak_hz": 1424,
+        "centroid_start_hz": 1592,
+        "centroid_end_hz": 929,
+        "rolloff_85_hz": 1641,
+        "flatness": 0.005,
+        "tonality_db": 12.6,
+        "bands_db": {
+          "sub": -30.9,
+          "low": -21.0,
+          "lowMid": -12.8,
+          "mid": -0.9,
+          "presence": -10.2,
+          "high": -15.9,
+          "air": -25.9,
+          "ultra": -45.9
         }
       },
       "stereo": {

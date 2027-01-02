@@ -6,7 +6,7 @@ use the sounds, how many and how loud, is up to you.
 
 ## What you have
 
-- `sounds/<category>/<id>.wav`: 427 sounds in 32 categories. WAV, 48 kHz, 24-bit; mono, or stereo
+- `sounds/<category>/<id>.wav`: 434 sounds in 32 categories. WAV, 48 kHz, 24-bit; mono, or stereo
   that's centred (never panned).
 - [`sounds.json`](sounds.json): every sound's data (described at the end). Load it to search and place sounds in code.
 - [`catalogue.md`](catalogue.md): one line per sound, by category. Short enough to read whole.
@@ -61,6 +61,7 @@ siblings in the catalogue (other intensities, lengths and variants), and each so
 | Errors, hacks, security | `digital-glitch-clear`, `digital-static`, `digital-denied`, `digital-breach` | `digital-decrypt` for access granted |
 | A device switching on or off | `digital-power-up`, `digital-power-down` | |
 | Paper, books, boxes, tools, ice, water & drinking | `props-page-turn`, `props-box-open`, `props-scissors`, `props-water-running`, `foley-ice-freeze`, `foley-drink-gulp` | `foley-paper-touch`, `foley-gulp-hard`, `foley-gulp-water`, `foley-drink-gulps`, `props-splash`, `props-drip` and the other materials |
+| Breaths, sighs, exhales and panting | `foley-sigh-deep`, `foley-sigh-long`, `foley-sigh-soft`, `foley-breath-calm` | `foley-exhale-heavy`, `foley-exhale-short`, `foley-breath-panting` for exertion, shock or suspense |
 | Locks, latches, shutters and machines | `mechanical-lock-light`, `mechanical-switch-heavy`, `mechanical-shutter-dslr` | `mechanical-shutter-light` and `mechanical-shutter-heavy` for quick camera clicks |
 | An opening: the logo or title at the start | a long sting, such as `sting-bright-long` or `sting-airy-long`: its lead-in builds to the logo | `riser-1s-soft` into `shimmer-medium-bright` for a title |
 | The logo at the end | `sting-warm-short` | seven characters (warm, bright, bold, minimal, playful, tech, airy) in two lengths; `shimmer-short-bright` for a logo less than a second before the end |

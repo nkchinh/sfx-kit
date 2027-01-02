@@ -2,7 +2,7 @@
 
 Also on Hugging Face: [huggingface.co/datasets/wyzowl/sfx-kit](https://huggingface.co/datasets/wyzowl/sfx-kit).
 
-427 CC0 sound effects for videos, animations and interfaces, made to be as easy for AI tools to use as for
+434 CC0 sound effects for videos, animations and interfaces, made to be as easy for AI tools to use as for
 people. Every sound comes with the data needed to choose it, place it in time and mix it: what it is, when to use it
 and when not to, its length, its sync point and its level.
 
@@ -29,7 +29,7 @@ Free for any use, commercial or not: [CC0](LICENSE), no credit required.
 | [Writing and drawing](skills/sfx-kit/catalogue.md#writing-and-drawing) | 16 | Pens, pencils, markers and chalk: writing, drawing and ticking, erasing and highlighting |
 | [Phone](skills/sfx-kit/catalogue.md#phone) | 5 | Phones vibrating, ringing and dialling |
 | [Mechanical](skills/sfx-kit/catalogue.md#mechanical) | 13 | Locks, latches, switches, shutters and other mechanisms |
-| [Foley](skills/sfx-kit/catalogue.md#foley) | 19 | Paper, card, fabric, plastic, glass, wood, metal, ice and liquid |
+| [Foley](skills/sfx-kit/catalogue.md#foley) | 26 | Paper, card, fabric, plastic, glass, wood, metal, ice, drinking and breath |
 | [Everyday props](skills/sfx-kit/catalogue.md#everyday-props) | 11 | Pages, books, scissors, tape, boxes, zips, bells and water |
 | [Notifications](skills/sfx-kit/catalogue.md#notifications) | 30 | Success and failure, errors, alerts, buzzers, sirens, messages and attention |
 | [Tones](skills/sfx-kit/catalogue.md#tones) | 10 | Single notes and tones: dings, beeps, kalimba plucks, and steps that rise as text or list items appear |
@@ -45,7 +45,7 @@ Free for any use, commercial or not: [CC0](LICENSE), no credit required.
 | [Cartoon and anime](skills/sfx-kit/catalogue.md#cartoon-and-anime) | 39 | Playful cartoon pops, jumps, swooshes, twangs, boings, whistles, punches, splats, bites, squeaks, magic chimes, licks, kisses and anime reaction cues |
 | [Retro and arcade](skills/sfx-kit/catalogue.md#retro-and-arcade) | 13 | 8-bit and chiptune game jumps, lasers, bubble shots, drops, cute creatures, game-over fails and retro UFO cues |
 
-Every sound is a WAV file (48 kHz, 24-bit), 85 MB in all.
+Every sound is a WAV file (48 kHz, 24-bit), 87 MB in all.
 
 ## Install as an agent skill
 
@@ -60,7 +60,7 @@ npx skills add nkchinh/sfx-kit -a claude-code   # for one agent only
 npx skills add nkchinh/sfx-kit --list           # see what's in the repo without installing
 ```
 
-The skill is about 85 MB, as it carries all 427 WAVs. Then just ask, for example: *"add sound effects to
+The skill is about 87 MB, as it carries all 434 WAVs. Then just ask, for example: *"add sound effects to
 `promo.mp4`: the logo lands at 0.8 s, three bullet points pop in at 2, 2.5 and 3 s, voiceover from 1 to 6 s"*.
 Rendering a finished mix needs `ffmpeg` and `python3`; choosing and placing sounds needs neither.
 
@@ -150,7 +150,7 @@ in [`sounds.json`](skills/sfx-kit/sounds.json):
 | `dark-horror-sting` | `horror-sting.wav` | [Slap Alert](https://slapalert.com/sounds/horror-sting) | CC0 1.0 |
 | `dark-pulse` | `dark-pulse.wav` | [Slap Alert](https://slapalert.com/sounds/dark-pulse) | CC0 1.0 |
 
-A further 78 CC0 sound effects (cartoon, anime, comedy, retro 8-bit/arcade, organic swishes/whiffs, punches, ice/freeze effects, metal, wood, water & drinking foley and a Canon DSLR camera shutter) were curated directly from [Freesound](https://freesound.org/),
+A further 85 CC0 sound effects (cartoon, anime, comedy, retro 8-bit/arcade, organic swishes/whiffs, punches, ice/freeze effects, metal, wood, water, drinking & breath foley and a Canon DSLR camera shutter) were curated directly from [Freesound](https://freesound.org/),
 normalised, trimmed and loudness-matched to the same 48 kHz / 24-bit WAV standard:
 
 | Sound ID | Original file | Source & author | Licence |
@@ -233,6 +233,13 @@ normalised, trimmed and loudness-matched to the same 48 kHz / 24-bit WAV standar
 | `foley-drink-gulp` | `880847__starsoundzzz__gulp-drink.m4a` | "Gulp drink" by [StarSoundzzz](https://freesound.org/people/StarSoundzzz/sounds/880847/) | CC0 1.0 |
 | `foley-drink-gulps` | `521585__boyscontentclub__drinking-liquid-sound.wav` | "Drinking Liquid Sound.wav" by [boyscontentclub](https://freesound.org/people/boyscontentclub/sounds/521585/) | CC0 1.0 |
 | `props-water-running` | `508422__pipagb__water.m4a` | "Water.m4a" by [Pipagb](https://freesound.org/people/Pipagb/sounds/508422/) | CC0 1.0 |
+| `foley-exhale-heavy` | `762654__bronoh__extreme-exhale.aiff` | "Extreme Exhale" by [Bronoh](https://freesound.org/people/Bronoh/sounds/762654/) | CC0 1.0 |
+| `foley-sigh-deep` | `351160__reitanna__deep-sigh-and-exhale.wav` | "deep sigh and exhale.wav" by [Reitanna](https://freesound.org/people/Reitanna/sounds/351160/) | CC0 1.0 |
+| `foley-sigh-long` | `146769__elle-trudgett__sigh1.wav` | "Sigh1.wav" by [elle-trudgett](https://freesound.org/people/elle-trudgett/sounds/146769/) | CC0 1.0 |
+| `foley-sigh-soft` | `399291__chestnutjam__breathe-in-breathe-out.wav` | "breathe in, breathe out" by [chestnutjam](https://freesound.org/people/chestnutjam/sounds/399291/) | CC0 1.0 |
+| `foley-exhale-short` | `345961__hkkit__breath.mp3` | "breath.mp3" by [HKKIT](https://freesound.org/people/HKKIT/sounds/345961/) | CC0 1.0 |
+| `foley-breath-panting` | `676298__saha213131__breath.wav` | "breath.wav" by [saha213131](https://freesound.org/people/saha213131/sounds/676298/) | CC0 1.0 |
+| `foley-breath-calm` | `430627__juandamb__breath.wav` | "breath" by [Juandamb](https://freesound.org/people/Juandamb/sounds/430627/) | CC0 1.0 |
 
 ## Licence
 
@@ -240,4 +247,4 @@ normalised, trimmed and loudness-matched to the same 48 kHz / 24-bit WAV standar
 them, and share them, with no need to ask or credit. If you'd like to give credit, though, it's welcome: "SFX Kit by
 Wyzowl".
 
-Version 1.5.4.
+Version 1.5.5.
